@@ -78,26 +78,70 @@ def bash(cmd, timeout=60):
 # 1-2. Repository and build
 # --------------------------------------------------------------------------
 
+# CS0.3 is allowed to add exactly these two trees and nothing else. Every
+# other tracked path must be byte-identical to the baseline commit, both in
+# HEAD and in the working tree -- that is what "existing production code
+# unchanged" means, and it is checked against the baseline rather than merely
+# asserting that `git status` is quiet.
+CS03_OWN_PATHS = ("docs/chunk_safety/", "scripts/chunk_safety/")
+
+
+def _is_cs03_path(path: str) -> bool:
+    return any(path.startswith(pref) for pref in CS03_OWN_PATHS)
+
+
 def check_repo() -> dict:
-    branch = subprocess.check_output(
-        ["git", "-C", str(C.REPO), "branch", "--show-current"], text=True).strip()
+    def git(*args, ok_codes=(0,)):
+        r = subprocess.run(["git", "-C", str(C.REPO), *args],
+                           capture_output=True, text=True)
+        return r
+
+    branch = git("branch", "--show-current").stdout.strip()
     head = C.git_head()
     porcelain = C.git_status_porcelain()
     tracked_dirty = [ln for ln in porcelain.splitlines() if not ln.startswith("??")]
     untracked = sorted(ln[3:] for ln in porcelain.splitlines() if ln.startswith("??"))
+
     # Untracked paths git reports as directories (trailing /) cover their files.
     def covered(path: str) -> bool:
         return any(path == u or (u.endswith("/") and path.startswith(u)) for u in untracked)
-    missing_hist = [p for p in HISTORICAL_UNTRACKED
-                    if not (C.REPO / p).is_file()]
+
+    missing_hist = [p for p in HISTORICAL_UNTRACKED if not (C.REPO / p).is_file()]
     unlisted_hist = [p for p in HISTORICAL_UNTRACKED if not covered(p)]
+
+    # Baseline provenance: HEAD must be the baseline or a descendant of it.
+    anc = git("merge-base", "--is-ancestor", EXPECTED_BASELINE, "HEAD")
+    baseline_is_ancestor = (anc.returncode == 0)
+
+    # Committed-since-baseline and working-tree changes, partitioned.
+    since = [ln for ln in git("diff", "--name-only", EXPECTED_BASELINE, "HEAD")
+             .stdout.splitlines() if ln]
+    dirty_paths = [ln[3:].strip() for ln in tracked_dirty]
+    changed_all = sorted(set(since) | set(dirty_paths))
+    changed_outside = [p for p in changed_all if not _is_cs03_path(p)]
+    untracked_outside = [u for u in untracked if not _is_cs03_path(u)]
+    # The eight historical untracked scripts are expected to stay untracked.
+    untracked_outside_unexpected = [
+        u for u in untracked_outside
+        if not any(h == u or (u.endswith("/") and h.startswith(u))
+                   for h in HISTORICAL_UNTRACKED)]
+
     return dict(
         branch=branch, branch_ok=(branch == EXPECTED_BRANCH),
         head=head, baseline_expected=EXPECTED_BASELINE,
         head_is_baseline=(head == EXPECTED_BASELINE),
+        baseline_is_ancestor_of_head=baseline_is_ancestor,
+        commits_since_baseline=len([ln for ln in git(
+            "rev-list", f"{EXPECTED_BASELINE}..HEAD").stdout.splitlines() if ln]),
         tracked_files_clean=(not tracked_dirty),
         tracked_dirty_entries=tracked_dirty,
+        changed_vs_baseline_all=changed_all,
+        changed_vs_baseline_outside_cs03=changed_outside,
+        production_code_unchanged_vs_baseline=(not changed_outside),
+        cs03_own_paths=list(CS03_OWN_PATHS),
         untracked_entries=untracked,
+        untracked_outside_cs03=untracked_outside,
+        untracked_outside_cs03_unexpected=untracked_outside_unexpected,
         historical_untracked_expected=HISTORICAL_UNTRACKED,
         historical_untracked_present_on_disk=(not missing_hist),
         historical_untracked_missing_on_disk=missing_hist,
@@ -484,10 +528,14 @@ def main() -> int:
                         started_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
     report["repo"] = check_repo()
     print(f"  repo: branch={report['repo']['branch']} "
-          f"baseline={report['repo']['head_is_baseline']} "
-          f"tracked_clean={report['repo']['tracked_files_clean']} "
+          f"baseline_ancestor={report['repo']['baseline_is_ancestor_of_head']} "
+          f"(+{report['repo']['commits_since_baseline']} commit(s)) "
+          f"prod_unchanged={report['repo']['production_code_unchanged_vs_baseline']} "
           f"hist_untracked_ok={report['repo']['historical_untracked_present_on_disk']}",
           flush=True)
+    if report["repo"]["changed_vs_baseline_outside_cs03"]:
+        print(f"    [STOP] changed outside CS0.3 paths: "
+              f"{report['repo']['changed_vs_baseline_outside_cs03']}", flush=True)
     if not args.no_build:
         report["build"] = check_build()
         print(f"  build: ok={report['build']['ok']}", flush=True)
@@ -538,9 +586,14 @@ def main() -> int:
 
     gates = {
         "branch_is_feature_chunk_safety": report["repo"]["branch_ok"],
-        "head_is_baseline": report["repo"]["head_is_baseline"],
-        "tracked_files_clean_or_cs03_only": report["repo"]["tracked_files_clean"],
+        "baseline_is_ancestor_of_head": report["repo"]["baseline_is_ancestor_of_head"],
+        "production_code_unchanged_vs_baseline":
+            report["repo"]["production_code_unchanged_vs_baseline"],
+        "no_unexpected_untracked_outside_cs03":
+            not report["repo"]["untracked_outside_cs03_unexpected"],
         "historical_untracked_scripts_present": report["repo"]["historical_untracked_present_on_disk"],
+        "historical_untracked_scripts_still_untracked":
+            report["repo"]["historical_untracked_still_untracked"],
         "build_ok": report.get("build", {}).get("ok", None),
         "arm_controller_active": report["controllers"]["arm_active"],
         "no_other_command_publisher": report["command_producers"]["no_other_publisher"],

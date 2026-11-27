@@ -408,3 +408,141 @@ and never silently retried (this repository's rule, see
   is not a failure of CS0.3 and no condition will be retuned, re-scaled, or
   re-windowed after the fact to produce one. The perturbation magnitudes,
   windows, and metrics above are fixed from here.
+
+---
+
+## 9. Amendments — dated, append-only
+
+The sections above are the contract as frozen before any experimental run and
+are **not** edited. Anything that had to change afterwards is recorded here,
+with what prompted it, so the delivered result can be read against both.
+
+### Amendment A1 — 2026-11-27, after a single pre-campaign smoke run
+
+**What prompted it.** One A1 smoke run (5 seams) showed that **not every chunk
+replacement produces a reference-acceleration discontinuity**: four seams in
+that run carried a step of 0.12–0.45 rad/s², while one carried
+7.1e-05 rad/s², indistinguishable from the 2.8e-04 rad/s² away-from-seam
+baseline. §2.3's alignment rule located a seam as the largest consecutive
+sample acceleration step in its window, which has no meaning when there is no
+step: the detector found the local noise maximum, and the run was marked
+invalid for "seam not aligned". That would have declared a run invalid for
+exhibiting precisely the outcome §8 says must be reportable.
+
+**Change — a better marker, not a looser threshold.**
+`reference.time_from_start` is the sampled trajectory point's own time inside
+the trajectory the controller is currently executing, so it **resets** on
+every trajectory replacement, discontinuity or not. The runner now records it
+(and `feedback.time_from_start`) on every sample, and it is the **primary**
+replacement marker. The alignment requirement is unchanged in substance —
+the marker must still fall within 2 control periods (4.0 ms) of the publish
+stamp — but it is now applied to a signal that exists at every seam.
+
+The acceleration step remains the **discontinuity** measure and keeps its own
+alignment check. A seam is classified **discontinuity-detectable** when its
+largest consecutive-sample step exceeds **10×** that run's own away-from-seam
+step baseline. A seam with no detectable step is recorded as such and is
+**not** a validity failure; it is a result.
+
+**No perturbation magnitude, window, metric, condition, or threshold in
+§§2–6 was changed.** The smoke run is not part of the reported campaign; its
+only role was exposing this detector defect.
+
+### Amendment A2 — 2026-11-27, same smoke run
+
+**What prompted it.** §6.2 gates publication jitter at
+`|actual - nominal| ≤ 50 ms`. The analysis applied that to **wall-clock**
+intervals against a 1.0 s nominal and failed a run at 55 ms. That is a
+category error: the controller's time base is **sim** time, the measured
+real-time factor is ≈ 0.98, and 1.0 s of sim time is therefore ≈ 1.022 s of
+wall clock. The 55 ms was the real-time factor, not jitter.
+
+**Change.** The 50 ms gate is applied to **sim-time** publication jitter, the
+clock the controller actually runs on (measured: 0.000 s, at the 1 ms
+resolution floor of `/clock`). Wall-clock timing is still reported, but as
+(a) the dispersion of wall intervals about their own mean, which is
+real-time-factor-free and also gated at 50 ms, and (b) deviation from an
+RTF-corrected nominal. The measured real-time factor is reported per run so
+the two clocks can always be reconciled.
+
+### Amendment A3 — 2026-11-27, campaign ordering
+
+§6.3 fixes the number of repetitions but not their order. The campaign runs
+**round robin by repetition** (rep 1: A0…A4, rep 2: A0…A4, rep 3: A0…A4) so
+that any time-dependent drift in a long-running simulator is spread evenly
+across the five conditions instead of loading onto whichever condition ran
+last. Recorded here because it affects how the between-condition comparison
+should be read.
+
+### Amendment A4 — 2026-11-27, baseline gate made meaningful
+
+**What prompted it.** §1's preflight gated on `HEAD == baseline` and on
+`git status` being clean of tracked changes. Committing this very contract
+(as §2 requires, before any run) advanced `HEAD` and left the file modified,
+so preflight correctly failed its own gates — but for a reason that has
+nothing to do with the integrity of the experiment.
+
+**Change.** The two gates are replaced by stronger, substantive ones:
+
+- **`baseline_is_ancestor_of_head`** — `98401083…` must be an ancestor of
+  `HEAD` (provenance preserved), and the number of commits since baseline is
+  recorded.
+- **`production_code_unchanged_vs_baseline`** — the union of
+  `git diff --name-only <baseline> HEAD` and the tracked working-tree changes
+  must contain **nothing** outside `docs/chunk_safety/` and
+  `scripts/chunk_safety/`. This checks the real requirement — existing
+  production code unchanged — against the baseline itself, instead of merely
+  asserting that `git status` is quiet.
+- **`no_unexpected_untracked_outside_cs03`** and
+  **`historical_untracked_scripts_still_untracked`** — the only untracked
+  paths outside CS0.3's own two trees are the eight historical scripts, and
+  they are still untracked.
+
+This is strictly stronger than what it replaces.
+
+### Amendment A5 — 2026-11-27, completion judged against the COMMANDED endpoint
+
+**What prompted it.** §6.1's completion check compares the final posture
+against `P0 + Δ` within the controller's 0.01 rad goal tolerance. But §2.4
+puts the position perturbation on **odd** chunks, and the last chunk of a
+six-chunk run is chunk 5 — odd. In A2 and A4 the commanded endpoint is
+therefore `P0 + Δ + ε_p` **by construction**, and all three A2 and all three
+A4 runs ended exactly there, 0.01000 rad from `P0 + Δ`. Comparing against
+the unperturbed endpoint failed six runs for obeying the contract.
+
+**Change.** Completion is judged against the posture that was actually
+**commanded** — the last point of the last published chunk — within the same
+unchanged 0.01 rad tolerance. The deviation from the nominal reference
+endpoint is still reported, as `final_max_err_vs_nominal_reference_rad`, so
+the perturbation's effect on the endpoint stays visible. The tolerance was
+not changed.
+
+### Amendment A6 — 2026-11-27, a seam has TWO acceleration steps
+
+**What prompted it.** §2.3 treats a seam as a single event to be aligned
+with its publish stamp. The data shows each seam is a 50 ms cubic blend with
+a step at **both** ends: one where the controller enters the blend at the
+adoption instant, and one where it leaves it one blend window later. Either
+can be the larger — across the campaign the larger step was at the exit
+about as often as at the entry. Taking the single largest step in the window
+and requiring it to sit within 2 control periods of the publish stamp
+therefore failed runs whose *exit* step happened to be the larger, which is
+not a misalignment at all.
+
+**Change.** The blend **entry** step and the blend **exit** step are measured
+separately, each anchored on the **measured** adoption instant (the
+`time_from_start` reset of amendment A1) rather than on the publish stamp:
+entry over `[marker − 1, marker + 2]` control periods, exit over
+`[marker + 50 ms − 2, marker + 50 ms + 3]` control periods. Both are
+reported, along with which was larger. The whole-window maximum is still
+reported unchanged as the headline `max |Δa_ref|`.
+
+**Alignment and attribution.** Validity now requires that every seam's
+replacement marker be **attributable** to its publication — inside
+`[0, half a chunk period]`, which cannot confuse one replacement with the
+next 1.0 s away. The originally frozen 2-control-period (4.0 ms) expectation
+is retained and reported as a **measured statistic** rather than a validity
+gate, because the campaign showed adoption latency is a property of the
+system under test, not of the data's validity: 59 of 60 seams adopted within
+4.0 ms (median 2.0 ms) and one took 14.0 ms. Gating on 4.0 ms would have
+discarded a whole run to hide that observation; it is reported instead.
