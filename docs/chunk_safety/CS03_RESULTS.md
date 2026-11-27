@@ -517,7 +517,7 @@ are run in this repository.
 | --- | --- |
 | `98401083…` | baseline (unchanged) |
 | `516d10e7…` | frozen experiment contract + preflight tooling, committed before any experimental run |
-| *(see §11)* | campaign tooling, amendments A1–A6, curated results and this report |
+| `12f849e9e0127c59073e5cc0701186121795ae49` | campaign tooling, amendments A1–A6, curated results and this report |
 
 ---
 
