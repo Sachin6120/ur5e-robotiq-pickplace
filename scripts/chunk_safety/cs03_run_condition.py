@@ -298,34 +298,42 @@ def write_js_csv(path: Path, rows: list[tuple]) -> None:
 # --------------------------------------------------------------------------
 
 def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
-            verbose: bool = True) -> dict:
+            verbose: bool = True, *, plan_override: list[C.Chunk] | None = None,
+            condition_description: str | None = None,
+            abort_velocity_rad_s: float | None = None) -> dict:
     """Execute one (condition, repetition) and write its raw evidence.
 
     Returns a run record. `aborted` / `invalid_reasons` are populated rather
     than raising, so a bad run is recorded instead of disappearing.
     """
-    if condition not in C.CONDITIONS:
+    if condition not in C.CONDITIONS and plan_override is None:
         raise ValueError(f"unknown condition {condition!r}")
+    # CS1/CS2 supplies a plan while retaining this validated run/telemetry
+    # path. A normal CS0.3 call still builds the identical frozen plan.
+    plan = C.build_plan(condition, C.load_p0()) if plan_override is None else plan_override
+    if not plan or [ch.index for ch in plan] != list(range(len(plan))):
+        raise ValueError("plan must have consecutive chunk indices starting at zero")
     out_dir.mkdir(parents=True, exist_ok=True)
     p0 = C.load_p0()
     target_final = [p0[i] + C.DELTA[i] for i in range(N)]
 
     record: dict = dict(
-        condition=condition, condition_description=C.CONDITION_DESC[condition],
+        condition=condition, condition_description=(condition_description or
+            C.CONDITION_DESC.get(condition, condition)),
         repetition=rep, started_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         p0=p0, delta=C.DELTA, target_final=target_final,
         contract=dict(
             chunk_period_s=C.CHUNK_PERIOD_S, chunk_horizon_s=C.CHUNK_HORIZON_S,
             chunk_sample_dt_s=C.CHUNK_SAMPLE_DT_S, motion_T_s=C.MOTION_T_S,
-            n_chunks=1 if condition == "A0" else C.N_CHUNKS,
+            n_chunks=len(plan),
             eps_pos_rad=C.EPS_POS_RAD, eps_vel_rad_s=C.EPS_VEL_RAD_S,
             abort_tracking_err_rad=C.ABORT_TRACKING_ERR_RAD,
+            abort_velocity_rad_s=abort_velocity_rad_s,
             header_stamp="zero (controller start-now mode)"),
         aborted=False, abort_reason=None, invalid_reasons=[],
     )
 
     # ---- build and bounds-check the whole plan BEFORE publishing anything --
-    plan = C.build_plan(condition, p0)
     record["envelope_check"] = C.assert_plan_within_envelope(plan, p0)
 
     # ---- identical starting conditions ------------------------------------
@@ -387,6 +395,20 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
         # live tracking-error guard
         ref = node.reference_now()
         meas = node.measured()
+        if abort_velocity_rad_s is not None:
+            ref_vel = (node.latest_cs[5] if node.latest_cs is not None else ())
+            if not math.isfinite(abort_velocity_rad_s) or abort_velocity_rad_s <= 0:
+                raise ValueError("abort_velocity_rad_s must be finite and positive")
+            if len(ref_vel) != N or any(not math.isfinite(v) for v in ref_vel):
+                abort = f"reference velocity unavailable at sim {sim:.3f}"
+            elif any(abs(v) > abort_velocity_rad_s for v in ref_vel):
+                abort = (f"reference velocity exceeded {abort_velocity_rad_s} rad/s "
+                         f"at sim {sim:.3f}")
+            if meas is None or any(not math.isfinite(v) for v in meas[1]):
+                abort = f"measured velocity unavailable at sim {sim:.3f}"
+            elif any(abs(v) > abort_velocity_rad_s for v in meas[1]):
+                abort = (f"measured velocity exceeded {abort_velocity_rad_s} rad/s "
+                         f"at sim {sim:.3f}")
         if ref is not None and meas is not None:
             for i in range(N):
                 e = abs(meas[0][i] - ref[i])

@@ -11,6 +11,138 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS1+CS2 smoothing preparation — DRAFT / OFFLINE ONLY — CURRENT TASK
+
+The CS0.4R execution fallback is the validated **CS0.3 low-rate trajectory
+replacement pathway**. CS0.4 remains FAIL / LIVE VERIFIED; no 50/100 Hz
+streaming or watchdog qualification is claimed. The new
+`CS12_SMOOTHING_CONTRACT.md` defines M0–M4 and a local 0.250 s quintic
+splice, with three repetitions per condition and a common six-second target.
+The contract and implementation are **READY FOR MANUAL REVIEW / FREEZE**:
+`cs12_selftest.py` passes 8 offline tests, `cs03_selftest.py` retains 170
+checks with zero failures, syntax and whitespace checks pass, and the draft
+contract guard refuses the campaign before simulator launch. Idealized
+controller-cubic projections are predictions only; **no CS1/CS2 Gazebo run
+has occurred or is authorized by this preparation.** The CS0.4 verdict and
+original gates below remain intact.
+
+---
+
+## 2026-11-29 CS0.4 PRIMARY LIVE CAMPAIGN — EXECUTED — VERDICT **FAIL** — CURRENT AUTHORITY
+
+**Post-campaign diagnosis:** `CS04_RESULTS.md` reconciles the original
+analyzer's missing-sequence reports with the raw reset counts and wall-clock
+order. The original FAIL verdict and gate results below are unchanged;
+"missing reset" below means missing from an analyzer publication bracket,
+not a demonstrated dropped command. The recommended recovery path is the
+validated CS0.3 replacement architecture under a separate CS0.4R contract.
+
+**This section is the current authority for CS0.4 primary state. Every
+statement below it describing CS0.4 as "no runs, no data, not authorized" is
+superseded as state; its contracts, thresholds and engineering detail are
+retained unchanged and remain authoritative as the frozen contract.** It does
+not supersede `PROJECT_STATE.md` or `HANDOFF.md`.
+
+| Item | Value |
+| --- | --- |
+| Classification | **LIVE** — Gazebo Harmonic started, 12 runs executed, 0 aborts |
+| Campaign commit | `534689244ec8011bee33163f5d8dd998b3f85e0e`, branch `feature/chunk-safety` |
+| Verdict | **FAIL** — 6 PASS, 3 FAIL, 1 undecided, 1 externally supplied, of 11 gates |
+| Evidence | `evidence/cs04_stream_campaign_20261129_095938/` (100 MB, gitignored) |
+| Selected streaming frequency | **NO SELECTION** — neither 50 Hz nor 100 Hz admissible (no valid data) |
+| Runs | S0 3/3 valid; S1, S2, S3 **0/3 valid each**; 12 attempts, all recorded |
+| 244-entry regression | **PASS** — 244 tests, 0 errors, 0 failures, 0 skipped |
+| Passive publisher-loss | **NOT qualified, not claimed** (unchanged) |
+
+### The two original analyzer blockers (diagnosis in `CS04_RESULTS.md`)
+
+1. **Reported adoption latency fails the frozen §6.3 rule in all 12 runs.** The rule
+   requires zero *unattributed* outliers and nothing above the 10.0 ms
+   ceiling. Measured unattributed outliers per run: S0 1/1, S1 35–94,
+   S2 251–377, S3 31–48. Above the ceiling: S1 7–18, S2 0–1, S3 3–13.
+   S0 — the single-message baseline — adopted its one message in
+   **26 / 45 / 30 ms**, worse than the CS0.3 14.0 ms precedent the contract
+   declared in advance it would reject. Streamed first messages adopt in
+   4–6 ms, so this is **not** a generic first-message effect.
+   *Hypothesis, not validated:* controller-side acceptance cost scales with
+   point count — S0's message carries **991 points**, a streamed message
+   **61**. A controlled A/B would settle it; none was run.
+2. **The analyzer associated no `reference.time_from_start` reset with
+   1–6 % of published messages**, so every streamed run is invalid under
+   the original analysis:
+   S1 5–8 of ~500, S2 52–61 of ~990, S3 2–3 of ~270. Missing sequence
+   numbers cluster in consecutive runs. This alone fails gate 3 and cascades
+   into gates 2, 4 and 7. Wire counts equal published counts in all 12 runs.
+   A later raw reset count found 5,299 resets against 5,300 publications,
+   with only S2 rep 1 differing by one; the sequence-level absences are
+   primarily an analyzer association problem, not demonstrated command loss.
+
+### What did work, measured
+
+- **Watchdog**: tripped `UPSTREAM_STALE` at **0.380 s** after last upstream
+  ingest in 3/3 S3 runs, inside the frozen `[0.375, 0.405]` window; exactly
+  **1** stop message; **0** messages after it; no re-arm (3461–3469 adapter
+  ticks past the trip, `STOPPED`); brake attributed
+  `ACTIVE_WATCHDOG_BRAKING` in 3/3, passive tail never entered.
+- **Settling verified from joint-state feedback** in 3/3: 0.486–0.495 s
+  against the 1.2 s bound; stop displacement 0.0080–0.0082 rad against the
+  0.02 rad bound (worst joint `wrist_3_joint`).
+- Tracking error 0.00132–0.00168 rad across all 12 runs (0.15 rad abort,
+  0.02 rad admissibility). Jitter p99 0–1 ms, **inside** both gates —
+  including S2's 5 ms gate, so the contract's declared S2 jitter risk did
+  **not** materialise. Preflight **PASS 14/14**. Teardown clean, orphan
+  census empty before and after.
+
+### Reportable outcomes against the frozen predictions
+
+- **Brake exceeded its 1.0 rad/s² budget in 3/3 S3 runs**: peak commanded
+  6.084 / 2.969 / 2.370 rad/s², peak measured 3.303 / 2.581 / 1.031 rad/s².
+  Rep 1 measured is **1.05× the π rad/s² convention**. Predicted was
+  0.485 rad/s² — falsified by ~12.5× on commanded. The measured brake is
+  **not** the designed monotone ramp: a dip-and-rebound transient at stop
+  adoption precedes the decay (see `plots/cs04_stream_s3_watchdog_stop.png`).
+  The budget is a §7 reportable outcome, not a gate. The transient occurs in
+  the controller's adoption blend before the generated brake ramp.
+- **S3 rep 1 only**: peak measured |q̇| rose after the trip
+  (0.070397 → 0.070629 rad/s, +0.33 %), failing a gate-7 sub-criterion; and
+  the adapter invariant `no_message_built_from_stale_upstream` did not hold —
+  message seq 269 drew on upstream data **0.380 s** old against the 0.375 s
+  timeout, published immediately before the watchdog trip at its nominal
+  tick boundary. Reps 2 and 3 held both.
+- Seam |acceleration| 0.77–2.97 rad/s², below the 4.08 rad/s² selected
+  threshold in every run. Peak measured |acceleration| 4.57–7.94 rad/s² in
+  streamed runs against **2.62–2.68 rad/s² on the S0 baseline** — measurable
+  acceleration content above baseline (§7 outcome 2).
+
+### Not done, and not to be assumed
+
+No threshold was relaxed, no run was retried, no failed evidence was
+corrected, and no supplementary characterisation was run. Every attempt is
+preserved. The contract document still carries its **pre-freeze banner**
+("Status: DRAFT, NOT FROZEN", §9 "NOT YET AUTHORIZED", §11 "not yet frozen")
+although commit `5346892` froze it and the campaign has now run — a
+documentation discrepancy to reconcile, not a technical one.
+
+### Exact next step
+
+The diagnosis and recovery decision are in `CS04_RESULTS.md`. Do not rerun
+the campaign as frozen or treat its failed gates as qualified.
+
+Reproduction:
+
+```bash
+python3 scripts/chunk_safety/cs04_stream_analyze.py \
+    --campaign evidence/cs04_stream_campaign_20261129_095938
+python3 scripts/chunk_safety/cs04_stream_plots.py \
+    --campaign evidence/cs04_stream_campaign_20261129_095938
+```
+
+`cs04_stream_plots.py` was added **after** the freeze as reporting tooling
+only: it reads preserved evidence, writes PNGs, computes no acceptance
+decision and defines no threshold.
+
+---
+
 ## 0. One-line state
 
 CS0.3 is **PASS / LIVE VERIFIED**. CS0.4 primary has a **complete,
