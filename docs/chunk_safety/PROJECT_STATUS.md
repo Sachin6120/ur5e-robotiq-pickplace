@@ -11,6 +11,44 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS4 integrated motion qualification — FAIL / INCOMPLETE — CURRENT AUTHORITY
+
+The frozen CS4 contract and implementation are at
+`382a2e51946a5c9c629694af0a61a93d2d684bf6` on
+`feature/chunk-safety`. Explicit final live authorization was received. The
+exact `python3 scripts/chunk_safety/cs4_campaign.py` command was run with the
+ROS workspace overlay sourced. Its preserved attempt is
+`evidence/cs4_integrated_campaign_20261129_173657/`; the full closeout is
+`CS4_RESULTS.md` and four clearly offline-only figures are under
+`plots/cs4_*.png`.
+
+**Verdict: FAIL / INCOMPLETE, 1/10 frozen analyzer gates.** The CS4 offline
+preparation and CS4 selftest passed, and the CS12R selftest passed. The
+required CS3R selftest then failed one of 36 tests: its original-Z4
+regression expected a Z0 offline filter gate to pass, but the observed Z0
+filter latency was **5.327 s** against the frozen **3.0 s** limit. The
+campaign recorded the failure, launched no simulator, executed **0/9**
+declared I0/I1/I2 live runs, and made no automatic retry. All three paired
+measured reductions, measured clearance, zone penetration, reference
+velocity, tracking, withholding, and measured F1 rest are **unavailable**, not
+zero. The offline I0→I1 prediction remains **95.21%** worst-seam reduction;
+it is not a live result. I2's unsafe smoothed candidate was rejected offline
+for `zone_violation` at **−0.095963096 m**, and F1 was validated offline at
+**+0.094521770 m**; neither live withholding nor measured rest was tested.
+
+Teardown recorded an empty process census. As required, the production
+regression then ran and **passed 244/244, 0 errors, 0 failures, 0 skips**.
+`analysis/cs4_results.json` is the gate verdict, while
+`cs3r_selftest.log`, `campaign_manifest.json`, and
+`production_regression.json` in the attempt directory are the primary
+failure, execution, and regression records. The cause of the elevated
+CS3R selftest latency is **unverified**. No threshold, engineering source,
+historical result, or prior failed verdict was changed. The previously
+qualified CS3R nine-run result remains PASS / LIVE in its own scope. Manual
+staging commands are in `CS4_RESULTS.md`; no staging or publication was done.
+
+---
+
 ## 2026-11-29 CS3R safety-zone qualification recovery — PASS / LIVE — CURRENT AUTHORITY
 
 **CS3R is qualified for its frozen nine-run matrix.** The frozen recovery
