@@ -45,6 +45,7 @@ from sensor_msgs.msg import JointState
 from trajectory_msgs.msg import JointTrajectory, JointTrajectoryPoint
 
 import cs03_common as C
+import cs12_observability as O
 
 N = len(C.ARM_JOINTS)
 DEEP_QOS = QoSProfile(depth=4000, reliability=ReliabilityPolicy.RELIABLE,
@@ -300,7 +301,8 @@ def write_js_csv(path: Path, rows: list[tuple]) -> None:
 def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
             verbose: bool = True, *, plan_override: list[C.Chunk] | None = None,
             condition_description: str | None = None,
-            abort_velocity_rad_s: float | None = None) -> dict:
+            abort_velocity_rad_s: float | None = None,
+            require_initial_observability: bool = False) -> dict:
     """Execute one (condition, repetition) and write its raw evidence.
 
     Returns a run record. `aborted` / `invalid_reasons` are populated rather
@@ -360,6 +362,48 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
     quiescent_js = list(node.js_rows)
     node.cs_rows, node.js_rows, node.loopback = [], [], []
 
+    if require_initial_observability:
+        # Capture is already continuous. Wait for actual callbacks from the
+        # controller and a progressing /clock before publishing chunk 0.
+        capture_start_wall = time.monotonic()
+        clock_start = node.sim_now
+        deadline = capture_start_wall + O.CAPTURE_READY_WALL_TIMEOUT_S
+        while True:
+            publishers = node.count_publishers(C.TOPIC_CONTROLLER_STATE)
+            if O.capture_ready(node.cs_rows, capture_start_wall_s=capture_start_wall,
+                               clock_start_s=clock_start, clock_now_s=node.sim_now,
+                               publisher_count=publishers, joint_count=N):
+                record["initial_observability"] = dict(
+                    ready=True, publisher_count=publishers,
+                    capture_start_wall_s=capture_start_wall,
+                    clock_start_sim_s=clock_start, clock_ready_sim_s=node.sim_now,
+                    readiness_controller_samples=len(node.cs_rows))
+                break
+            if time.monotonic() >= deadline:
+                node.recording = False
+                reason = "bounded pre-command controller/clock capture readiness failed"
+                tag = f"{condition}_rep{rep}"
+                write_cs_csv(out_dir / f"{tag}_precommand_controller_state.csv",
+                             list(node.cs_rows))
+                write_js_csv(out_dir / f"{tag}_precommand_joint_states.csv",
+                             list(node.js_rows))
+                write_cs_csv(out_dir / f"{tag}_quiescent_controller_state.csv",
+                             quiescent_cs)
+                write_js_csv(out_dir / f"{tag}_quiescent_joint_states.csv",
+                             quiescent_js)
+                record.update(aborted=True, abort_reason=reason,
+                              initial_observability=dict(
+                                  ready=False, publisher_count=publishers,
+                                  capture_start_wall_s=capture_start_wall,
+                                  clock_start_sim_s=clock_start,
+                                  clock_last_sim_s=node.sim_now,
+                                  controller_samples=len(node.cs_rows),
+                                  timeout_wall_s=O.CAPTURE_READY_WALL_TIMEOUT_S))
+                record["invalid_reasons"].append(reason)
+                C.save_json(out_dir / "run_record.json", record)
+                return record
+            rclpy.spin_once(node, timeout_sec=0.002)
+
     # ---- publish the plan on the frozen sim-time grid ---------------------
     published: list[dict] = []
     t0_sim: float | None = None
@@ -381,6 +425,13 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
                 break
             continue
         if t0_sim is None and next_k == 0:
+            if require_initial_observability:
+                prior = node.cs_rows[-1]
+                record["initial_observability"]["precommand_sample_count"] = len(node.cs_rows)
+                record["initial_observability"]["preceding_reference"] = dict(
+                    sim_time_s=prior[0], wall_monotonic_s=prior[1],
+                    time_from_start_s=prior[2], positions=list(prior[4]),
+                    velocities=list(prior[5]))
             rec = node.publish(plan[0])
             t0_sim = rec["publish_sim_s"]
             published.append(rec)
@@ -437,6 +488,17 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
     cs_rows = list(node.cs_rows)
     js_rows = list(node.js_rows)
     loop = list(node.loopback)
+    if require_initial_observability and published:
+        first_wall = published[0]["publish_wall_monotonic_s"]
+        next_wall = (published[1]["publish_wall_monotonic_s"]
+                     if len(published) > 1 else math.inf)
+        initial_reset = O.initial_reset_index(cs_rows, first_wall, next_wall)
+        record["initial_observability"]["initial_reset_row_index"] = initial_reset
+        record["initial_observability"]["initial_reset_observed"] = (
+            initial_reset is not None)
+        if initial_reset is None:
+            record["invalid_reasons"].append(
+                "initial adoption transition not observable")
 
     # ---- raw evidence -----------------------------------------------------
     tag = f"{condition}_rep{rep}"

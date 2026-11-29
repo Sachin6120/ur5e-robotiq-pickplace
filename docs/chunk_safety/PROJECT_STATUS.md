@@ -11,6 +11,38 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS1+CS2 primary live evaluation — FAIL / LIVE — CURRENT AUTHORITY
+
+The contract's **“Status: FROZEN for live evaluation.”** banner and CS1/CS2
+tooling are committed at `1442375fb5ba150d037cbae71d2fc768211f3b29`
+on `feature/chunk-safety`. Explicit live authorization was received and the
+primary M0–M4 campaign ran with three attempts per condition. The full report
+is `CS12_RESULTS.md`; raw evidence is preserved under
+`evidence/cs12_smoothing_campaign_20261129_112442/`.
+
+**Verdict: FAIL / LIVE.** All 15 attempts completed, preflight passed,
+teardown was clean, and the production regression passed 244/244 (0 errors,
+0 failures, 0 skips). Ten runs are valid. Five runs published and looped back
+all five chunks but retained only four observable
+`reference.time_from_start` resets, missing the first marker. Consequently
+only M3/M4 repetition 1 is an evaluable paired worst-seam comparison; it
+reduced controller-reference acceleration by 75.38%. The other five pairs
+are not evaluable under the frozen contract. The missing marker is an
+observability failure in the retained recording, not demonstrated command
+loss. No run was retried and no gate or 0.250 s splice was changed.
+
+Other measured gates passed: maximum tracking 0.005852 rad, maximum common
+target endpoint error 2.84×10⁻¹² rad, maximum planned p/v/a boundary residual
+1.071×10⁻¹³, live preflight pad clearance 0.490898 m, maximum controller
+sample gap 0.005 s, maximum splice build 0.025618 s, and zero recorded
+publication jitter. Reference and finite-difference measured acceleration,
+sampled adoption latency, trajectory deviation, planned versus executed
+continuity, and raw-versus-smoothed plots are reported separately in
+`CS12_RESULTS.md`. The earlier CS1+CS2 draft/preparation section below is
+preserved as history; its no-live-run statement is superseded by this record.
+
+---
+
 ## 2026-11-29 CS1+CS2 smoothing preparation — DRAFT / OFFLINE ONLY — CURRENT TASK
 
 The CS0.4R execution fallback is the validated **CS0.3 low-rate trajectory

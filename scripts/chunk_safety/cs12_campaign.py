@@ -18,23 +18,34 @@ import cs12_smoothing as S
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--evidence", type=Path, default=None)
+    ap.add_argument("--recovery", action="store_true",
+                    help="CS12R full-campaign telemetry recovery; requires its manual freeze")
     args = ap.parse_args()
-    contract_path = C.REPO / "docs/chunk_safety/CS12_SMOOTHING_CONTRACT.md"
+    contract_name = ("CS12R_RECOVERY_CONTRACT.md" if args.recovery
+                     else "CS12_SMOOTHING_CONTRACT.md")
+    contract_path = C.REPO / "docs/chunk_safety" / contract_name
     banner = "\n".join(contract_path.read_text().splitlines()[:5])
     if "**Status: FROZEN" not in banner or "NOT FROZEN" in banner:
-        print("CS1/CS2 contract is not manually frozen; no simulator launched",
-              file=sys.stderr)
+        message = (f"{contract_name} is not manually frozen; no simulator launched"
+                   if args.recovery else
+                   "CS1/CS2 contract is not manually frozen; no simulator launched")
+        print(message, file=sys.stderr)
         return 2
     evidence = args.evidence or (C.REPO / "evidence" /
-        f"cs12_smoothing_campaign_{time.strftime('%Y%m%d_%H%M%S')}")
+        f"{'cs12r' if args.recovery else 'cs12'}_smoothing_campaign_"
+        f"{time.strftime('%Y%m%d_%H%M%S')}")
     evidence.mkdir(parents=True, exist_ok=False)
-    manifest = dict(stage="CS1+CS2", contract="docs/chunk_safety/CS12_SMOOTHING_CONTRACT.md",
-                    contract_status="requires manual freeze before live use",
+    manifest = dict(stage="CS12R" if args.recovery else "CS1+CS2",
+                    contract=f"docs/chunk_safety/{contract_name}",
+                    contract_status=("FROZEN for live evaluation" if args.recovery
+                                     else "requires manual freeze before live use"),
                     git_head=C.git_head(), git_status_porcelain=C.git_status_porcelain(),
                     conditions=list(S.CONDITIONS), reps=3,
                     order="round robin by repetition", evidence_dir=str(evidence),
                     started_utc=time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
                     runs=[])
+    if args.recovery:
+        manifest["recovery_of"] = "evidence/cs12_smoothing_campaign_20261129_112442/"
     session = B.Session(evidence)
     rc = 1
     try:
@@ -85,7 +96,8 @@ def main() -> int:
                         "controller uses cubic Hermite, not the polynomial itself"))
                     rec = R.run_one(node, cond, rep, out, plan_override=plan,
                                     condition_description=S.DESCRIPTIONS[cond],
-                                    abort_velocity_rad_s=0.5)
+                                    abort_velocity_rad_s=0.5,
+                                    require_initial_observability=args.recovery)
                     manifest["runs"].append(dict(condition=cond, repetition=rep,
                         dir=str(out), aborted=rec["aborted"],
                         invalid_reasons=rec["invalid_reasons"]))
