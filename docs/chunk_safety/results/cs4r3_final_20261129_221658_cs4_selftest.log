@@ -1,0 +1,5 @@
+CS4 preparation diagnostics: /tmp/tmp6949boc8/forced_preparation_failure.json
+CS4 preparation diagnostics: /tmp/cs4r_preparation_failure_5lgxeibx.json
+I0/I1 raw waypoint hash: 341dd78aa1aaeacd0f066db31cde6c9e29969aa1acf76613d29e0aee0c21a680
+I2 smoothing changed candidate: max |Δposition|=0.013069466 rad, max |Δvelocity|=0.103159740 rad/s
+CS4 offline selftest PASS: guard, raw pairing, smoothing, geometry, dynamics, accepted-only clearance, measured F1 rest, fail-closed

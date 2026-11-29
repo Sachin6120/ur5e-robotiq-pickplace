@@ -1,0 +1,28 @@
+{
+  "stage": "CS4R.3",
+  "kind": "offline_production_regression",
+  "workspace": "/home/sachin/ur5e_ws",
+  "commands": [
+    {
+      "command": "colcon test",
+      "returncode": 0,
+      "wall_s": 8.502959178003948,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_222232_production_regression_test.log"
+    },
+    {
+      "command": "colcon test-result --all --verbose",
+      "returncode": 0,
+      "wall_s": 1.019387165993976,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_222232_production_regression_result.log"
+    }
+  ],
+  "summary_match": [
+    [
+      "244",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "passed": true
+}

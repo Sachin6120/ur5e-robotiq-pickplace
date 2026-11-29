@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import dataclasses
+import json
 import sys
 import tempfile
 from pathlib import Path
+from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -32,6 +34,29 @@ def main() -> int:
             assert Campaign.contract_frozen()
         finally:
             Campaign.CONTRACT = original_contract
+
+    # Inject a synthetic timing-gate failure and prove diagnostics are on disk
+    # when the original exception reaches the caller.
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "forced_preparation_failure.json"
+        with patch.object(F, "MAX_FILTER_S_PER_CANDIDATE", 0.0):
+            try:
+                I.prepare(diagnostics_path=path)
+            except RuntimeError as exc:
+                assert str(exc) == "I0: geometric preparation time exceeded"
+            else:
+                raise AssertionError("forced timing failure did not reach caller")
+        saved = json.loads(path.read_text())
+        assert saved["failure_reason"] == "I0: geometric preparation time exceeded"
+        assert len(saved["candidates"]) == 5
+        for row in saved["candidates"]:
+            assert row["failure_reason"] == saved["failure_reason"]
+            assert row["candidate_case"] == "I0"
+            assert isinstance(row["candidate_index"], int)
+            assert row["wall_processing_s"] > 0
+            assert row["process_cpu_s"] > 0
+            assert row["geometry_configuration_evaluations"] > 0
+            assert "host_before" in row and "host_after" in row
 
     prepared = I.prepare()
     assert tuple(prepared) == I.CASES

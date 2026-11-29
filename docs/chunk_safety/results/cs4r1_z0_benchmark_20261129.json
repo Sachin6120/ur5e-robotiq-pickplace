@@ -1,0 +1,563 @@
+{
+  "warmup": {
+    "label": "warmup",
+    "wall_s": 7.308853188995272,
+    "process_cpu_s": 7.306984709999999,
+    "candidate_latency_s": [
+      0.5660911960003432,
+      1.2514609010031563,
+      1.3899557490003644,
+      1.4015838940031244,
+      1.2411612950018025,
+      1.4583630449997145
+    ],
+    "max_candidate_latency_s": 1.4583630449997145,
+    "geometry_evaluations": 12650,
+    "geometry_evaluations_per_candidate": [
+      1025,
+      2325,
+      2325,
+      2325,
+      2325,
+      2325
+    ],
+    "adoption_states": [
+      1,
+      51,
+      51,
+      51,
+      51,
+      51
+    ],
+    "accepted": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "loadavg_before": [
+      1.31201171875,
+      1.67529296875,
+      2.66552734375
+    ],
+    "loadavg_after": [
+      1.28662109375,
+      1.6640625,
+      2.65625
+    ]
+  },
+  "measured": [
+    {
+      "label": "measured_1",
+      "wall_s": 7.601416926998354,
+      "process_cpu_s": 7.600067570000002,
+      "candidate_latency_s": [
+        0.6016777539989562,
+        1.4867411669983994,
+        1.5298207589949016,
+        1.391578834001848,
+        1.316317942000751,
+        1.2749816350042238
+      ],
+      "max_candidate_latency_s": 1.5298207589949016,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.28662109375,
+        1.6640625,
+        2.65625
+      ],
+      "loadavg_after": [
+        1.4765625,
+        1.6923828125,
+        2.654296875
+      ]
+    },
+    {
+      "label": "measured_2",
+      "wall_s": 7.110884574998636,
+      "process_cpu_s": 7.108037393,
+      "candidate_latency_s": [
+        0.5837831639946671,
+        1.3324060140002985,
+        1.4239496709997184,
+        1.351388246002898,
+        1.195460577000631,
+        1.2236632510030176
+      ],
+      "max_candidate_latency_s": 1.4239496709997184,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.4765625,
+        1.6923828125,
+        2.654296875
+      ],
+      "loadavg_after": [
+        1.43798828125,
+        1.6806640625,
+        2.64501953125
+      ]
+    },
+    {
+      "label": "measured_3",
+      "wall_s": 6.96630305400322,
+      "process_cpu_s": 6.964947035999998,
+      "candidate_latency_s": [
+        0.6001793130053557,
+        1.2130284260056214,
+        1.3092531770016649,
+        1.2572034039985738,
+        1.2529251140003907,
+        1.3334846990037477
+      ],
+      "max_candidate_latency_s": 1.3334846990037477,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.43798828125,
+        1.6806640625,
+        2.64501953125
+      ],
+      "loadavg_after": [
+        1.3701171875,
+        1.65771484375,
+        2.626953125
+      ]
+    },
+    {
+      "label": "measured_4",
+      "wall_s": 6.940885504998732,
+      "process_cpu_s": 6.9394495979999995,
+      "candidate_latency_s": [
+        0.568518647000019,
+        1.3275837490000413,
+        1.2513141269955668,
+        1.256669428999885,
+        1.230204371997388,
+        1.306368885001575
+      ],
+      "max_candidate_latency_s": 1.3275837490000413,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.3701171875,
+        1.65771484375,
+        2.626953125
+      ],
+      "loadavg_after": [
+        1.5009765625,
+        1.68017578125,
+        2.62939453125
+      ]
+    },
+    {
+      "label": "measured_5",
+      "wall_s": 7.364355113000784,
+      "process_cpu_s": 7.3593027530000015,
+      "candidate_latency_s": [
+        0.5473165270013851,
+        1.3143274870017194,
+        1.3339267699993798,
+        1.368244040000718,
+        1.3555326339992462,
+        1.4447673309987294
+      ],
+      "max_candidate_latency_s": 1.4447673309987294,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.5009765625,
+        1.68017578125,
+        2.62939453125
+      ],
+      "loadavg_after": [
+        1.73828125,
+        1.72412109375,
+        2.6337890625
+      ]
+    },
+    {
+      "label": "measured_6",
+      "wall_s": 7.3439632610025,
+      "process_cpu_s": 7.342050396999994,
+      "candidate_latency_s": [
+        0.5739439740063972,
+        1.4018028909995337,
+        1.3187576359996456,
+        1.3331149910009117,
+        1.3260649479998392,
+        1.389998149999883
+      ],
+      "max_candidate_latency_s": 1.4018028909995337,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.73828125,
+        1.72412109375,
+        2.6337890625
+      ],
+      "loadavg_after": [
+        1.6787109375,
+        1.7119140625,
+        2.625
+      ]
+    },
+    {
+      "label": "measured_7",
+      "wall_s": 7.600616781004646,
+      "process_cpu_s": 7.599057719999998,
+      "candidate_latency_s": [
+        0.6329858219978632,
+        1.4135650270036422,
+        1.3597717980010202,
+        1.3439486479983316,
+        1.46034380600031,
+        1.3897472370008472
+      ],
+      "max_candidate_latency_s": 1.46034380600031,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.6787109375,
+        1.7119140625,
+        2.625
+      ],
+      "loadavg_after": [
+        1.64794921875,
+        1.70458984375,
+        2.61279296875
+      ]
+    },
+    {
+      "label": "measured_8",
+      "wall_s": 7.099286698998185,
+      "process_cpu_s": 7.0960332010000045,
+      "candidate_latency_s": [
+        0.5851716109973495,
+        1.31820379900455,
+        1.242841576000501,
+        1.3008176189978258,
+        1.2260600880035781,
+        1.4259231179967173
+      ],
+      "max_candidate_latency_s": 1.4259231179967173,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.64794921875,
+        1.70458984375,
+        2.61279296875
+      ],
+      "loadavg_after": [
+        1.67626953125,
+        1.7099609375,
+        2.609375
+      ]
+    },
+    {
+      "label": "measured_9",
+      "wall_s": 7.3122590569983,
+      "process_cpu_s": 7.31068660599999,
+      "candidate_latency_s": [
+        0.5360087090011803,
+        1.3364012640013243,
+        1.2864062799999374,
+        1.3714869789982913,
+        1.460151932995359,
+        1.3215620599949034
+      ],
+      "max_candidate_latency_s": 1.460151932995359,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.67626953125,
+        1.7099609375,
+        2.609375
+      ],
+      "loadavg_after": [
+        1.70263671875,
+        1.71484375,
+        2.60595703125
+      ]
+    },
+    {
+      "label": "measured_10",
+      "wall_s": 7.2633634750018246,
+      "process_cpu_s": 7.2615376920000045,
+      "candidate_latency_s": [
+        0.6357912719977321,
+        1.3053184679956757,
+        1.338080756002455,
+        1.3309411259979242,
+        1.4162373779981863,
+        1.2367741180059966
+      ],
+      "max_candidate_latency_s": 1.4162373779981863,
+      "geometry_evaluations": 12650,
+      "geometry_evaluations_per_candidate": [
+        1025,
+        2325,
+        2325,
+        2325,
+        2325,
+        2325
+      ],
+      "adoption_states": [
+        1,
+        51,
+        51,
+        51,
+        51,
+        51
+      ],
+      "accepted": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "loadavg_before": [
+        1.70263671875,
+        1.71484375,
+        2.60595703125
+      ],
+      "loadavg_after": [
+        1.7548828125,
+        1.724609375,
+        2.599609375
+      ]
+    }
+  ],
+  "summary": {
+    "wall_s": {
+      "min": 6.940885504998732,
+      "median": 7.2878112660000625,
+      "p95": 7.601056861301186,
+      "max": 7.601416926998354
+    },
+    "process_cpu_s": {
+      "min": 6.9394495979999995,
+      "median": 7.286112148999997,
+      "p95": 7.5996131375000004,
+      "max": 7.600067570000002
+    },
+    "max_candidate_latency_s": {
+      "min": 1.3275837490000413,
+      "median": 1.4249363944982179,
+      "p95": 1.4985561301473354,
+      "max": 1.5298207589949016
+    }
+  }
+}

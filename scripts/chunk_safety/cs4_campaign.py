@@ -18,13 +18,15 @@ import cs03_common as C
 import cs4_integration as I
 
 CONTRACT = C.REPO / "docs/chunk_safety/CS4_INTEGRATION_CONTRACT.md"
+RECOVERY_CONTRACT = C.REPO / "docs/chunk_safety/CS4R_RECOVERY_CONTRACT.md"
 
 
-def contract_frozen() -> bool:
+def contract_frozen(path: Path | None = None) -> bool:
     """Read the actual status declaration, never a quoted future banner."""
-    if not CONTRACT.is_file():
+    path = CONTRACT if path is None else path
+    if not path.is_file():
         return False
-    status = next((line for line in CONTRACT.read_text().splitlines()
+    status = next((line for line in path.read_text().splitlines()
                    if line.startswith("**Status:")), None)
     return status == "**Status: FROZEN for live evaluation.**"
 
@@ -59,20 +61,35 @@ def regression(evidence: Path, env: dict, clean: bool) -> dict:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--offline-only", action="store_true")
+    parser.add_argument("--recovery", action="store_true")
     parser.add_argument("--evidence", type=Path)
     args = parser.parse_args()
-    if not args.offline_only and not contract_frozen():
-        print("CS4_INTEGRATION_CONTRACT.md is DRAFT; no simulator launched",
+    if not args.offline_only and (not contract_frozen() or
+                                  (args.recovery and not contract_frozen(RECOVERY_CONTRACT))):
+        print("CS4 or CS4R contract is DRAFT; no simulator launched",
               file=sys.stderr)
         return 2
+
+    evidence = None
+    diagnostics = []
+    if args.recovery and not args.offline_only:
+        evidence = args.evidence or (C.REPO / "evidence" /
+            f"cs4r_integrated_campaign_{time.strftime('%Y%m%d_%H%M%S')}")
+        evidence.mkdir(parents=True, exist_ok=False)
 
     # Preparation is the publication gate. The runner receives only the
     # exact accepted plans returned here; the unsafe replacement is absent.
     try:
-        prepared = I.prepare()
+        prepared = I.prepare(diagnostics=diagnostics,
+                             diagnostics_path=(evidence / "preparation_failure.json"
+                                               if evidence is not None else None))
     except Exception as exc:
+        if evidence is not None:
+            C.save_json(evidence / "candidate_diagnostics.json", diagnostics)
         print(f"CS4 offline gate FAILED: {exc}", file=sys.stderr)
         return 1
+    if evidence is not None:
+        C.save_json(evidence / "candidate_diagnostics.json", diagnostics)
     if args.offline_only:
         for case in I.CASES:
             report = prepared[case].report
@@ -85,10 +102,12 @@ def main() -> int:
               f"{prepared['I0'].report['paired_predicted_reduction']:.6%}")
         return 0
 
-    evidence = args.evidence or (C.REPO / "evidence" /
-        f"cs4_integrated_campaign_{time.strftime('%Y%m%d_%H%M%S')}")
-    evidence.mkdir(parents=True, exist_ok=False)
-    manifest = dict(stage="CS4", contract=str(CONTRACT.relative_to(C.REPO)),
+    if evidence is None:
+        evidence = args.evidence or (C.REPO / "evidence" /
+            f"cs4_integrated_campaign_{time.strftime('%Y%m%d_%H%M%S')}")
+        evidence.mkdir(parents=True, exist_ok=False)
+    manifest = dict(stage="CS4R" if args.recovery else "CS4",
+                    contract=str((RECOVERY_CONTRACT if args.recovery else CONTRACT).relative_to(C.REPO)),
                     contract_status="FROZEN for live evaluation",
                     git_head=C.git_head(),
                     git_status_porcelain=C.git_status_porcelain(),
@@ -107,9 +126,20 @@ def main() -> int:
     try:
         for suite in ("cs4_selftest.py", "cs12r_selftest.py",
                       "cs3r_selftest.py"):
+            host_before = I.DIAG.host_snapshot()
+            cpu_start = time.process_time()
+            wall_start = time.perf_counter()
             result = subprocess.run([sys.executable, str(HERE / suite)],
                                     cwd=HERE, capture_output=True, text=True,
                                     timeout=3600)
+            suite_diagnostic = dict(suite=suite, wall_s=time.perf_counter()-wall_start,
+                                    parent_process_cpu_s=time.process_time()-cpu_start,
+                                    host_before=host_before,
+                                    host_after=I.DIAG.host_snapshot(),
+                                    returncode=result.returncode)
+            if args.recovery:
+                C.save_json(evidence / f"{suite.removesuffix('.py')}_host.json",
+                            suite_diagnostic)
             (evidence / f"{suite.removesuffix('.py')}.log").write_text(
                 result.stdout + result.stderr)
             if result.returncode:

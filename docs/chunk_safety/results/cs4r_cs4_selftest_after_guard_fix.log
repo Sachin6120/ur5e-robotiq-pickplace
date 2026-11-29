@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 113, in main
+    I.prepare()
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_integration.py", line 151, in prepare
+    raise RuntimeError(f"{case}: geometric preparation time exceeded")
+RuntimeError: I1: geometric preparation time exceeded
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 129, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 115, in main
+    assert "I2" in str(exc)
+           ^^^^^^^^^^^^^^^^
+AssertionError

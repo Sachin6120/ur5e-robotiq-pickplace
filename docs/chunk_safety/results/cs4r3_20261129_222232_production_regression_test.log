@@ -1,0 +1,10 @@
+Starting >>> ur5e_robotiq_description
+Starting >>> gz_joint_cmd_probe
+Finished <<< gz_joint_cmd_probe [0.07s]
+Finished <<< ur5e_robotiq_description [0.11s]
+Starting >>> ur5e_robotiq_moveit_config
+Finished <<< ur5e_robotiq_moveit_config [0.04s]
+Starting >>> ur5e_pick_place
+Finished <<< ur5e_pick_place [6.40s]
+
+Summary: 4 packages finished [7.35s]

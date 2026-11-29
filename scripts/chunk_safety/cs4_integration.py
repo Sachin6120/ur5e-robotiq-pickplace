@@ -11,6 +11,7 @@ from __future__ import annotations
 import hashlib
 import json
 from dataclasses import dataclass
+from pathlib import Path
 
 import numpy as np
 from scipy.interpolate import CubicHermiteSpline
@@ -21,6 +22,7 @@ import cs3_cases as K
 import cs3_dynamics as D
 import cs3_filter as F
 import cs3_geometry as G
+import cs4_diagnostics as DIAG
 
 CASES = ("I0", "I1", "I2")
 REPETITIONS = 3
@@ -124,12 +126,14 @@ def _seam_acceleration(plan: list[C.Chunk], p0: list[float]) -> list[float]:
     return peaks
 
 
-def prepare(model: G.RobotModel | None = None,
-            p0: list[float] | None = None) -> dict[str, PreparedCase]:
+def _prepare(model: G.RobotModel | None = None,
+             p0: list[float] | None = None,
+             diagnostics: list | None = None) -> dict[str, PreparedCase]:
     """Return only feasible, accepted publication plans; otherwise raise."""
     model = model or G.load_model()
     p0 = p0 or C.load_p0()
     out = {}
+    diagnostics = [] if diagnostics is None else diagnostics
     paired_raw = []
     for case, condition in (("I0", "M1"), ("I1", "M2")):
         plan, raw, metadata = _paired_plan(condition, p0)
@@ -137,7 +141,7 @@ def prepare(model: G.RobotModel | None = None,
                             for p in chunk.points] for chunk in raw])
         candidates = [_candidate(case, chunk, plan[k-1] if k else None, p0)
                       for k, chunk in enumerate(plan)]
-        decisions = [F.evaluate(candidate, F.CS3_ZONE, model, p0)
+        decisions = [DIAG.evaluate(candidate, F.CS3_ZONE, model, p0, diagnostics)
                      for candidate in candidates]
         if not all(d.accepted and d.clearance is not None and
                    d.clearance.certified_clearance_m > F.CLEARANCE_MARGIN_M
@@ -159,6 +163,7 @@ def prepare(model: G.RobotModel | None = None,
             smoothing_metadata=metadata, seam_acceleration_rad_s2=
             _seam_acceleration(plan, p0),
             decisions=[d.as_dict() for d in decisions], dynamics=dynamics,
+            candidate_diagnostics=[r for r in diagnostics if r["candidate_case"] == case],
             accepted_min_certified_clearance_m=min(
                 d.clearance.certified_clearance_m for d in decisions),
             max_filter_latency_s=max(d.processing_latency_s for d in decisions)))
@@ -176,11 +181,13 @@ def prepare(model: G.RobotModel | None = None,
     # replacement is evaluated and rejected; F1 is independently filtered.
     active = K.build_case("Z5", p0, recovery=True)["plan"][0]
     active_candidate = _candidate("I2", active, None, p0)
-    accepted = F.evaluate(active_candidate, F.CS3_ZONE, model, p0)
+    accepted = DIAG.evaluate(active_candidate, F.CS3_ZONE, model, p0, diagnostics)
     unsafe_candidate = _unsafe_smoothed(p0, active)
-    rejected = F.evaluate(unsafe_candidate, F.CS3_ZONE, model, p0)
+    rejected = DIAG.evaluate(unsafe_candidate, F.CS3_ZONE, model, p0, diagnostics)
     fallback = F.select_fallback("I2", active_candidate,
-                                 K.Z5_REJECTION_TIME_S, F.CS3_ZONE, model, p0)
+                                 K.Z5_REJECTION_TIME_S, F.CS3_ZONE, model, p0,
+                                 evaluate_fn=lambda candidate, zone, model, p0:
+                                 DIAG.evaluate(candidate, zone, model, p0, diagnostics))
     if not accepted.accepted or rejected.accepted or F.REASON_ZONE not in rejected.reasons:
         raise RuntimeError("I2: accepted/unsafe geometric decisions differ from contract")
     if (not fallback.validated or fallback.kind != F.FALLBACK_ACTIVE_TAIL or
@@ -199,6 +206,7 @@ def prepare(model: G.RobotModel | None = None,
     out["I2"] = PreparedCase([active], dict(
         case="I2", published_plan_sha256=plan_hash([active]),
         decisions=[accepted.as_dict(), rejected.as_dict()],
+        candidate_diagnostics=[r for r in diagnostics if r["candidate_case"].startswith("I2")],
         fallback=fallback.as_dict(), dynamics=dynamics,
         accepted_min_certified_clearance_m=min(
             accepted.clearance.certified_clearance_m,
@@ -207,3 +215,19 @@ def prepare(model: G.RobotModel | None = None,
         max_filter_latency_s=max(accepted.processing_latency_s,
                                  rejected.processing_latency_s)))
     return out
+
+
+def prepare(model: G.RobotModel | None = None,
+            p0: list[float] | None = None,
+            diagnostics: list | None = None,
+            diagnostics_path: Path | None = None) -> dict[str, PreparedCase]:
+    """Prepare plans, persisting completed candidate diagnostics on failure."""
+    records = [] if diagnostics is None else diagnostics
+    try:
+        return _prepare(model, p0, records)
+    except Exception as exc:
+        try:
+            DIAG.persist_failure(records, str(exc), diagnostics_path)
+        except Exception as persistence_error:
+            exc.add_note(f"diagnostic persistence failed: {persistence_error!r}")
+        raise

@@ -1,0 +1,52 @@
+test_corrected_Z4_adoption_seam_matches_Z0s (__main__.CorrectedZ4PreservesTheExperimentTests.test_corrected_Z4_adoption_seam_matches_Z0s)
+The whole point: after prepositioning, Z4's first seam is the same ... ok
+test_corrected_Z4_is_still_a_near_boundary_acceptance (__main__.CorrectedZ4PreservesTheExperimentTests.test_corrected_Z4_is_still_a_near_boundary_acceptance) ... ok
+test_offline_only_default_mode_is_the_frozen_construction (__main__.CorrectedZ4PreservesTheExperimentTests.test_offline_only_default_mode_is_the_frozen_construction) ... ok
+test_the_replacement_seams_are_checked_across_the_jitter_grid (__main__.CorrectedZ4PreservesTheExperimentTests.test_the_replacement_seams_are_checked_across_the_jitter_grid)
+The dynamic gate must cover the same adoption-jitter window the ... ok
+test_the_six_chunks_and_the_offset_are_bit_for_bit_unchanged (__main__.CorrectedZ4PreservesTheExperimentTests.test_the_six_chunks_and_the_offset_are_bit_for_bit_unchanged) ... ok
+test_whole_corrected_campaign_is_dynamically_feasible (__main__.CorrectedZ4PreservesTheExperimentTests.test_whole_corrected_campaign_is_dynamically_feasible) ... ok
+test_zone_and_every_threshold_are_untouched (__main__.CorrectedZ4PreservesTheExperimentTests.test_zone_and_every_threshold_are_untouched) ... ok
+test_an_empty_campaign_passes_no_live_gate (__main__.EvidenceSemanticsTests.test_an_empty_campaign_passes_no_live_gate)
+The vacuity failure: `all(... for run in [])` is True. No gate ... ok
+test_complete_clean_campaign_can_pass_every_gate (__main__.EvidenceSemanticsTests.test_complete_clean_campaign_can_pass_every_gate)
+The strict evidence rule must still be satisfiable, or it would be ... ok
+test_fallback_claim_is_split_into_three_separable_gates (__main__.EvidenceSemanticsTests.test_fallback_claim_is_split_into_three_separable_gates)
+The frozen gate reported PASS from offline evidence while Z5 had ... ok
+test_incomplete_campaign_is_reported_as_incomplete (__main__.EvidenceSemanticsTests.test_incomplete_campaign_is_reported_as_incomplete) ... ok
+test_measured_rest_is_measured_not_commanded (__main__.EvidenceSemanticsTests.test_measured_rest_is_measured_not_commanded) ... ok
+test_missing_dynamic_record_is_absence_not_pass (__main__.EvidenceSemanticsTests.test_missing_dynamic_record_is_absence_not_pass) ... ok
+test_not_run_regression_is_distinguished_from_a_failure (__main__.EvidenceSemanticsTests.test_not_run_regression_is_distinguished_from_a_failure) ... ok
+test_offline_derived_gates_declare_their_provenance (__main__.EvidenceSemanticsTests.test_offline_derived_gates_declare_their_provenance) ... ok
+test_two_of_nine_runs_cannot_qualify_anything_live (__main__.EvidenceSemanticsTests.test_two_of_nine_runs_cannot_qualify_anything_live) ... ok
+test_degenerate_segments_are_refused_not_guessed (__main__.HermiteVelocityModelTests.test_degenerate_segments_are_refused_not_guessed) ... ok
+test_endpoints_are_the_commanded_waypoint_velocities (__main__.HermiteVelocityModelTests.test_endpoints_are_the_commanded_waypoint_velocities) ... ok
+test_exact_bound_is_never_below_a_dense_sampled_maximum (__main__.HermiteVelocityModelTests.test_exact_bound_is_never_below_a_dense_sampled_maximum) ... ok
+test_interior_extremum_is_found_where_sampling_would_straddle_it (__main__.HermiteVelocityModelTests.test_interior_extremum_is_found_where_sampling_would_straddle_it)
+A 2 ms sampled maximum on a 50 ms segment can miss the peak; the ... ok
+test_zero_endpoint_velocity_step_has_closed_form_peak (__main__.HermiteVelocityModelTests.test_zero_endpoint_velocity_step_has_closed_form_peak)
+A step of delta over h with zero velocity at both ends peaks at ... ok
+test_frozen_Z4_predicts_a_reference_velocity_above_the_abort (__main__.OriginalZ4FailureRegressionTests.test_frozen_Z4_predicts_a_reference_velocity_above_the_abort) ... ok
+test_frozen_Z4_starts_from_the_unshifted_posture (__main__.OriginalZ4FailureRegressionTests.test_frozen_Z4_starts_from_the_unshifted_posture)
+The defect itself: commanded waypoints carry the offset, the ... ok
+test_model_sits_above_the_measured_abort_ramp (__main__.OriginalZ4FailureRegressionTests.test_model_sits_above_the_measured_abort_ramp)
+Compared with `Z4_rep1`'s three recorded reference velocities, the ... ok
+test_the_campaign_dynamic_gate_refuses_the_frozen_construction (__main__.OriginalZ4FailureRegressionTests.test_the_campaign_dynamic_gate_refuses_the_frozen_construction) ... ok
+test_the_defective_plan_is_refused_before_publication (__main__.OriginalZ4FailureRegressionTests.test_the_defective_plan_is_refused_before_publication) ... ok
+test_the_frozen_waypoint_level_guard_cannot_see_the_defect (__main__.OriginalZ4FailureRegressionTests.test_the_frozen_waypoint_level_guard_cannot_see_the_defect)
+`assert_plan_within_envelope` is unchanged and still passes the ... ok
+test_a_transition_outside_the_frozen_envelope_cannot_be_built (__main__.PrepositioningTransitionTests.test_a_transition_outside_the_frozen_envelope_cannot_be_built) ... ok
+test_transition_duration_and_hold_are_declared_constants (__main__.PrepositioningTransitionTests.test_transition_duration_and_hold_are_declared_constants) ... ok
+test_transition_is_dynamically_feasible_with_wide_margin (__main__.PrepositioningTransitionTests.test_transition_is_dynamically_feasible_with_wide_margin) ... ok
+test_transition_is_geometrically_certified_like_any_candidate (__main__.PrepositioningTransitionTests.test_transition_is_geometrically_certified_like_any_candidate) ... ok
+test_transition_peak_velocity_matches_the_quintic_closed_form (__main__.PrepositioningTransitionTests.test_transition_peak_velocity_matches_the_quintic_closed_form)
+1.875*|offset|/T, and BELOW the frozen reference motion's own peak ... ok
+test_transition_runs_from_P0_at_rest_to_the_shifted_posture_at_rest (__main__.PrepositioningTransitionTests.test_transition_runs_from_P0_at_rest_to_the_shifted_posture_at_rest) ... ok
+test_a_draft_recovery_contract_blocks_the_recovery_campaign (__main__.RecoveryContractGuardTests.test_a_draft_recovery_contract_blocks_the_recovery_campaign) ... skipped 'manual freeze completed; draft refusal is inapplicable'
+test_offline_only_never_needs_a_freeze_and_launches_nothing (__main__.RecoveryContractGuardTests.test_offline_only_never_needs_a_freeze_and_launches_nothing) ... ok
+test_the_recovery_contract_exists_and_retains_the_frozen_quantities (__main__.RecoveryContractGuardTests.test_the_recovery_contract_exists_and_retains_the_frozen_quantities) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 172.289s
+
+OK (skipped=1)

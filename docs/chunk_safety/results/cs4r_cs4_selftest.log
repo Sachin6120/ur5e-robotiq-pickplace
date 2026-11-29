@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 129, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 30, in main
+    assert not Campaign.contract_frozen()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

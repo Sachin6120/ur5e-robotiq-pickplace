@@ -1,0 +1,15 @@
+build/ur5e_pick_place/Testing/20261129-2122/Test.xml: 12 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/edge_line_tls_test.gtest.xml: 16 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/m3_perceived_yaw_test.gtest.xml: 14 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/m3_startup_m1_test.gtest.xml: 10 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/mask_orientation_test.gtest.xml: 18 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/object_detector_d10_test.gtest.xml: 6 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/object_position_world_test.gtest.xml: 6 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/pixel_centre_shadow_test.gtest.xml: 4 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/planning_scene_manager_test.gtest.xml: 32 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/transport_coordinator_test.gtest.xml: 56 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/transport_executor_settle_test.gtest.xml: 5 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/transport_path_monitor_logic_test.gtest.xml: 33 tests, 0 errors, 0 failures, 0 skipped
+build/ur5e_pick_place/test_results/ur5e_pick_place/transport_reactive_stop_test.gtest.xml: 32 tests, 0 errors, 0 failures, 0 skipped
+
+Summary: 244 tests, 0 errors, 0 failures, 0 skipped

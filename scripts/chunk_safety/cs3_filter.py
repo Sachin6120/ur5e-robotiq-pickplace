@@ -451,7 +451,8 @@ class PathClearance:
 
 
 def path_clearance(model: G.RobotModel, times: np.ndarray, samples: np.ndarray,
-                   speeds: np.ndarray, zone: G.KeepOutZone) -> PathClearance:
+                   speeds: np.ndarray, zone: G.KeepOutZone,
+                   cache: dict | None = None) -> PathClearance:
     """Lower bound on the TRUE continuous-time clearance of a sampled path.
 
     Clearance is 1-Lipschitz in the Cartesian displacement of the enclosures,
@@ -471,7 +472,17 @@ def path_clearance(model: G.RobotModel, times: np.ndarray, samples: np.ndarray,
         raise ValueError("times and samples must be non-empty and the same length")
     if len(speeds) != len(samples):
         raise ValueError("velocities must accompany every sample")
-    per_sample = [G.configuration_clearance(model, row, zone) for row in samples]
+    if cache is None:
+        per_sample = [G.configuration_clearance(model, row, zone) for row in samples]
+    else:
+        per_sample = []
+        for row in samples:
+            key = np.asarray(row, dtype=np.float64).tobytes()
+            clearance = cache.get(key)
+            if clearance is None:
+                clearance = G.configuration_clearance(model, row, zone)
+                cache[key] = clearance
+            per_sample.append(clearance)
     sampled = [c.clearance_m for c in per_sample]
     worst_index = int(np.argmin(sampled))
     per_link: dict = {}
@@ -514,6 +525,8 @@ class Decision:
     processing_latency_s: float
     zone: dict
     candidate: dict
+    geometry_evaluations: int = 0
+    cache_hits: int = 0
 
     def as_dict(self) -> dict:
         return dict(accepted=self.accepted, reasons=list(self.reasons),
@@ -528,7 +541,7 @@ class Decision:
 
 def evaluate(candidate: Candidate, zone: G.KeepOutZone = CS3_ZONE,
              model: G.RobotModel | None = None, p0=None,
-             dt: float = SAMPLE_DT_S) -> Decision:
+             dt: float = SAMPLE_DT_S, *, memoize: bool = True) -> Decision:
     """ACCEPT or REJECT one candidate. Deterministic for identical input.
 
     Accepted only if the candidate is structurally sound, inside the CS3
@@ -545,6 +558,7 @@ def evaluate(candidate: Candidate, zone: G.KeepOutZone = CS3_ZONE,
                         time.perf_counter() - started, zone.as_dict(),
                         candidate.as_dict())
     worst: PathClearance | None = None
+    clearance_cache = {} if memoize else None
     evaluated = 0
     body_times, body_samples, body_speeds = chunk_body_samples(candidate, dt)
     for start in candidate.start_states():
@@ -564,7 +578,7 @@ def evaluate(candidate: Candidate, zone: G.KeepOutZone = CS3_ZONE,
             detail.extend(envelope_detail)
             break
         worst = PathClearance.worse(worst, path_clearance(model, times, samples,
-                                                          speeds, zone))
+                                                          speeds, zone, clearance_cache))
     if not reasons and worst is not None and \
             worst.certified_clearance_m <= CLEARANCE_MARGIN_M:
         reasons.append(REASON_ZONE)
@@ -576,7 +590,11 @@ def evaluate(candidate: Candidate, zone: G.KeepOutZone = CS3_ZONE,
     return Decision(accepted=not reasons, reasons=reasons, detail=detail,
                     clearance=worst, start_states_evaluated=evaluated,
                     processing_latency_s=time.perf_counter() - started,
-                    zone=zone.as_dict(), candidate=candidate.as_dict())
+                    zone=zone.as_dict(), candidate=candidate.as_dict(),
+                    geometry_evaluations=(len(clearance_cache) if memoize else
+                                          (worst.samples if worst else 0)),
+                    cache_hits=((worst.samples - len(clearance_cache)) if
+                                memoize and worst else 0))
 
 
 # --------------------------------------------------------------------------
@@ -689,7 +707,8 @@ def peak_abs_acceleration(candidate: Candidate, dt: float = SAMPLE_DT_S) -> floa
 
 def select_fallback(case: str, active: Candidate | None, rejection_time_s: float,
                     zone: G.KeepOutZone = CS3_ZONE,
-                    model: G.RobotModel | None = None, p0=None) -> Fallback:
+                    model: G.RobotModel | None = None, p0=None,
+                    evaluate_fn=None) -> Fallback:
     """Ordered, predeclared fallback selection. No search, no tuning.
 
     F1  the remaining tail of the already-adopted trajectory, which under the
@@ -701,6 +720,7 @@ def select_fallback(case: str, active: Candidate | None, rejection_time_s: float
         limitation reported. The campaign refuses to launch in that state.
     """
     model = model or G.load_model()
+    evaluate_fn = evaluate if evaluate_fn is None else evaluate_fn
     detail: list = []
     brake_start: StartState | None = None
     if active is not None:
@@ -709,7 +729,7 @@ def select_fallback(case: str, active: Candidate | None, rejection_time_s: float
         except ValueError as exc:
             detail.append(f"F1 unavailable: {exc}")
         else:
-            decision = evaluate(tail, zone, model, p0)
+            decision = evaluate_fn(tail, zone, model, p0)
             if decision.accepted:
                 return Fallback(FALLBACK_ACTIVE_TAIL, True, [], decision.clearance,
                                 tail.waypoints, None,
@@ -723,7 +743,7 @@ def select_fallback(case: str, active: Candidate | None, rejection_time_s: float
                         detail + ["NO VALIDATED FALLBACK: experimental execution "
                                   "must be prevented and the limitation reported"])
     brake = bounded_brake_candidate(f"{case}_F2", brake_start)
-    decision = evaluate(brake, zone, model, p0)
+    decision = evaluate_fn(brake, zone, model, p0)
     peak = peak_abs_acceleration(brake)
     if decision.accepted and peak <= FALLBACK_MAX_ABS_ACC_RAD_S2:
         return Fallback(FALLBACK_BOUNDED_BRAKE, True, [], decision.clearance,

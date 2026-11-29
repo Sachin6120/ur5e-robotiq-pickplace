@@ -415,7 +415,23 @@ class RobotModel:
             raise RuntimeError(f"robot model lacks arm joints {missing}")
         if BASE_FRAME not in self.links:
             raise RuntimeError(f"robot model lacks the CS3 base frame {BASE_FRAME}")
+        # These terms depend only on the URDF axis, not on a sampled joint
+        # configuration. Reuse the exact Rodrigues operands for every FK call.
+        self._rotation_terms = {}
+        for joint in self.joints.values():
+            if joint.kind in ("revolute", "continuous") and joint.axis is not None:
+                axis = np.asarray(joint.axis, float)
+                norm = float(np.linalg.norm(axis))
+                if not math.isfinite(norm) or norm <= 0.0:
+                    raise ValueError("joint axis must be finite and non-zero")
+                k = axis / norm
+                K = np.array([[0.0, -k[2], k[1]],
+                              [k[2], 0.0, -k[0]],
+                              [-k[1], k[0], 0.0]])
+                self._rotation_terms[joint.name] = (K, K @ K)
         self.capsules = self._build_capsules()
+        self._capsule_endpoints = {name: capsule.endpoints()
+                                   for name, capsule in self.capsules.items()}
         self.joint_reach_bound_m = self._joint_reach_bounds()
 
     # -- enclosures ------------------------------------------------------
@@ -461,7 +477,9 @@ class RobotModel:
         if joint.axis is None:
             raise RuntimeError(f"{joint.name}: {joint.kind} joint without an axis")
         if joint.kind in ("revolute", "continuous"):
-            motion = homogeneous(axis_angle_matrix(joint.axis, value), [0.0, 0.0, 0.0])
+            K, K2 = self._rotation_terms[joint.name]
+            rotation = np.eye(3) + math.sin(value) * K + (1.0 - math.cos(value)) * K2
+            motion = homogeneous(rotation, [0.0, 0.0, 0.0])
         elif joint.kind == "prismatic":
             unit = joint.axis / float(np.linalg.norm(joint.axis))
             motion = homogeneous(np.eye(3), unit * value)
@@ -497,7 +515,7 @@ class RobotModel:
         for name in MODELLED_LINKS:
             capsule = self.capsules[name]
             T = transforms[name]
-            a, b = capsule.endpoints()
+            a, b = self._capsule_endpoints[name]
             placed.append((name, T[:3, :3] @ a + T[:3, 3],
                            T[:3, :3] @ b + T[:3, 3], capsule.radius))
         return placed
@@ -680,7 +698,7 @@ def _point_box_distance_scalar(px: float, py: float, pz: float,
     return math.sqrt(ex * ex + ey * ey + ez * ez)
 
 
-def segment_box_distance(a, b, lower, hi) -> tuple[float, np.ndarray]:
+def _segment_box_distance_core(a, b, lower, hi):
     """EXACT minimum distance from the segment a--b to the box, and where.
 
     Write p(t) = a + t(b-a) for t in [0,1]. The squared distance to the box is
@@ -694,10 +712,12 @@ def segment_box_distance(a, b, lower, hi) -> tuple[float, np.ndarray]:
     iteration count, and bit-reproducible for identical input.
     """
     A, B = np.asarray(a, float), np.asarray(b, float)
-    if not (np.isfinite(A).all() and np.isfinite(B).all()):
-        raise ValueError("segment endpoints must be finite")
     ax, ay, az = float(A[0]), float(A[1]), float(A[2])
-    dx, dy, dz = float(B[0]) - ax, float(B[1]) - ay, float(B[2]) - az
+    bx, by, bz = float(B[0]), float(B[1]), float(B[2])
+    if not (math.isfinite(ax) and math.isfinite(ay) and math.isfinite(az) and
+            math.isfinite(bx) and math.isfinite(by) and math.isfinite(bz)):
+        raise ValueError("segment endpoints must be finite")
+    dx, dy, dz = bx - ax, by - ay, bz - az
     lo = (float(lower[0]), float(lower[1]), float(lower[2]))
     up = (float(hi[0]), float(hi[1]), float(hi[2]))
     axes = ((ax, dx, lo[0], up[0]), (ay, dy, lo[1], up[1]), (az, dz, lo[2], up[2]))
@@ -731,7 +751,13 @@ def segment_box_distance(a, b, lower, hi) -> tuple[float, np.ndarray]:
                                              az + candidate * dz, lo, up)
             if got < best_value:
                 best_value, best_t = got, candidate
-    return best_value, A + best_t * (B - A)
+    return best_value, best_t, A, B
+
+
+def segment_box_distance(a, b, lower, hi) -> tuple[float, np.ndarray]:
+    """Exact distance and witness, preserving the public scalar API."""
+    distance, t, A, B = _segment_box_distance_core(a, b, lower, hi)
+    return distance, A + t * (B - A)
 
 
 _DEPTH_SAMPLES = 65
@@ -773,21 +799,23 @@ def configuration_clearance(model: RobotModel, arm_q,
     Positive means every enclosure is outside the zone by that margin.
     Zero or negative means an enclosure touches or enters the zone.
     """
-    lo, hi = zone.bounds()
+    lo, hi = zone.lower, zone.upper
     worst = math.inf
     worst_link = ""
-    worst_point = np.zeros(3)
+    worst_segment = None
     depth = 0.0
     per_link: dict[str, float] = {}
     for link, a, b, radius in model.capsules_in_base(arm_q):
-        distance, point = segment_box_distance(a, b, lo, hi)
+        distance, t, A, B = _segment_box_distance_core(a, b, lo, hi)
         clearance = distance - radius
         per_link[link] = clearance
         if clearance < worst:
-            worst, worst_link, worst_point = clearance, link, point
+            worst, worst_link, worst_segment = clearance, link, (A, B, t)
         if clearance < 0.0:
             depth = max(depth, radius - distance,
                         segment_box_depth(a, b, lo, hi) + radius)
+    A, B, t = worst_segment
+    worst_point = A + t * (B - A)
     return ConfigurationClearance(clearance_m=float(worst), link=worst_link,
                                   witness=tuple(float(v) for v in worst_point),
                                   penetration_depth_m=float(depth),
