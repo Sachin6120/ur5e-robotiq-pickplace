@@ -11,6 +11,52 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS4R final integrated qualification — PASS / LIVE — CURRENT AUTHORITY
+
+The single explicitly authorized recovery campaign ran at frozen HEAD
+`3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10` on
+`feature/chunk-safety`, using the sourced ROS overlay and exact
+`python3 scripts/chunk_safety/cs4_campaign.py --recovery` command. Its
+preserved raw evidence is
+`evidence/cs4r_integrated_campaign_20261129_230043/`; the full closeout,
+gate provenance, nine-run table, and measured figures are in
+`CS4R_RESULTS.md`. The analyzer reports **PASS, 10/10 gates** and **9/9 valid
+live runs** in I0/I1/I2 round-robin order, with no abort, invalid run,
+automatic retry, threshold relaxation, or further optimization.
+
+All mandatory campaign selftests (CS4, CS12R, CS3R), clean-slate assertion,
+controller readiness, and preflight passed. The inherited CS3 selftest passed
+in the separately preserved frozen-HEAD offline validation. All 13 live
+preparation candidates stayed within the **3.0 s** gate; the maximum was
+**1.285376493 s**, with candidate diagnostics persisted before execution.
+The CS4 forced-failure selftest verified on-disk candidate diagnostics before
+a preparation-time exception escapes. Teardown left an empty simulator
+process census. The production regression then passed **244/244, 0 errors,
+0 failures, 0 skips**.
+
+The three measured I0→I1 paired worst-window acceleration reductions were
+**93.995%, 94.289%, and 93.563%**, each above the frozen 50% minimum.
+There were **zero detected measured zone-penetration samples**. Minimum
+measured clearance was **0.091004910 m** against the **0.050 m** floor and
+**0.091004581 m** accepted certified bound. Maximum sampled
+controller-reference velocity was **0.354184 rad/s** against <0.5 rad/s;
+maximum analyzer-paired tracking error was **0.005001 rad** against
+≤0.010 rad. All three unsafe smoothed I2 replacements were withheld from
+publication and loopback, and all three independently validated F1 tails
+reached measured position and velocity rest. The nominal offline reduction
+was **95.2127%**; the measured reductions above are separate live evidence.
+
+**Principal blocker: none for the declared CS4R nine-run qualification.**
+The earlier CS4 prelaunch **FAIL / INCOMPLETE** result below remains the
+verdict of its original attempt; CS4R does not rewrite it. The historical
+5.327 s latency excursion and CS4R.2 I1 latency cause remain unconfirmed.
+The approximately 1.0 s engineering latency target was missed by several
+live candidates, while the official 3.0 s gate passed. Claims are limited to
+the tested Gazebo scenario and sampled measurements. No files were staged,
+committed, or pushed; manual staging commands appear in `CS4R_RESULTS.md`.
+
+---
+
 ## 2026-11-29 CS4 integrated motion qualification — FAIL / INCOMPLETE — CURRENT AUTHORITY
 
 The frozen CS4 contract and implementation are at
