@@ -11,6 +11,144 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS3R safety-zone qualification recovery — DRAFT / OFFLINE ONLY — CURRENT TASK
+
+**This section is the current TASK, not a result.** The current AUTHORITY for
+the CS3 verdict is the CS3 section immediately below, which stands unchanged:
+**FAIL / LIVE**. CS3 is not reclassified, no original run is excluded, and
+`CS03_ZONES_CONTRACT.md`, `CS3_RESULTS.md`, the CS3 plots and
+`evidence/cs3_zones_campaign_20261129_134906/` are untouched. No CS3R
+campaign has run and no simulator was launched for this work.
+
+The recovery contract is drafted at `docs/chunk_safety/CS3R_RECOVERY_CONTRACT.md`
+with the banner `**Status: DRAFT — NOT FROZEN.**`, and
+`cs3_campaign.py --recovery` refuses that banner without creating an evidence
+directory. Manual freeze and a separate explicit live authorization are both
+still outstanding.
+
+**Root cause, validated offline.** CS3's `Z4_rep1` aborted because Z4's
+−0.055 rad constant offset is applied to the commanded waypoints but not to
+the robot's start state, so the controller had to close 0.055 rad inside the
+first 50 ms interval. The new exact cubic-Hermite model
+(`scripts/chunk_safety/cs3_dynamics.py`) puts that seam's interpolated
+reference velocity at **1.650017 rad/s** on `shoulder_lift_joint`, 330 % of
+the inherited 0.5 rad/s abort threshold. The frozen run aborted 5.5 ms into
+that 50 ms segment at 0.647758 rad/s, so the measurement is a lower bound on
+the segment peak, not its maximum.
+
+**The correction.** Z4 gains a declared quintic prepositioning transition
+from P0 at rest to P0+offset at rest — **1.000 s plus a 0.500 s
+zero-velocity hold**, built with the CS12R-qualified
+`cs12_smoothing.quintic_splice`, peak commanded velocity **0.103125 rad/s**
+(below the frozen reference motion's own 0.109375 rad/s) — and chunk 0 is
+then certified from the posture the robot actually holds. The six chunks, the
+−0.055 rad offset, `CS3_ZONE_A`, the 50 mm margin, the 0.010 rad tracking
+allowance and the 0.5 rad/s abort are all bit-for-bit unchanged. The
+corrected Z4 seam is numerically identical to Z0's: step 2.000229×10⁻⁶ rad,
+interpolated peak **0.113773 rad/s**.
+
+**Measured before/after on the certified geometry, reported not glossed.**
+Z4's worst certified clearance moves from **+0.060631 m to +0.068051 m** —
+the near-boundary margin above the 50 mm requirement grows from 10.63 mm to
+18.05 mm. Chunks 1–5 are unchanged to six decimal places; only the first
+seam moved. The frozen figure was depressed by the filter's conservative
+interval-motion term evaluated over the spurious 0.055 rad adoption step, so
+part of the frozen “nearness” was an artifact of the defect. The acceptance
+is still inside the declared near band and still 22.95 mm tighter than Z0's
++0.091005 m, so the near-boundary experiment is retained.
+
+**New gates and corrected evidence semantics.** A pre-publication dynamic
+gate checks the controller-interpolated reference velocity — actual initial
+configuration, first-point adoption blend, interior cubic extrema,
+replacement seams across the full 51-state jitter grid, the transition and
+the fallback — and refuses to launch at the inherited threshold; the frozen
+construction is now refused with a non-zero exit and that refusal is pinned
+as a regression test. The analyzer's `fallback_validated_and_reached_rest`
+is split into `fallback_offline_validated` (offline),
+`fallback_live_withheld_and_continued` (live) and
+`fallback_reached_measured_rest` (live + measured); every gate declares its
+provenance; no `live` gate can PASS unless all nine declared runs executed;
+and the production regression now runs whenever teardown is clean, with
+`not_run` distinguished from `failed`.
+
+**A finding independent of the Z4 defect.** The campaign-worst predicted
+interpolated velocity is **0.273407 rad/s** (54.7 % of the abort threshold),
+from chunk 3's adoption blend at the extreme of the declared ±50 ms
+adoption-jitter window — in Z0 as much as in Z4. Measured jitter in both
+frozen runs was 0.0 ms, so the frozen campaign measured 0.109375 rad/s. No
+threshold was changed on account of this.
+
+**Required next step.** Manual review and freeze of the recovery contract,
+then explicit live authorization for a complete new nine-run campaign
+(`cs3_campaign.py --recovery`). Offline qualification results are recorded in
+the contract; nothing here is a live result.
+
+---
+
+## 2026-11-29 CS3 virtual safety-zone enforcement live evaluation — FAIL / LIVE — CURRENT AUTHORITY
+
+The frozen CS3 keep-out-zone contract and tooling are at
+`2a8c82b70792ff4abd0f1a13ee170ab948486c88` on `feature/chunk-safety`.
+Explicit live authorization was received. The campaign passed its selftest
+(43 tests, OK, 1 skipped), passed its offline gate on all six cases, reached a
+clean slate, launched Gazebo, passed CS0.3 preflight, and then executed
+**2 of the 9 declared live runs** before stopping. `CS3_RESULTS.md` is the
+full report and `evidence/cs3_zones_campaign_20261129_134906/` is its raw
+evidence.
+
+**Verdict: FAIL / LIVE.** `Z0_rep1` is valid: 6/6 chunks published and seen on
+wire, measured minimum clearance 0.09100491 m against a predicted certified
+0.09100458 m, zero zone penetration, peak tracking 0.0021930 rad over 3752
+samples with none above the 0.0100 rad allowance, endpoint error
+2.83×10⁻¹² rad. `Z4_rep1` **aborted 6 ms after its first publication** with
+`reference velocity exceeded 0.5 rad/s at sim 59.778`, having published 1 of
+6 chunks, and the campaign stopped per the no-automatic-retry rule. `Z5` never
+reached the simulator.
+
+**Three of the eleven frozen gates failed:** `every_run_valid`,
+`all_published_chunks_were_accepted` (count equality broken by the truncating
+abort — no unaccepted chunk was ever published) and `production_regression_244`
+(**not executed**; the campaign gates the 244-entry regression on a zero
+return code, so no regression evidence exists for this campaign). The other
+eight passed, with the caveat recorded in `CS3_RESULTS.md` that
+`unsafe_candidates_all_rejected`, `fallback_validated_and_reached_rest` and
+`filter_latency_within_declared_bound` are derived from the offline gate, not
+from live telemetry.
+
+**The filter itself behaved exactly as predeclared.** All six offline case
+decisions reproduce contract section 10 including its post-correction values:
+Z0 `+0.091005 … +0.184624`, Z1 `−0.095963`, Z2 `−0.095936`, Z3 `−0.096354`,
+Z4 `+0.060631 … +0.164660`, Z5 `+0.091005` then `−0.095963` with F1 validated
+at `+0.094522`. Both executed runs measured **zero zone penetration**, 0.000000 m
+maximum depth, and measured clearance above the predicted certified bound. The
+minimum measured clearance across the campaign is **0.09096809 m** (`Z4_rep1`),
+well above the 0.050 m margin. Worst per-candidate filter latency was
+**1.3714 s** against the declared 3.0 s preparation-time bound.
+
+**Principal blocker — a defect in Z4's case construction, not in the filter.**
+Validated by a controlled A/B inside this campaign's own evidence: Z4 applies a
+constant −0.055 rad offset to the commanded waypoints but not to the robot's
+actual start state, so the first waypoint at `time_from_start = 0.05 s` sits
+0.055 rad away from the current position, an implied 1.1 rad/s mean over that
+interval. The controller's interpolated reference velocity reached
+0.647759 rad/s and tripped the inherited 0.5 rad/s abort. `Z0_rep1` is the same
+plan with a zero offset: its first-waypoint step is 2×10⁻⁶ rad and its peak
+reference velocity 0.109375 rad/s, and it completed. The frozen envelope guard
+could not catch this: it checks *waypoint* velocities
+(`commanded_abs_vel_max` maximum 0.109 rad/s) and the offset's *position*
+magnitude against 0.06 rad, neither of which observes the interpolated seam
+velocity.
+
+**Not established by this campaign:** live withholding of the Z5 replacement
+and live F1 continuation to physical rest (Z5 never ran, so F1 is now
+offline-verified only, like F2); any repetition statistics (1 repetition of 2
+cases, not 3 of 3); and the production regression for this campaign. No
+threshold was relaxed, no case geometry was tuned, no run was retried, and no
+production, `cs03_*`, `cs04_*` or `cs12_*` file was modified. The CS12R, CS12,
+CS0.4 and CS0.3 verdicts are untouched.
+
+---
+
 ## 2026-11-29 CS12R recovery live evaluation — PASS / LIVE — CURRENT AUTHORITY
 
 The frozen CS12R observability recovery contract and tooling are at

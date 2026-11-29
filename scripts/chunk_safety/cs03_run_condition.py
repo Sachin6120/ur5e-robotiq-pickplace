@@ -302,11 +302,31 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
             verbose: bool = True, *, plan_override: list[C.Chunk] | None = None,
             condition_description: str | None = None,
             abort_velocity_rad_s: float | None = None,
-            require_initial_observability: bool = False) -> dict:
+            require_initial_observability: bool = False,
+            preposition: C.Chunk | None = None,
+            target_final_override: list[float] | None = None) -> dict:
     """Execute one (condition, repetition) and write its raw evidence.
 
     Returns a run record. `aborted` / `invalid_reasons` are populated rather
     than raising, so a bad run is recorded instead of disappearing.
+
+    `preposition` (CS3R only) is one additional trajectory published AFTER the
+    measured P0 settle and BEFORE the quiescent window, and settled against
+    its own final waypoint. It exists because a plan whose commanded
+    waypoints carry a constant position offset starts |offset| away from the
+    robot, and the controller's interpolation across that first seam is what
+    aborted CS3's Z4 run. The default is None, so every CS0.3, CS1/CS2 and
+    CS12R call is unaffected. It is published through the same `publish`
+    path as every other trajectory and settled with the same measured
+    `settle`, never a fixed sleep; its negative chunk index keeps it out of
+    the published-chunk count and the publication-jitter accounting, exactly
+    like the homing chunk.
+
+    `target_final_override` (CS3R only) replaces P0+DELTA as the posture the
+    recorded endpoint error is measured against, for a plan that was
+    deliberately shifted away from P0+DELTA. Reporting a shifted plan's
+    endpoint against the unshifted target would record the offset itself as
+    an error. The default is None, which keeps the frozen P0+DELTA target.
     """
     if condition not in C.CONDITIONS and plan_override is None:
         raise ValueError(f"unknown condition {condition!r}")
@@ -317,7 +337,11 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
         raise ValueError("plan must have consecutive chunk indices starting at zero")
     out_dir.mkdir(parents=True, exist_ok=True)
     p0 = C.load_p0()
-    target_final = [p0[i] + C.DELTA[i] for i in range(N)]
+    target_final = ([p0[i] + C.DELTA[i] for i in range(N)]
+                    if target_final_override is None
+                    else [float(v) for v in target_final_override])
+    if len(target_final) != N:
+        raise ValueError("target_final_override must be six joint values")
 
     record: dict = dict(
         condition=condition, condition_description=(condition_description or
@@ -332,6 +356,7 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
             abort_tracking_err_rad=C.ABORT_TRACKING_ERR_RAD,
             abort_velocity_rad_s=abort_velocity_rad_s,
             header_stamp="zero (controller start-now mode)"),
+        target_final_overridden=target_final_override is not None,
         aborted=False, abort_reason=None, invalid_reasons=[],
     )
 
@@ -353,6 +378,38 @@ def run_one(node: RunnerNode, condition: str, rep: int, out_dir: Path,
         if verbose:
             print(f"    {condition} rep{rep}: INVALID (settle failed)", flush=True)
         return record
+
+    # ---- CS3R prepositioning transition, if one was supplied -------------
+    # Published and SETTLED before the quiescent window, so the noise floor,
+    # the pre-command readiness gate and chunk 0's adoption are all taken at
+    # the posture the plan was actually certified from.
+    if preposition is not None:
+        if not preposition.points:
+            raise ValueError("preposition chunk has no waypoints")
+        if preposition.index >= 0:
+            raise ValueError("preposition chunk index must be negative so it "
+                             "is excluded from the published chunk count")
+        goal = list(preposition.points[-1].positions)
+        if len(goal) != N:
+            raise ValueError("preposition chunk waypoints must be six joints")
+        record["preposition"] = dict(
+            chunk_index=preposition.index, condition=preposition.condition,
+            n_points=len(preposition.points),
+            duration_s=preposition.points[-1].time_from_start_s,
+            pos_offset_applied=list(preposition.pos_offset_applied),
+            target=goal,
+            publication=node.publish(preposition))
+        settled = node.settle(goal, C.SETTLE_TIMEOUT_S
+                              + preposition.points[-1].time_from_start_s)
+        record["preposition"]["settle"] = settled
+        if not settled["settled"]:
+            record["invalid_reasons"].append(
+                f"prepositioning transition did not settle: {settled}")
+            C.save_json(out_dir / "run_record.json", record)
+            if verbose:
+                print(f"    {condition} rep{rep}: INVALID (preposition settle "
+                      f"failed)", flush=True)
+            return record
 
     # ---- quiescent window: the measured-velocity noise floor --------------
     node.cs_rows, node.js_rows, node.loopback = [], [], []
