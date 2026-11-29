@@ -168,11 +168,16 @@ colcon test --packages-select ur5e_pick_place
 colcon test-result --verbose
 ```
 
-No fresh CS qualification run is prescribed here. Read the
-[reproduction audit](docs/chunk_safety/PORTFOLIO_REPRODUCIBILITY.md) before
-using a campaign command: reports and selected plots are tracked, while
-per-run telemetry and analyzer JSON live in gitignored local `evidence/`.
-Some figures cannot be regenerated from a public clone alone.
+No fresh CS qualification run is prescribed here. The compact
+[CS12R, CS3R and CS4R evidence package](docs/chunk_safety/evidence/README.md)
+contains sanitized campaign manifests, analyzer results or a compact analyzer
+summary, quantitative CSVs, gate records, preflight records and regression
+summaries. Its [artifact manifest](docs/chunk_safety/evidence/MANIFEST.json)
+records source paths, frozen commits, hashes and reproduction requirements.
+The [reproduction guide](docs/chunk_safety/PORTFOLIO_REPRODUCIBILITY.md)
+distinguishes checks possible from a public clone from analysis that still
+requires the locally retained raw telemetry. The two CS12R paired figures
+can be regenerated from the public package; detailed live traces cannot.
 
 ## Limitations and research direction
 

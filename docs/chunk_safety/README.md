@@ -1,5 +1,29 @@
 # docs/chunk_safety — chunk-safety contracts and curated evidence
 
+## Current recovery campaign evidence
+
+The later CS12R, CS3R and CS4R recovery campaigns are qualified on separate
+live runs; earlier CS12, CS3 and CS4 failures remain separate verdicts. Start
+with [PROJECT_STATUS.md](PROJECT_STATUS.md) for current branch-specific
+status and the [reproduction guide](PORTFOLIO_REPRODUCIBILITY.md) for the
+public-versus-local boundary. The [compact public evidence package](evidence/README.md)
+contains sanitized manifests, analyzer results or a compact summary,
+quantitative CSVs, gate and regression records, plus the missing CS12R
+figures and paired-plot source. Its [manifest](evidence/MANIFEST.json)
+records original paths, frozen commits, hashes and transformations.
+
+| Qualified recovery | Report | Public evidence |
+| --- | --- | --- |
+| CS12R, 15/15 valid | [Results](CS12R_RESULTS.md) | [Records and plots](evidence/cs12r/) |
+| CS3R, 9/9 valid | [Results](CS3R_RESULTS.md) | [Records](evidence/cs3r/) |
+| CS4R, 9/9 valid | [Results](CS4R_RESULTS.md) | [Records](evidence/cs4r/) |
+
+The CS0.4 primary and supplementary contracts discussed below refer to two
+different, still-draft matrices; they do not describe the later CS4 integrated
+campaign.
+
+---
+
 **Start at [`PROJECT_STATUS.md`](PROJECT_STATUS.md)** — the local
 current-authority record for this CS0.x work: baseline and branch identity,
 what each milestone's state actually is, the active experimental contract with
@@ -26,9 +50,9 @@ spread against a 25 % target. See `CS03_RESULTS.md` §5.4 and §11.
 been started for either. Both contracts are drafts written before any run, in
 the same way `516d10e` froze CS0.3's contract before any CS0.3 run. Every
 quantitative figure in them is either carried over from CS0.3 with a citation,
-or an advance prediction explicitly labelled as one. There is no
-`CS04_RESULTS.md` and no `results/` entry for CS0.4, and nothing in either
-contract may be cited as a measurement.
+or an advance prediction explicitly labelled as one. Neither CS0.4 contract matrix has a result report or measured data.
+`CS04_RESULTS.md` records the later, distinct CS4 integrated attempt; nothing
+in either draft CS0.4 contract may be cited as a measurement.
 
 ### The two CS0.4 campaigns answer different questions
 

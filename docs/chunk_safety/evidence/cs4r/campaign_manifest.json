@@ -1,0 +1,101 @@
+{
+  "stage": "CS4R",
+  "contract": "docs/chunk_safety/CS4R_RECOVERY_CONTRACT.md",
+  "contract_status": "FROZEN for live evaluation",
+  "git_head": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+  "cases": [
+    "I0",
+    "I1",
+    "I2"
+  ],
+  "repetitions": 3,
+  "declared_runs": [
+    "I0_rep1",
+    "I1_rep1",
+    "I2_rep1",
+    "I0_rep2",
+    "I1_rep2",
+    "I2_rep2",
+    "I0_rep3",
+    "I1_rep3",
+    "I2_rep3"
+  ],
+  "order": "round robin by repetition",
+  "runs": [
+    {
+      "case": "I0",
+      "repetition": 1,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I1",
+      "repetition": 1,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I2",
+      "repetition": 1,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    },
+    {
+      "case": "I0",
+      "repetition": 2,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I1",
+      "repetition": 2,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I2",
+      "repetition": 2,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    },
+    {
+      "case": "I0",
+      "repetition": 3,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I1",
+      "repetition": 3,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 5
+    },
+    {
+      "case": "I2",
+      "repetition": 3,
+      "dir": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    }
+  ],
+  "started_utc": "2026-11-29T22:01:03Z",
+  "evidence_dir": "evidence/cs4r_integrated_campaign_20261129_230043",
+  "finished_utc": "2026-11-29T22:07:48Z"
+}

@@ -1,0 +1,1765 @@
+{
+  "verdict": "PASS",
+  "contract": "CS12_SMOOTHING_CONTRACT.md",
+  "n_runs": 15,
+  "n_valid": 15,
+  "preflight_pass": true,
+  "regression": {
+    "test_returncode": 0,
+    "result_returncode": 0,
+    "summary": [
+      "244",
+      "0",
+      "0",
+      "0"
+    ],
+    "passed": true
+  },
+  "acceptance": {
+    "min_paired_reduction": 0.5,
+    "max_tracking_rad": 0.02,
+    "max_endpoint_rad": 0.01
+  },
+  "paired": [
+    {
+      "raw": "M1",
+      "smoothed": "M2",
+      "repetition": 1,
+      "raw_peak_rad_s2": 21.60125259641826,
+      "smoothed_peak_rad_s2": 1.6163774689523125,
+      "reduction_fraction": 0.9251720490866198,
+      "pass_reduction": true
+    },
+    {
+      "raw": "M1",
+      "smoothed": "M2",
+      "repetition": 2,
+      "raw_peak_rad_s2": 22.71749815083936,
+      "smoothed_peak_rad_s2": 1.4861245115338184,
+      "reduction_fraction": 0.9345823865961707,
+      "pass_reduction": true
+    },
+    {
+      "raw": "M1",
+      "smoothed": "M2",
+      "repetition": 3,
+      "raw_peak_rad_s2": 21.238016299907102,
+      "smoothed_peak_rad_s2": 1.4861245115338184,
+      "reduction_fraction": 0.9300252674003118,
+      "pass_reduction": true
+    },
+    {
+      "raw": "M3",
+      "smoothed": "M4",
+      "repetition": 1,
+      "raw_peak_rad_s2": 24.423630871113055,
+      "smoothed_peak_rad_s2": 6.032076504630145,
+      "reduction_fraction": 0.7530229417377676,
+      "pass_reduction": true
+    },
+    {
+      "raw": "M3",
+      "smoothed": "M4",
+      "repetition": 2,
+      "raw_peak_rad_s2": 26.201161409768932,
+      "smoothed_peak_rad_s2": 6.032076504630145,
+      "reduction_fraction": 0.7697782777529425,
+      "pass_reduction": true
+    },
+    {
+      "raw": "M3",
+      "smoothed": "M4",
+      "repetition": 3,
+      "raw_peak_rad_s2": 24.497887705278124,
+      "smoothed_peak_rad_s2": 6.032076504630145,
+      "reduction_fraction": 0.753771566871436,
+      "pass_reduction": true
+    }
+  ],
+  "runs": [
+    {
+      "condition": "M0",
+      "repetition": 1,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep1",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 1,
+        "wire": 1,
+        "observed_resets": 1,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 48.096,
+            "reset_sample_wall_s": 18985.258482579,
+            "publish_sim_s": 48.092,
+            "publish_wall_s": 18985.253578319,
+            "loopback_wall_s": 18985.257729586,
+            "sampled_sim_latency_s": 0.003999999999997783,
+            "sampled_wall_latency_s": 0.004904260000330396,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.0040000000000048885
+      },
+      "processing": {
+        "prepare_wall_s": 0.047341338999103755,
+        "max_splice_build_wall_s": 1.8500031728763133e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.002018854034845724,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [],
+      "peak_seam_abs_ref_acc_rad_s2": null,
+      "derived": {
+        "ref_acc_peak": 0.05613415316263226,
+        "ref_jerk_peak": 0.09983371907240712,
+        "measured_acc_peak": 4.199932945243976,
+        "measured_jerk_peak": 1271.9931186336225,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.0
+    },
+    {
+      "condition": "M1",
+      "repetition": 1,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep1",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 60.984,
+            "reset_sample_wall_s": 18998.557890803,
+            "publish_sim_s": 60.982,
+            "publish_wall_s": 18998.555988355,
+            "loopback_wall_s": 18998.558902825,
+            "sampled_sim_latency_s": 0.0020000000000024443,
+            "sampled_wall_latency_s": 0.0019024479988729581,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 61.984,
+            "reset_sample_wall_s": 18999.569489083,
+            "publish_sim_s": 61.982,
+            "publish_wall_s": 18999.566418145,
+            "loopback_wall_s": 18999.568609098,
+            "sampled_sim_latency_s": 0.0020000000000024443,
+            "sampled_wall_latency_s": 0.003070937997108558,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 62.984,
+            "reset_sample_wall_s": 19000.575352967,
+            "publish_sim_s": 62.982,
+            "publish_wall_s": 19000.572833151,
+            "loopback_wall_s": 19000.574668593,
+            "sampled_sim_latency_s": 0.0020000000000024443,
+            "sampled_wall_latency_s": 0.002519816000130959,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 63.984,
+            "reset_sample_wall_s": 19001.584047442,
+            "publish_sim_s": 63.982,
+            "publish_wall_s": 19001.58163942,
+            "loopback_wall_s": 19001.583399925,
+            "sampled_sim_latency_s": 0.0020000000000024443,
+            "sampled_wall_latency_s": 0.002408021999144694,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 64.984,
+            "reset_sample_wall_s": 19002.602443047,
+            "publish_sim_s": 64.982,
+            "publish_wall_s": 19002.59962436,
+            "loopback_wall_s": 19002.601676263,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0028186870003992226,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666657,
+        "max_sim_gap_s": 0.0030000000000001137
+      },
+      "processing": {
+        "prepare_wall_s": 0.07981320399994729,
+        "max_splice_build_wall_s": 2.558001142460853e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.00575008638351826,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 61.984,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.59474390725827
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 62.984,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.13334414313336
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 63.984,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 21.60125259641826
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 64.984,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 20.87362735024854
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 21.60125259641826,
+      "derived": {
+        "ref_acc_peak": 21.60125259641826,
+        "ref_jerk_peak": 5208.463932823094,
+        "measured_acc_peak": 24.184257885941953,
+        "measured_jerk_peak": 5095.412645985193,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010327908395569352
+    },
+    {
+      "condition": "M2",
+      "repetition": 1,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep1",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 73.938,
+            "reset_sample_wall_s": 19011.751126088,
+            "publish_sim_s": 73.936,
+            "publish_wall_s": 19011.748929723,
+            "loopback_wall_s": 19011.750517676,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0021963649996905588,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 74.938,
+            "reset_sample_wall_s": 19012.752743523,
+            "publish_sim_s": 74.936,
+            "publish_wall_s": 19012.749420481,
+            "loopback_wall_s": 19012.751567196,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0033230420012841932,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 75.938,
+            "reset_sample_wall_s": 19013.788779845,
+            "publish_sim_s": 75.936,
+            "publish_wall_s": 19013.786227174,
+            "loopback_wall_s": 19013.788050276,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0025526709978294093,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 76.938,
+            "reset_sample_wall_s": 19014.841658749,
+            "publish_sim_s": 76.936,
+            "publish_wall_s": 19014.838380694,
+            "loopback_wall_s": 19014.840707098,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.003278054999100277,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 77.942,
+            "reset_sample_wall_s": 19015.89169349,
+            "publish_sim_s": 77.936,
+            "publish_wall_s": 19015.888368586,
+            "loopback_wall_s": 19015.890609834,
+            "sampled_sim_latency_s": 0.0059999999999860165,
+            "sampled_wall_latency_s": 0.0033249040025111753,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.005000000000009663
+      },
+      "processing": {
+        "prepare_wall_s": 0.14600872500159312,
+        "max_splice_build_wall_s": 0.01535684400005266,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 5.190292640122607e-15
+      },
+      "tracking_max_rad": 0.003255210761537175,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 74.938,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.2368700866587083
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 75.938,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.268061597381298
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 76.938,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.4861245115338184
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 77.942,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 1.6163774689523125
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 1.6163774689523125,
+      "derived": {
+        "ref_acc_peak": 1.6163774689523125,
+        "ref_jerk_peak": 295.96417464025564,
+        "measured_acc_peak": 4.011628068124528,
+        "measured_jerk_peak": 1324.628770682254,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010344686703540884
+    },
+    {
+      "condition": "M3",
+      "repetition": 1,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep1",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 86.844,
+            "reset_sample_wall_s": 19024.961945671,
+            "publish_sim_s": 86.841,
+            "publish_wall_s": 19024.958847392,
+            "loopback_wall_s": 19024.960869,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.003098278997640591,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 87.844,
+            "reset_sample_wall_s": 19026.001281653,
+            "publish_sim_s": 87.841,
+            "publish_wall_s": 19025.998043892,
+            "loopback_wall_s": 19025.999997014,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.003237761000491446,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 88.844,
+            "reset_sample_wall_s": 19027.084868753,
+            "publish_sim_s": 88.841,
+            "publish_wall_s": 19027.081973655,
+            "loopback_wall_s": 19027.084151987,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.0028950980013178196,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 89.844,
+            "reset_sample_wall_s": 19028.124123233,
+            "publish_sim_s": 89.841,
+            "publish_wall_s": 19028.120690105,
+            "loopback_wall_s": 19028.122509109,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.003433128000324359,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 90.844,
+            "reset_sample_wall_s": 19029.167447985,
+            "publish_sim_s": 90.841,
+            "publish_wall_s": 19029.164125525,
+            "loopback_wall_s": 19029.166557049,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.0033224600010726135,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3752,
+        "coverage": 1.0002665955745123,
+        "max_sim_gap_s": 0.0030000000000001137
+      },
+      "processing": {
+        "prepare_wall_s": 0.08448000000134925,
+        "max_splice_build_wall_s": 1.2749987945426255e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.0057591615694449205,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 87.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 18.833790584220935
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 88.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 24.423630871113055
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 89.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 19.037327639520953
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 90.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 22.26477274002248
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 24.423630871113055,
+      "derived": {
+        "ref_acc_peak": 24.423630871113055,
+        "ref_jerk_peak": 7376.743493644227,
+        "measured_acc_peak": 19.625026268978754,
+        "measured_jerk_peak": 4742.466949764143,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010349288964803333
+    },
+    {
+      "condition": "M4",
+      "repetition": 1,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep1",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 99.844,
+            "reset_sample_wall_s": 19038.342805471,
+            "publish_sim_s": 99.842,
+            "publish_wall_s": 19038.340575816,
+            "loopback_wall_s": 19038.342139102,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.002229654997790931,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 100.844,
+            "reset_sample_wall_s": 19039.368315634,
+            "publish_sim_s": 100.842,
+            "publish_wall_s": 19039.365554763,
+            "loopback_wall_s": 19039.367539499,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.002760871000646148,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 101.846,
+            "reset_sample_wall_s": 19040.379057795,
+            "publish_sim_s": 101.842,
+            "publish_wall_s": 19040.37586485,
+            "loopback_wall_s": 19040.377830647,
+            "sampled_sim_latency_s": 0.0040000000000048885,
+            "sampled_wall_latency_s": 0.0031929449978633784,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 102.844,
+            "reset_sample_wall_s": 19041.418193399,
+            "publish_sim_s": 102.842,
+            "publish_wall_s": 19041.415722872,
+            "loopback_wall_s": 19041.417520623,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0024705270006961655,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 103.844,
+            "reset_sample_wall_s": 19042.457873937,
+            "publish_sim_s": 103.842,
+            "publish_wall_s": 19042.455405635,
+            "loopback_wall_s": 19042.45723157,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0024683020019438118,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3752,
+        "coverage": 1.000399946673778,
+        "max_sim_gap_s": 0.0030000000000001137
+      },
+      "processing": {
+        "prepare_wall_s": 0.1438060360014788,
+        "max_splice_build_wall_s": 0.01548969999930705,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 1.0706713293728853e-13
+      },
+      "tracking_max_rad": 0.004564332068108301,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 100.844,
+          "sample_count": 159,
+          "peak_abs_ref_acc_rad_s2": 6.032076504630145
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 101.846,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 6.024695138888917
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 102.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 6.012070206404352
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 103.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 5.304638215277467
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 6.032076504630145,
+      "derived": {
+        "ref_acc_peak": 6.0415562210654725,
+        "ref_jerk_peak": 3360.020242488306,
+        "measured_acc_peak": 20.23682107619631,
+        "measured_jerk_peak": 4920.227541963635,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.016738845142850345
+    },
+    {
+      "condition": "M0",
+      "repetition": 2,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep2",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 1,
+        "wire": 1,
+        "observed_resets": 1,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 112.733,
+            "reset_sample_wall_s": 19051.700371444,
+            "publish_sim_s": 112.73,
+            "publish_wall_s": 19051.695744782,
+            "loopback_wall_s": 19051.699591823,
+            "sampled_sim_latency_s": 0.0030000000000001137,
+            "sampled_wall_latency_s": 0.004626662001101067,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0004000533404442,
+        "max_sim_gap_s": 0.0030000000000001137
+      },
+      "processing": {
+        "prepare_wall_s": 0.05293028900268837,
+        "max_splice_build_wall_s": 1.8449973140377551e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.0020273915470493953,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [],
+      "peak_seam_abs_ref_acc_rad_s2": null,
+      "derived": {
+        "ref_acc_peak": 0.05613349016211278,
+        "ref_jerk_peak": 0.10665581597246693,
+        "measured_acc_peak": 4.335221063022484,
+        "measured_jerk_peak": 1420.7505554796217,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.0
+    },
+    {
+      "condition": "M1",
+      "repetition": 2,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep2",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 125.684,
+            "reset_sample_wall_s": 19064.896467075,
+            "publish_sim_s": 125.682,
+            "publish_wall_s": 19064.894920719,
+            "loopback_wall_s": 19064.897426946,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0015463559975614771,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 126.684,
+            "reset_sample_wall_s": 19065.908245337,
+            "publish_sim_s": 126.682,
+            "publish_wall_s": 19065.905132366,
+            "loopback_wall_s": 19065.907483478,
+            "sampled_sim_latency_s": 0.001999999999995339,
+            "sampled_wall_latency_s": 0.0031129710005188826,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 127.683,
+            "reset_sample_wall_s": 19066.929547162,
+            "publish_sim_s": 127.682,
+            "publish_wall_s": 19066.926840574,
+            "loopback_wall_s": 19066.928870069,
+            "sampled_sim_latency_s": 0.0010000000000047748,
+            "sampled_wall_latency_s": 0.0027065879985457286,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 128.685,
+            "reset_sample_wall_s": 19067.964351882,
+            "publish_sim_s": 128.683,
+            "publish_wall_s": 19067.961198257,
+            "loopback_wall_s": 19067.963418521,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0031536250025965273,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 129.686,
+            "reset_sample_wall_s": 19069.009654231,
+            "publish_sim_s": 129.683,
+            "publish_wall_s": 19069.006647604,
+            "loopback_wall_s": 19069.008527726,
+            "sampled_sim_latency_s": 0.0030000000000143245,
+            "sampled_wall_latency_s": 0.003006626997375861,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3752,
+        "coverage": 1.000266595574516,
+        "max_sim_gap_s": 0.004000000000019099
+      },
+      "processing": {
+        "prepare_wall_s": 0.089643775998411,
+        "max_splice_build_wall_s": 1.434000296285376e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.005745783318172021,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0009999999999763531,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 126.684,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.59474390725827
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 127.683,
+          "sample_count": 159,
+          "peak_abs_ref_acc_rad_s2": 21.563316175090154
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 128.685,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 22.71749815083936
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 129.686,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 21.04745841214897
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 22.71749815083936,
+      "derived": {
+        "ref_acc_peak": 22.71749815083936,
+        "ref_jerk_peak": 15144.989484488986,
+        "measured_acc_peak": 23.773582323811194,
+        "measured_jerk_peak": 2581.4688054585463,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010215552097103606
+    },
+    {
+      "condition": "M2",
+      "repetition": 2,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep2",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 138.678,
+            "reset_sample_wall_s": 19078.135780592,
+            "publish_sim_s": 138.674,
+            "publish_wall_s": 19078.132751431,
+            "loopback_wall_s": 19078.13479606,
+            "sampled_sim_latency_s": 0.003999999999990678,
+            "sampled_wall_latency_s": 0.0030291610019048676,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 139.676,
+            "reset_sample_wall_s": 19079.149939729,
+            "publish_sim_s": 139.674,
+            "publish_wall_s": 19079.147419021,
+            "loopback_wall_s": 19079.149231055,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0025207079997926485,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 140.676,
+            "reset_sample_wall_s": 19080.159493236,
+            "publish_sim_s": 140.674,
+            "publish_wall_s": 19080.156971086,
+            "loopback_wall_s": 19080.158813557,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0025221500000043306,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 141.676,
+            "reset_sample_wall_s": 19081.174866816,
+            "publish_sim_s": 141.674,
+            "publish_wall_s": 19081.172106645,
+            "loopback_wall_s": 19081.174150842,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0027601709989539813,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 142.676,
+            "reset_sample_wall_s": 19082.21478188,
+            "publish_sim_s": 142.674,
+            "publish_wall_s": 19082.211719739,
+            "loopback_wall_s": 19082.213845032,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0030621410005551297,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.004000000000019099
+      },
+      "processing": {
+        "prepare_wall_s": 0.1436125770014769,
+        "max_splice_build_wall_s": 0.015056778000143822,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 5.190292640122607e-15
+      },
+      "tracking_max_rad": 0.003258351067906562,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 139.676,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.0995271537039149
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 140.676,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.268061597381298
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 141.676,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.4861245115338184
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 142.676,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.2114826021320964
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 1.4861245115338184,
+      "derived": {
+        "ref_acc_peak": 1.4861245115338184,
+        "ref_jerk_peak": 127.24299936625633,
+        "measured_acc_peak": 5.158357146560125,
+        "measured_jerk_peak": 1579.2201789616665,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010258331812449006
+    },
+    {
+      "condition": "M3",
+      "repetition": 2,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep2",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 151.626,
+            "reset_sample_wall_s": 19091.387115057,
+            "publish_sim_s": 151.623,
+            "publish_wall_s": 19091.383924554,
+            "loopback_wall_s": 19091.386055343,
+            "sampled_sim_latency_s": 0.0030000000000143245,
+            "sampled_wall_latency_s": 0.0031905030009511393,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 152.624,
+            "reset_sample_wall_s": 19092.40755301,
+            "publish_sim_s": 152.623,
+            "publish_wall_s": 19092.40513347,
+            "loopback_wall_s": 19092.406636929,
+            "sampled_sim_latency_s": 0.0010000000000047748,
+            "sampled_wall_latency_s": 0.0024195400001190137,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 153.626,
+            "reset_sample_wall_s": 19093.42857742,
+            "publish_sim_s": 153.623,
+            "publish_wall_s": 19093.424865584,
+            "loopback_wall_s": 19093.427312963,
+            "sampled_sim_latency_s": 0.0030000000000143245,
+            "sampled_wall_latency_s": 0.0037118360014574137,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 154.626,
+            "reset_sample_wall_s": 19094.498648488,
+            "publish_sim_s": 154.623,
+            "publish_wall_s": 19094.494083646,
+            "loopback_wall_s": 19094.497246265,
+            "sampled_sim_latency_s": 0.0030000000000143245,
+            "sampled_wall_latency_s": 0.004564841998217162,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 155.625,
+            "reset_sample_wall_s": 19095.524062248,
+            "publish_sim_s": 155.623,
+            "publish_wall_s": 19095.520745443,
+            "loopback_wall_s": 19095.522330605,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0033168050031235907,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3752,
+        "coverage": 1.0003999466737763,
+        "max_sim_gap_s": 0.0030000000000143245
+      },
+      "processing": {
+        "prepare_wall_s": 0.08003614800327341,
+        "max_splice_build_wall_s": 1.1680021998472512e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.005662381538717953,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 152.624,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 18.83531796264338
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 153.626,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 24.129957864325707
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 154.626,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 19.037327639520953
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 155.625,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 26.201161409768932
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 26.201161409768932,
+      "derived": {
+        "ref_acc_peak": 26.201161409768932,
+        "ref_jerk_peak": 23501.593947222034,
+        "measured_acc_peak": 15.426815149326554,
+        "measured_jerk_peak": 2858.8227975480654,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.01046033338217868
+    },
+    {
+      "condition": "M4",
+      "repetition": 2,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep2",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 164.612,
+            "reset_sample_wall_s": 19104.725371983,
+            "publish_sim_s": 164.61,
+            "publish_wall_s": 19104.723120035,
+            "loopback_wall_s": 19104.724698444,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.002251948000775883,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 165.612,
+            "reset_sample_wall_s": 19105.749716734,
+            "publish_sim_s": 165.61,
+            "publish_wall_s": 19105.747293328,
+            "loopback_wall_s": 19105.748982313,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0024234060001617763,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 166.612,
+            "reset_sample_wall_s": 19106.782536973,
+            "publish_sim_s": 166.61,
+            "publish_wall_s": 19106.779621784,
+            "loopback_wall_s": 19106.781800981,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.0029151890012144577,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 167.612,
+            "reset_sample_wall_s": 19107.796650617,
+            "publish_sim_s": 167.61,
+            "publish_wall_s": 19107.791524982,
+            "loopback_wall_s": 19107.795441988,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.005125635001604678,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 168.612,
+            "reset_sample_wall_s": 19108.813667146,
+            "publish_sim_s": 168.61,
+            "publish_wall_s": 19108.810673735,
+            "loopback_wall_s": 19108.812834814,
+            "sampled_sim_latency_s": 0.001999999999981128,
+            "sampled_wall_latency_s": 0.00299341100253514,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.004000000000019099
+      },
+      "processing": {
+        "prepare_wall_s": 0.1390268119976099,
+        "max_splice_build_wall_s": 0.014628543998696841,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 1.0706713293728853e-13
+      },
+      "tracking_max_rad": 0.0047176952972515784,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 165.612,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 6.032076504630145
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 166.612,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 5.563279933256199
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 167.612,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 6.014439660493498
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 168.612,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 5.544657189814498
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 6.032076504630145,
+      "derived": {
+        "ref_acc_peak": 6.0415562210654725,
+        "ref_jerk_peak": 2760.047451182731,
+        "measured_acc_peak": 15.00682101674284,
+        "measured_jerk_peak": 4229.57086668501,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.016662295051316015
+    },
+    {
+      "condition": "M0",
+      "repetition": 3,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep3",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 1,
+        "wire": 1,
+        "observed_resets": 1,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 177.496,
+            "reset_sample_wall_s": 19117.999974308,
+            "publish_sim_s": 177.492,
+            "publish_wall_s": 19117.995660333,
+            "loopback_wall_s": 19117.999229948,
+            "sampled_sim_latency_s": 0.004000000000019099,
+            "sampled_wall_latency_s": 0.004313975001423387,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.0030000000000143245
+      },
+      "processing": {
+        "prepare_wall_s": 0.04852480799672776,
+        "max_splice_build_wall_s": 2.002001565415412e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.0020023933651724946,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [],
+      "peak_seam_abs_ref_acc_rad_s2": null,
+      "derived": {
+        "ref_acc_peak": 0.05613415316263226,
+        "ref_jerk_peak": 0.09983371907185723,
+        "measured_acc_peak": 4.1288308792028685,
+        "measured_jerk_peak": 1389.9553172580033,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.0
+    },
+    {
+      "condition": "M1",
+      "repetition": 3,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep3",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 190.412,
+            "reset_sample_wall_s": 19131.319156801,
+            "publish_sim_s": 190.407,
+            "publish_wall_s": 19131.315627289,
+            "loopback_wall_s": 19131.318343279,
+            "sampled_sim_latency_s": 0.0049999999999954525,
+            "sampled_wall_latency_s": 0.0035295119996590074,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 191.41,
+            "reset_sample_wall_s": 19132.350030225,
+            "publish_sim_s": 191.407,
+            "publish_wall_s": 19132.345673921,
+            "loopback_wall_s": 19132.347929194,
+            "sampled_sim_latency_s": 0.002999999999985903,
+            "sampled_wall_latency_s": 0.004356303998065414,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 192.412,
+            "reset_sample_wall_s": 19133.389212776,
+            "publish_sim_s": 192.407,
+            "publish_wall_s": 19133.385179324,
+            "loopback_wall_s": 19133.388222378,
+            "sampled_sim_latency_s": 0.0049999999999954525,
+            "sampled_wall_latency_s": 0.004033452001749538,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 193.408,
+            "reset_sample_wall_s": 19134.410079415,
+            "publish_sim_s": 193.407,
+            "publish_wall_s": 19134.407637618,
+            "loopback_wall_s": 19134.40929528,
+            "sampled_sim_latency_s": 0.0009999999999763531,
+            "sampled_wall_latency_s": 0.002441797001665691,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 194.41,
+            "reset_sample_wall_s": 19135.426875311,
+            "publish_sim_s": 194.407,
+            "publish_wall_s": 19135.42371972,
+            "loopback_wall_s": 19135.425177773,
+            "sampled_sim_latency_s": 0.002999999999985903,
+            "sampled_wall_latency_s": 0.0031555910027236678,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.0030000000000143245
+      },
+      "processing": {
+        "prepare_wall_s": 0.08731010900010006,
+        "max_splice_build_wall_s": 1.1490010365378112e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.005911553907755773,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 191.41,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.536501394596044
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 192.412,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 21.238016299907102
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 193.408,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.932872170402682
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 194.41,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 21.22119860127347
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 21.238016299907102,
+      "derived": {
+        "ref_acc_peak": 21.238016299907102,
+        "ref_jerk_peak": 6353.407869576663,
+        "measured_acc_peak": 13.77989087196418,
+        "measured_jerk_peak": 2281.7717686094347,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010387086699315429
+    },
+    {
+      "condition": "M2",
+      "repetition": 3,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep3",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 203.392,
+            "reset_sample_wall_s": 19144.657550773,
+            "publish_sim_s": 203.39,
+            "publish_wall_s": 19144.654894603,
+            "loopback_wall_s": 19144.656796675,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.002656169999681879,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 204.392,
+            "reset_sample_wall_s": 19145.678582358,
+            "publish_sim_s": 204.39,
+            "publish_wall_s": 19145.675490819,
+            "loopback_wall_s": 19145.677712588,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.003091538997978205,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 205.392,
+            "reset_sample_wall_s": 19146.719360869,
+            "publish_sim_s": 205.39,
+            "publish_wall_s": 19146.716251752,
+            "loopback_wall_s": 19146.718575774,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.003109116998530226,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 206.392,
+            "reset_sample_wall_s": 19147.7784987,
+            "publish_sim_s": 206.39,
+            "publish_wall_s": 19147.775418377,
+            "loopback_wall_s": 19147.777737569,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.003080323000176577,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 207.392,
+            "reset_sample_wall_s": 19148.813748733,
+            "publish_sim_s": 207.39,
+            "publish_wall_s": 19148.811266041,
+            "loopback_wall_s": 19148.813122721,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0024826919980114326,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.0030000000000143245
+      },
+      "processing": {
+        "prepare_wall_s": 0.15367056499962928,
+        "max_splice_build_wall_s": 0.02370178199998918,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 5.190292640122607e-15
+      },
+      "tracking_max_rad": 0.003255253887146259,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 204.392,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.2616115953210885
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 205.392,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.268061597381298
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 206.392,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.4861245115338184
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 207.392,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.2155562098441184
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 1.4861245115338184,
+      "derived": {
+        "ref_acc_peak": 1.4861245115338184,
+        "ref_jerk_peak": 127.24299936359847,
+        "measured_acc_peak": 4.997092290428651,
+        "measured_jerk_peak": 1926.120076408225,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010344712010718016
+    },
+    {
+      "condition": "M3",
+      "repetition": 3,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep3",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 216.318,
+            "reset_sample_wall_s": 19157.896623314,
+            "publish_sim_s": 216.316,
+            "publish_wall_s": 19157.894850768,
+            "loopback_wall_s": 19157.897545013,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0017725460020301398,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 217.318,
+            "reset_sample_wall_s": 19158.918285949,
+            "publish_sim_s": 217.316,
+            "publish_wall_s": 19158.915842287,
+            "loopback_wall_s": 19158.91762611,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.00244366200058721,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 218.318,
+            "reset_sample_wall_s": 19159.960074274,
+            "publish_sim_s": 218.316,
+            "publish_wall_s": 19159.957223371,
+            "loopback_wall_s": 19159.959377487,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0028509030016721226,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 219.318,
+            "reset_sample_wall_s": 19160.99729224,
+            "publish_sim_s": 219.316,
+            "publish_wall_s": 19160.994202187,
+            "loopback_wall_s": 19160.996532428,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0030900530000508297,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 220.318,
+            "reset_sample_wall_s": 19162.029220979,
+            "publish_sim_s": 220.316,
+            "publish_wall_s": 19162.02669076,
+            "loopback_wall_s": 19162.028483175,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.002530218996980693,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.0002666666666666,
+        "max_sim_gap_s": 0.004000000000019099
+      },
+      "processing": {
+        "prepare_wall_s": 0.08106613800191553,
+        "max_splice_build_wall_s": 1.7760030459612608e-06,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 0.0
+      },
+      "tracking_max_rad": 0.005681849087656898,
+      "endpoint_error_common_target_rad": 2.8328450696335494e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 217.318,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 18.833790584220935
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 218.318,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 24.423630871113055
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 219.318,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 19.037327639520953
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 220.318,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 24.497887705278124
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 24.497887705278124,
+      "derived": {
+        "ref_acc_peak": 24.497887705278124,
+        "ref_jerk_peak": 8900.085875296058,
+        "measured_acc_peak": 22.164938757895484,
+        "measured_jerk_peak": 2438.681816127826,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.010458580796624234
+    },
+    {
+      "condition": "M4",
+      "repetition": 3,
+      "run_dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep3",
+      "invalid_reasons": [],
+      "aborted": false,
+      "replacement": {
+        "published": 5,
+        "wire": 5,
+        "observed_resets": 5,
+        "ordered_wall_causality": true,
+        "events": [
+          {
+            "chunk_index": 0,
+            "reset_sim_s": 229.262,
+            "reset_sample_wall_s": 19171.288306313,
+            "publish_sim_s": 229.26,
+            "publish_wall_s": 19171.285734151,
+            "loopback_wall_s": 19171.287514932,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.002572162000433309,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 1,
+            "reset_sim_s": 230.262,
+            "reset_sample_wall_s": 19172.319485696,
+            "publish_sim_s": 230.26,
+            "publish_wall_s": 19172.31668622,
+            "loopback_wall_s": 19172.318739383,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0027994759984721895,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 2,
+            "reset_sim_s": 231.262,
+            "reset_sample_wall_s": 19173.379036822,
+            "publish_sim_s": 231.26,
+            "publish_wall_s": 19173.376673849,
+            "loopback_wall_s": 19173.378375736,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0023629729985259473,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 3,
+            "reset_sim_s": 232.262,
+            "reset_sample_wall_s": 19174.387646431,
+            "publish_sim_s": 232.26,
+            "publish_wall_s": 19174.384876341,
+            "loopback_wall_s": 19174.386598435,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.002770090002741199,
+            "note": "sample callback time, not exact controller receipt time"
+          },
+          {
+            "chunk_index": 4,
+            "reset_sim_s": 233.262,
+            "reset_sample_wall_s": 19175.388721623,
+            "publish_sim_s": 233.26,
+            "publish_wall_s": 19175.386158849,
+            "loopback_wall_s": 19175.388038044,
+            "sampled_sim_latency_s": 0.0020000000000095497,
+            "sampled_wall_latency_s": 0.0025627739996707533,
+            "note": "sample callback time, not exact controller receipt time"
+          }
+        ],
+        "per_message_identity_claimed": true
+      },
+      "sampling": {
+        "controller_state_count": 3751,
+        "coverage": 1.000133315557925,
+        "max_sim_gap_s": 0.003999999999990678
+      },
+      "processing": {
+        "prepare_wall_s": 0.13991771300061373,
+        "max_splice_build_wall_s": 0.016043858999182703,
+        "limit_s": 0.05,
+        "added_motion_delay_s": 0.0,
+        "note": "plan prepared before homing/motion"
+      },
+      "planned_continuity": {
+        "pass_boundary_pva": true,
+        "max_residual": 1.0706713293728853e-13
+      },
+      "tracking_max_rad": 0.004587320479925744,
+      "endpoint_error_common_target_rad": 2.8330671142384745e-12,
+      "published_jitter_max_s": 0.0,
+      "seams": [
+        {
+          "chunk_index": 1,
+          "reset_sim_s": 230.262,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 6.032076504630145
+        },
+        {
+          "chunk_index": 2,
+          "reset_sim_s": 231.262,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 5.563279933256199
+        },
+        {
+          "chunk_index": 3,
+          "reset_sim_s": 232.262,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 6.014439660493498
+        },
+        {
+          "chunk_index": 4,
+          "reset_sim_s": 233.262,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 5.544657189814498
+        }
+      ],
+      "peak_seam_abs_ref_acc_rad_s2": 6.032076504630145,
+      "derived": {
+        "ref_acc_peak": 6.0415562210654725,
+        "ref_jerk_peak": 3360.0436001694193,
+        "measured_acc_peak": 10.285253379636284,
+        "measured_jerk_peak": 2109.390213854733,
+        "note": "measured derivatives are estimates; compare against M0 motion artefact floor"
+      },
+      "valid": true,
+      "max_reference_deviation_from_M0_rad": 0.016751923153743062
+    }
+  ],
+  "comparison_plot": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12_raw_vs_smoothed_acceleration.png"
+}

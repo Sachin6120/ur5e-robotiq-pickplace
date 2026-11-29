@@ -1,0 +1,11 @@
+gate,passed,result,provenance
+nine_valid_runs,True,PASS,analyzer
+three_paired_acceleration_reductions,True,PASS,analyzer
+no_measured_zone_penetration,True,PASS,analyzer
+measured_clearance_above_050_m,True,PASS,analyzer
+accepted_bound_vs_measured_only,True,PASS,analyzer
+reference_velocity_below_05_rad_s,True,PASS,analyzer
+tracking_at_most_0010_rad,True,PASS,analyzer
+three_unsafe_replacements_withheld,True,PASS,analyzer
+three_validated_continuations_to_measured_rest,True,PASS,analyzer
+production_regression_244,True,PASS,analyzer

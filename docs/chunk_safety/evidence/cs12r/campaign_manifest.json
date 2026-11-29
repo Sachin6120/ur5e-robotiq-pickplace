@@ -1,0 +1,126 @@
+{
+  "stage": "CS12R",
+  "contract": "docs/chunk_safety/CS12R_RECOVERY_CONTRACT.md",
+  "contract_status": "FROZEN for live evaluation",
+  "git_head": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+  "conditions": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "reps": 3,
+  "order": "round robin by repetition",
+  "evidence_dir": "evidence/cs12r_smoothing_campaign_20261129_120756",
+  "started_utc": "2026-11-29T11:07:56Z",
+  "runs": [
+    {
+      "condition": "M0",
+      "repetition": 1,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep1",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M1",
+      "repetition": 1,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep1",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M2",
+      "repetition": 1,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep1",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M3",
+      "repetition": 1,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep1",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M4",
+      "repetition": 1,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep1",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M0",
+      "repetition": 2,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep2",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M1",
+      "repetition": 2,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep2",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M2",
+      "repetition": 2,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep2",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M3",
+      "repetition": 2,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep2",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M4",
+      "repetition": 2,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep2",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M0",
+      "repetition": 3,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M0_rep3",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M1",
+      "repetition": 3,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M1_rep3",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M2",
+      "repetition": 3,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M2_rep3",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M3",
+      "repetition": 3,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M3_rep3",
+      "aborted": false,
+      "invalid_reasons": []
+    },
+    {
+      "condition": "M4",
+      "repetition": 3,
+      "dir": "evidence/cs12r_smoothing_campaign_20261129_120756/runs/M4_rep3",
+      "aborted": false,
+      "invalid_reasons": []
+    }
+  ],
+  "recovery_of": "evidence/cs12_smoothing_campaign_20261129_112442/",
+  "finished_utc": "2026-11-29T11:12:07Z"
+}

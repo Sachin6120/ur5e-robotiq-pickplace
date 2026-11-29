@@ -1,30 +1,35 @@
 # Portfolio reproduction and publication audit
 
-**Scope:** documentation review of the CS12R, CS3R and CS4R reports and the
-root README on 2026-11-29. This review used tracked files and read-only
-inspection of the local archive. It did not launch Gazebo, rerun a qualification,
-install a dependency, or change an algorithm. The campaign verdicts remain
-those in their original reports.
+**CS5.2 packaging, 2026-11-29.** Engineering development and qualification are
+closed. This document describes what a public clone can inspect and what still
+requires the preserved local archive. No simulator, qualification retry,
+dependency installation, or production regression was run for this packaging.
+The campaign verdicts remain those in [CS12R](CS12R_RESULTS.md),
+[CS3R](CS3R_RESULTS.md), and [CS4R](CS4R_RESULTS.md).
 
-## What a public clone contains
+## Public evidence inventory
 
-| Material | In Git? | Use |
+The [compact package](evidence/README.md) and its
+[artifact manifest](evidence/MANIFEST.json) publish 22 source-derived
+artifacts across three campaigns. Each manifest entry records the source
+campaign and path, frozen engineering commit, published path, source and
+published SHA-256, transformation, and reproduction requirements. The package
+contains sanitized manifests, analyzer results, quantitative CSVs, preflight
+and regression records. CS3R uses a compact analyzer summary because the
+original full JSON embeds dense trace arrays. CS12R also includes the three
+missing figures and the paired-figure plotting source. Source archives remain
+unchanged under ignored `evidence/`.
+
+| Campaign | Public records | Local full archive |
 | --- | --- | --- |
-| Frozen contracts and results reports | Yes, under `docs/chunk_safety/` | Read the declared matrices, gates, failures, limitations and result provenance. |
-| CS4R's five selected figures and their source script | Yes, `plots/cs4r_*.png` and `results/cs4r_plot_source.py` | Inspect published charts and plotting logic. |
-| CS3R's three final figures and plot generator | Yes, `plots/cs3r_*.png` and `scripts/chunk_safety/cs3r_plots.py` | Inspect curated zone figures and plotting logic. |
-| CS4R.3 paired benchmark and exact-equivalence JSON | Yes, under `results/cs4r3_*.json` | Recheck offline timing and comparison totals. |
-| Stage-2D curated validation table and D3 GIF | Yes, under `docs/evidence/` and `docs/assets/` | Recheck original manipulation summary and view a short demo. |
-| CS12R, CS3R, CS4R per-run streams, manifests and analyzer JSON | **No**; `evidence/` is gitignored | Reanalyze runs, reproduce sampled traces, verify wire and rest records. Locally retained by the maintainer. |
-| CS12R paired-plot script and its two paired-summary PNGs | **No**; `evidence/cs12r_smoothing_campaign_20261129_120756/analysis/` only | A public clone cannot reproduce or view those independent-smoothing plots. |
+| CS12R | [analyzer](evidence/cs12r/cs12_results.json), [manifest](evidence/cs12r/campaign_manifest.json), [runs](evidence/cs12r/run_summary.csv), [pairs](evidence/cs12r/paired_reductions.csv), [preflight](evidence/cs12r/preflight_report.json), [regression](evidence/cs12r/production_regression.json) | `evidence/cs12r_smoothing_campaign_20261129_120756/` |
+| CS3R | [analyzer summary](evidence/cs3r/analyzer_results.json), [manifest](evidence/cs3r/campaign_manifest.json), [runs](evidence/cs3r/run_summary.csv), [gates](evidence/cs3r/acceptance_gates.csv), [preflight](evidence/cs3r/preflight_report.json), [regression](evidence/cs3r/production_regression.json) | `evidence/cs3r_zones_campaign_20261129_151955/` |
+| CS4R | [analyzer](evidence/cs4r/analyzer_results.json), [manifest](evidence/cs4r/campaign_manifest.json), [runs](evidence/cs4r/run_summary.csv), [gates](evidence/cs4r/acceptance_gates.csv), [preflight](evidence/cs4r/preflight_report.json), [regression](evidence/cs4r/production_regression.json) | `evidence/cs4r_integrated_campaign_20261129_230043/` |
 
-The local raw campaign identifiers are
-`evidence/cs12r_smoothing_campaign_20261129_120756/`,
-`evidence/cs3r_zones_campaign_20261129_151955/`, and
-`evidence/cs4r_integrated_campaign_20261129_230043/`.
-They are provenance identifiers, not downloadable links. The public
-`docs/evidence/README.md` describes the earlier Stage-2D curated bundle;
-it does not contain these chunk-campaign streams.
+CS12R's analyzer provides acceptance thresholds, per-pair pass flags, run
+validity and regression status, but no explicit per-gate map. The paired CSV
+indexes its six frozen comparisons. CS3R and CS4R gate CSVs index the gate
+maps in their analyzer JSONs; the JSONs remain the authority.
 
 ## Claim-to-source check
 
@@ -40,7 +45,7 @@ it does not contain these chunk-campaign streams.
 | 38–50% lower median processing latency | `CS4R3_OPTIMIZATION_RESULTS.md`, final paired benchmark | Offline A/B: 1 − 0.964/1.560 ≈ 38.2%; 1 − 0.768/1.534 ≈ 49.9%. |
 | 34 candidate and four fallback exact comparisons | `CS4R3_OPTIMIZATION_RESULTS.md` and `results/cs4r3_equivalence_20261129_221337.json` | Complete non-timing clearance records and decisions matched exactly. |
 | 1.285377 s maximum preparation latency | `CS4R_RESULTS.md`, candidate diagnostics | Rounded from 1.285376493 s over 13 completed CS4R candidates; not a guaranteed worst-case bound. |
-| 244/244 final production regression | `CS4R_RESULTS.md`, local `production_regression.json` and logs | Reported post-teardown run, zero errors/failures/skips. |
+| 244/244 final production regression | `CS4R_RESULTS.md`, [public regression summary](evidence/cs4r/production_regression.json) and local logs | Reported post-teardown run, zero errors/failures/skips. |
 
 ## README command audit
 
@@ -62,44 +67,65 @@ it does not contain these chunk-campaign streams.
   commands are in the results reports and must not be interpreted as an
   instruction to retry qualification.
 
-## Reanalysis and figure-generation constraints
+## Figure regeneration
 
-Tracked analyzers exist:
-`scripts/chunk_safety/cs12_analyze.py`,
-`scripts/chunk_safety/cs3_analyze.py`, and
-`scripts/chunk_safety/cs4_analyze.py`. Their `--campaign` option requires
-a campaign directory with raw run records. The tracked CS4R plot generator
-also requires the local CS4R analyzer JSON and streams; it writes directly
-to the tracked `docs/chunk_safety/plots/` directory, so executing it would
-overwrite curated figures. The CS3R plot generator accepts `--out`, but
-still needs local CS3R raw JSON. The CS12R paired-summary generator
-(`analysis/plot_cs12r_pairs.py`) is **missing from Git** because it lives
-inside the ignored campaign directory; its two output PNGs are missing too.
-The first-window raw-versus-smoothed PNG is also local-only, but its generator
-is part of the tracked `cs12_analyze.py`. The analyzer alone does not
-reproduce the two paired-summary figures.
+| Figure group | Public clone alone? | Input and requirement |
+| --- | --- | --- |
+| [CS12R six-pair](evidence/cs12r/cs12r_six_pair_reference_acceleration.png) and [all-seam](evidence/cs12r/cs12r_all_seams_reference_acceleration.png) | **Yes; verified offline in a scratch directory** | [Packaged script](evidence/cs12r/plot_cs12r_pairs.py), [packaged analyzer](evidence/cs12r/cs12_results.json), Python 3, NumPy, Matplotlib. |
+| [CS12R raw versus smoothed](evidence/cs12r/cs12_raw_vs_smoothed_acceleration.png) | No | Tracked `scripts/chunk_safety/cs12_analyze.py` and local per-run controller telemetry. |
+| [CS3R three final zone plots](plots/cs3r_clearance_and_margin.png) | No, for the tracked exact workflow | Tracked `scripts/chunk_safety/cs3r_plots.py` and the local full CS3R analyzer/dynamic-gate JSON. The public CS3R summary omits dense arrays. |
+| [CS4R five final figures](plots/cs4r_measured_acceleration_windows.png) | No, for the tracked exact workflow | Tracked `docs/chunk_safety/results/cs4r_plot_source.py`, local analyzer and run telemetry. The optimization panel also uses already-public offline benchmark records. |
 
-For publication-grade independent reproduction, curate the CS12R plot
-source and selected plots into a tracked, reviewed location, and provide a
-documented access route or compact derived dataset for the raw CS12R/CS3R/
-CS4R telemetry if redistribution is appropriate. Keep the original raw
-archive and failed campaigns intact. No copying or curation was performed
-in this task.
+To regenerate the two CS12R figures without touching curated copies, from
+repository root:
 
-## Open publication blockers
+```bash
+scratch=$(mktemp -d)
+cp docs/chunk_safety/evidence/cs12r/plot_cs12r_pairs.py "$scratch/"
+cp docs/chunk_safety/evidence/cs12r/cs12_results.json "$scratch/"
+python3 "$scratch/plot_cs12r_pairs.py"
+# Inspect the two generated PNGs in "$scratch"; remove that scratch directory when finished.
+```
 
-1. Public readers can verify the reported numbers in tracked reports, but
-   cannot independently regenerate the live analyzer results or most plots
-   without the gitignored raw campaign archives.
-2. The CS12R paired-figure generator and figures are local-only. This limits
-   the public presentation of the independent smoothing experiment.
-3. No tracked CS4R simulation recording exists. The storyboard can use
-   curated figures and the existing D3 GIF, but Gazebo motion footage for
-   chunk execution would require a separate authorized recording session.
-4. The D3 release URL is external. It was retained from the existing README
-   and was not contacted because this task prohibits remote operations.
-5. Hardware transfer, continuous-time collision guarantees, certified safety
-   and hard real-time latency remain research gaps, not publication claims.
+The other plot scripts write into the tracked plots directory or require the
+original archive. Run them only with a separate output location or copy of
+that directory, so existing curated figures are preserved. The published
+JSON and CSVs allow result inspection and basic cross-checks; they do not
+recreate raw controller, joint-state, loopback, or collision traces. A fresh
+campaign would provide **new** runtime evidence, not reproduce the preserved
+2026-11-29 run. No fresh campaign is required to inspect the published package.
 
-Earlier CS12, CS3 and CS4 failures remain documented in their original
-reports and are not merged into the 33 successful-run total.
+## Local full reanalysis requirements
+
+The tracked analyzers require a complete campaign directory with run streams:
+
+```bash
+python3 scripts/chunk_safety/cs12_analyze.py --campaign evidence/cs12r_smoothing_campaign_20261129_120756
+python3 scripts/chunk_safety/cs3_analyze.py --campaign evidence/cs3r_zones_campaign_20261129_151955
+python3 scripts/chunk_safety/cs4_analyze.py --campaign evidence/cs4r_integrated_campaign_20261129_230043
+```
+
+Those are **local-only** commands and may write analysis files in the archive;
+use an archival copy if read-only preservation is required. They were not
+executed for CS5.2. Their Python/ROS dependencies are described by the
+tracked scripts and frozen contracts; no dependency was installed here.
+The prior [README build commands](../../README.md#build-inspect-and-reproduce)
+remain for the ROS workspace and D3 demo, not for rerunning these campaigns.
+
+## Privacy, limits and historical results
+
+The publication copies remove personal home paths and unrelated Git status
+entries. Preflight copies redact ROS endpoint GIDs. A package scan found no
+credentials, tokens, email addresses or retained home-directory paths; the
+manifest hashes both source and published forms. Large raw streams, process
+logs and controller telemetry are excluded. The original source archives
+were not edited.
+
+The 33 valid runs are three separate successful campaigns. Controller-reference
+acceleration reduction is a sampled command-stream measurement; clearance and
+penetration statements are sampled/model-based and limited to the tested
+Gazebo scenario. Earlier [CS12 FAIL / LIVE](CS12_RESULTS.md),
+[CS3 FAIL / LIVE](CS3_RESULTS.md), and [CS4 FAIL / INCOMPLETE](CS4_RESULTS.md)
+remain separate outcomes. No tracked CS4R motion video exists; a new video
+would require a separate recording. Hardware transfer, continuous-time safety,
+and hard real-time guarantees remain outside the evidence.
