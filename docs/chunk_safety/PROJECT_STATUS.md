@@ -11,7 +11,49 @@ Last updated **2026-11-29**.
 
 ---
 
-## 2026-11-29 CS3R safety-zone qualification recovery — DRAFT / OFFLINE ONLY — CURRENT TASK
+## 2026-11-29 CS3R safety-zone qualification recovery — PASS / LIVE — CURRENT AUTHORITY
+
+**CS3R is qualified for its frozen nine-run matrix.** The frozen recovery
+contract and tooling are at `5317818c9b40b97efea30cb44fc31b11e909548a`
+on `feature/chunk-safety`. The complete campaign in
+`evidence/cs3r_zones_campaign_20261129_151955/` executed all nine declared
+runs, with no aborts or invalid runs. `analysis/cs3_results.json` records
+**PASS, 18/18 acceptance gates**; the manifest records the nine run results;
+`production_regression.json` records **244 tests, 0 errors, 0 failures,
+0 skipped**. The full closeout and provenance are in `CS3R_RESULTS.md`;
+three final plots are under `plots/cs3r_*.png`.
+
+The minimum measured clearance was **0.068057508 m** (Z4), exceeding the
+unchanged 0.050 m requirement. Maximum measured controller-reference velocity
+was **0.113692621 rad/s** (Z5) against the unchanged 0.5 rad/s abort;
+maximum tracking error was **0.002415265 rad** against the 0.010 rad
+allowance. All runs had **zero measured zone penetration**. Z4's three
+prepositioning transitions settled by measured position and velocity before
+chunk 0. In all three Z5 runs, the rejected replacement was absent from the
+published-command and loopback records, and the accepted active tail reached
+measured rest. Worst offline filter processing latency was **1.462883 s**
+against the 3.0 s preparation-time bound.
+
+**Principal blocker: none for the declared CS3R qualification.** The original
+CS3 campaign stays **FAIL / LIVE** with 2/9 runs and 3/11 gates failed; its
+`CS3_RESULTS.md`, plots, and raw evidence remain unchanged. CS3R's PASS does
+not retroactively alter that result. The original Z4 start-state seam was
+addressed by the declared prepositioning transition and the offline dynamic
+gate. The corrected geometry and live scope are bounded in `CS3R_RESULTS.md`;
+no continuous-time or hardware-safety claim follows from this campaign.
+
+This entry is a post-processing closeout of preserved evidence. No simulator
+or production regression was rerun, and no frozen engineering algorithm,
+threshold, or raw evidence was edited. Manual staging and publication remain
+separate user actions.
+
+---
+
+## 2026-11-29 CS3R safety-zone qualification recovery — HISTORICAL / SUPERSEDED DRAFT
+
+> This pre-freeze snapshot is retained for chronology. Its present-tense
+> statements and next-step instructions are superseded by the PASS / LIVE
+> section above.
 
 **This section is the current TASK, not a result.** The current AUTHORITY for
 the CS3 verdict is the CS3 section immediately below, which stands unchanged:
