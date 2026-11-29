@@ -11,6 +11,37 @@ Last updated **2026-11-29**.
 
 ---
 
+## 2026-11-29 CS12R recovery live evaluation — PASS / LIVE — CURRENT AUTHORITY
+
+The frozen CS12R observability recovery contract and tooling are at
+`0f99ad726c9b681fdb7c1660b1a95446328b6094` on
+`feature/chunk-safety`. Explicit live authorization was received. The complete
+M0–M4 matrix ran as 15 new attempts, three per condition, with no retry.
+`CS12R_RESULTS.md` is the full report and
+`evidence/cs12r_smoothing_campaign_20261129_120756/` is its raw evidence.
+
+**Verdict: PASS / LIVE.** All 15 runs are valid. The recovery pre-command
+gate retained a positive preceding controller reference and two fresh
+samples in each run; all 15 first command resets are observable. Every
+published chunk appeared on wire and all 63 adoption markers satisfy the
+frozen wall-causality check. The six paired worst-seam six-joint
+controller-reference acceleration reductions are **92.52%, 93.46%, 93.00%,
+75.30%, 76.98%, 75.38%**, all above the unchanged 50% threshold. Preflight
+passed, teardown was clean, and the production regression passed **244 tests,
+0 errors, 0 failures, 0 skipped**. The analyzer output is
+`analysis/cs12_results.json` under the new evidence directory; the first-seam
+and full-pair comparative plots are in `analysis/` there.
+
+The original CS12 campaign remains **FAIL / LIVE**, 10/15 valid and only one
+qualifying pair, as recorded in the next section, `CS12_RESULTS.md`, and
+`evidence/cs12_smoothing_campaign_20261129_112442/`. CS12R did not edit or
+reclassify that result. The measured 0.490898 m clearance is the new live
+**preflight sweep** minimum, not a continuous execution minimum. No
+continuous execution-clearance trace was captured. No smoother, matrix,
+threshold, production or controller code was changed for this live run.
+
+---
+
 ## 2026-11-29 CS1+CS2 primary live evaluation — FAIL / LIVE — CURRENT AUTHORITY
 
 The contract's **“Status: FROZEN for live evaluation.”** banner and CS1/CS2
