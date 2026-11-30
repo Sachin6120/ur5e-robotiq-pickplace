@@ -57,6 +57,20 @@ modeled controller reference, including adoption seams. Neither check
 establishes continuous physical safety. See the [CS3R](docs/chunk_safety/CS3R_RESULTS.md)
 and [CS4R](docs/chunk_safety/CS4R_RESULTS.md) reports for exact gates.
 
+### Model and safety-zone views
+
+These supplied RViz stills illustrate the model used to explain the chunk
+study. They are not motion footage or qualification measurements. The
+[RViz configuration](docs/chunk_safety/safety_visualization.rviz) uses
+`base_link` and the `/cs3_keepout_zone` MarkerArray; it was inspected
+statically for this publication.
+
+![UR5e robot model in RViz, without safety markers](docs/chunk_safety/assets/ur5e_robot_model.png)
+
+![Green conservative capsule enclosures around the UR5e model in RViz](docs/chunk_safety/assets/ur5e_geometric_mode1.png)
+
+![Red virtual keep-out box and green capsule enclosures in RViz](docs/chunk_safety/assets/ur5e_safety_zone.png)
+
 ## Qualified results
 
 Three successful campaigns comprise **33 valid live runs** (15 + 9 + 9).
@@ -88,6 +102,13 @@ gate, above the approximately 1.0 s engineering target. The final
 production regression passed **244/244**, with zero errors, failures or skips
 ([CS4R report](docs/chunk_safety/CS4R_RESULTS.md)). Offline benchmark and
 live campaign preparation timings are separate measurements.
+
+A later CS5 `--case I2` demonstration attempt failed during unrelated I0
+preparation; one offline check of an I2-only wrapper then failed on I2's own
+3.0 s preparation-time gate. Both failures are preserved locally and no CS5
+I2 motion footage was produced. The modified wrapper has not been runtime
+verified. See the [CS5 publication closeout](docs/chunk_safety/CS5_PUBLICATION_CLOSEOUT.md)
+for exact timings and the evidence-only presentation decision.
 
 ### Selected evidence figures
 
@@ -134,7 +155,8 @@ placement trade-off are in the [clearance analysis](docs/evidence/d3_clearance_a
 
 [Full D3 video and Stage-2 release](https://github.com/Sachin6120/ur5e-robotiq-pickplace/releases/tag/stage2-pose-generalization-pass).
 The [recording storyboard](docs/chunk_safety/PORTFOLIO_VIDEO_STORYBOARD.md)
-plans a new comparison video; it is not a claim that a CS4R video exists.
+uses qualified CS4R plots for the chunk story; it is not a claim that a CS4R
+or CS5 I2 motion video exists.
 
 ## Build, inspect and reproduce
 
@@ -197,6 +219,9 @@ can be regenerated from the public package; detailed live traces cannot.
   [CS3 FAIL / LIVE](docs/chunk_safety/CS3_RESULTS.md), and
   [CS4 FAIL / INCOMPLETE](docs/chunk_safety/CS4_RESULTS.md) remain in the
   record. Recovery campaigns did not reclassify those attempts.
+- Two later CS5 demonstration preparations exceeded the unchanged 3.0 s
+  gate. Neither produced I2 footage; the qualified CS4R result remains a
+  separate result ([closeout](docs/chunk_safety/CS5_PUBLICATION_CLOSEOUT.md)).
 - Future work includes broader scenes and trajectories, independent physical
   sensing, hardware experiments and latency characterization under load.
 

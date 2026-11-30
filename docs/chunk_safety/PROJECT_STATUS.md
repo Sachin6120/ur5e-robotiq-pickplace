@@ -7,7 +7,30 @@ current-authority sections remain the project-level authority and are
 untouched by this work. Where this file and those documents describe
 different things, both are current: they are about different scopes.
 
-Last updated **2026-11-29**.
+Last updated **2026-11-30**.
+
+---
+
+## 2026-11-30 CS5 publication closeout — CURRENT AUTHORITY
+
+This is the current authority for the chunk-safety publication state. Older
+sections retain their campaign verdicts and evidence, but their next-step
+instructions do not authorize a new CS5 demonstration.
+
+CS12R, CS3R and CS4R remain the qualified live results recorded below.
+The later CS5 I2 demonstration has **no runtime result**. Its original
+all-case preparation failed on two I0 candidates above the 3.0 s gate; one
+offline check of the uncommitted I2-only wrapper failed on the unsafe
+smoothed I2 candidate above the same gate. Both full diagnostics are
+preserved in ignored local `evidence/`, with hashes and exact timings in
+[CS5_PUBLICATION_CLOSEOUT.md](CS5_PUBLICATION_CLOSEOUT.md). No further I2
+demonstration attempts are planned. Use the retained qualified CS4R
+rejection/F1 and clearance plots plus illustrative RViz stills for the
+publication. The wrapper is not runtime verified and is excluded from the
+recommended publication staging set. The separate uncommitted clean-slate
+guard edit received only a source-level and mocked-process review; it is
+also excluded from the documentation staging set. No threshold or qualified
+algorithm changed.
 
 ---
 

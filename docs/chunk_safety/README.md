@@ -5,12 +5,17 @@
 The later CS12R, CS3R and CS4R recovery campaigns are qualified on separate
 live runs; earlier CS12, CS3 and CS4 failures remain separate verdicts. Start
 with [PROJECT_STATUS.md](PROJECT_STATUS.md) for current branch-specific
-status and the [reproduction guide](PORTFOLIO_REPRODUCIBILITY.md) for the
+status, the [CS5 publication closeout](CS5_PUBLICATION_CLOSEOUT.md) for the
+failed demonstration preparations and evidence-only presentation decision,
+and the [reproduction guide](PORTFOLIO_REPRODUCIBILITY.md) for the
 public-versus-local boundary. The [compact public evidence package](evidence/README.md)
 contains sanitized manifests, analyzer results or a compact summary,
 quantitative CSVs, gate and regression records, plus the missing CS12R
 figures and paired-plot source. Its [manifest](evidence/MANIFEST.json)
 records original paths, frozen commits, hashes and transformations.
+The three [RViz stills](assets/) and
+[saved visualization configuration](safety_visualization.rviz) are
+illustrative assets, not new qualification evidence.
 
 | Qualified recovery | Report | Public evidence |
 | --- | --- | --- |

@@ -75,6 +75,7 @@ maps in their analyzer JSONs; the JSONs remain the authority.
 | [CS12R raw versus smoothed](evidence/cs12r/cs12_raw_vs_smoothed_acceleration.png) | No | Tracked `scripts/chunk_safety/cs12_analyze.py` and local per-run controller telemetry. |
 | [CS3R three final zone plots](plots/cs3r_clearance_and_margin.png) | No, for the tracked exact workflow | Tracked `scripts/chunk_safety/cs3r_plots.py` and the local full CS3R analyzer/dynamic-gate JSON. The public CS3R summary omits dense arrays. |
 | [CS4R five final figures](plots/cs4r_measured_acceleration_windows.png) | No, for the tracked exact workflow | Tracked `docs/chunk_safety/results/cs4r_plot_source.py`, local analyzer and run telemetry. The optimization panel also uses already-public offline benchmark records. |
+| [Robot, enclosure and zone RViz stills](assets/) | Yes, for viewing only | User-supplied 2026-11-30 screenshots, copied byte-for-byte. The [RViz config](safety_visualization.rviz) identifies `base_link` and `/cs3_keepout_zone`; these stills are illustrative, not qualification measurements. |
 
 To regenerate the two CS12R figures without touching curated copies, from
 repository root:
@@ -129,3 +130,10 @@ Gazebo scenario. Earlier [CS12 FAIL / LIVE](CS12_RESULTS.md),
 remain separate outcomes. No tracked CS4R motion video exists; a new video
 would require a separate recording. Hardware transfer, continuous-time safety,
 and hard real-time guarantees remain outside the evidence.
+
+The later CS5 I2 demonstration preparations both failed the unchanged 3.0 s
+geometric timing gate before simulator launch. Their diagnostics remain in
+ignored local evidence; the modified wrapper has no runtime-verified result.
+The [CS5 closeout](CS5_PUBLICATION_CLOSEOUT.md) records both failures and
+explains the decision to use the qualified CS4R rejection/F1 plot in place
+of new I2 footage. No further I2 demonstration attempts are planned.
