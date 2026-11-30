@@ -1,0 +1,7546 @@
+{
+  "stage": "CS4R.3",
+  "kind": "new_offline_paired_benchmark",
+  "protocol": "CS4R3_OPTIMIZATION_RESULTS.md predeclared protocol",
+  "historical_failure_reconstruction": false,
+  "repetitions": 5,
+  "rows": [
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 0,
+      "variant": "original",
+      "wall_processing_s": 0.6293296760049998,
+      "process_cpu_s": 0.6294284119999998,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.6420386929967208,
+      "instrumentation_outer_minus_filter_s": 0.012709016991721,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.64111328125,
+          2.60888671875,
+          2.244140625
+        ],
+        "mem_available_kib": 9269728,
+        "cpu_frequency_mhz": {
+          "cpu0": 695.3,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 1253.647,
+          "cpu4": 400.0,
+          "cpu5": 1700.017,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 450.433,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9198752,
+        "cpu_frequency_mhz": {
+          "cpu0": 1174.035,
+          "cpu1": 400.0,
+          "cpu10": 536.931,
+          "cpu11": 400.0,
+          "cpu12": 1599.831,
+          "cpu13": 400.253,
+          "cpu14": 1600.028,
+          "cpu15": 1422.18,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1256.236,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 556.281,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 0,
+      "variant": "optimized",
+      "wall_processing_s": 0.46926394999900367,
+      "process_cpu_s": 0.4694187460000001,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.48014080300345086,
+      "instrumentation_outer_minus_filter_s": 0.010876853004447185,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9190652,
+        "cpu_frequency_mhz": {
+          "cpu0": 753.913,
+          "cpu1": 400.0,
+          "cpu10": 1019.756,
+          "cpu11": 400.0,
+          "cpu12": 1599.831,
+          "cpu13": 873.578,
+          "cpu14": 400.0,
+          "cpu15": 1422.18,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1629.041,
+          "cpu19": 400.0,
+          "cpu2": 1256.236,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1647.236,
+          "cpu6": 400.0,
+          "cpu7": 1647.217,
+          "cpu8": 445.099,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9147860,
+        "cpu_frequency_mhz": {
+          "cpu0": 435.899,
+          "cpu1": 400.0,
+          "cpu10": 696.789,
+          "cpu11": 400.0,
+          "cpu12": 1700.007,
+          "cpu13": 1699.805,
+          "cpu14": 1699.723,
+          "cpu15": 1700.046,
+          "cpu16": 1093.94,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1699.982,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 1,
+      "variant": "optimized",
+      "wall_processing_s": 0.46259708200523164,
+      "process_cpu_s": 0.4627067629999999,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.4743952229982824,
+      "instrumentation_outer_minus_filter_s": 0.011798140993050765,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9147860,
+        "cpu_frequency_mhz": {
+          "cpu0": 435.899,
+          "cpu1": 400.0,
+          "cpu10": 1676.496,
+          "cpu11": 400.0,
+          "cpu12": 1535.289,
+          "cpu13": 419.245,
+          "cpu14": 1376.673,
+          "cpu15": 1648.367,
+          "cpu16": 1024.212,
+          "cpu17": 400.0,
+          "cpu18": 477.742,
+          "cpu19": 1480.485,
+          "cpu2": 1625.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1659.359,
+          "cpu6": 400.0,
+          "cpu7": 1659.385,
+          "cpu8": 443.982,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9099928,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.016,
+          "cpu1": 400.0,
+          "cpu10": 1181.491,
+          "cpu11": 400.0,
+          "cpu12": 1512.581,
+          "cpu13": 870.986,
+          "cpu14": 400.0,
+          "cpu15": 1660.645,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1199.108,
+          "cpu3": 1069.411,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.016,
+          "cpu8": 1600.057,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 1,
+      "variant": "original",
+      "wall_processing_s": 0.6195429019935546,
+      "process_cpu_s": 0.619678028,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.6310263060004218,
+      "instrumentation_outer_minus_filter_s": 0.011483404006867204,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9099928,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.0,
+          "cpu1": 1379.572,
+          "cpu10": 1105.453,
+          "cpu11": 400.0,
+          "cpu12": 1512.581,
+          "cpu13": 856.959,
+          "cpu14": 1291.177,
+          "cpu15": 1599.56,
+          "cpu16": 1211.916,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1199.108,
+          "cpu3": 1069.411,
+          "cpu4": 400.0,
+          "cpu5": 1536.53,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 1600.057,
+          "cpu9": 1037.686
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9019252,
+        "cpu_frequency_mhz": {
+          "cpu0": 1387.096,
+          "cpu1": 599.919,
+          "cpu10": 436.193,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1751.163,
+          "cpu6": 400.0,
+          "cpu7": 1751.131,
+          "cpu8": 1550.249,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 70.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 70.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 2,
+      "variant": "original",
+      "wall_processing_s": 0.6399247840017779,
+      "process_cpu_s": 0.6400294689999999,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.6514810679946095,
+      "instrumentation_outer_minus_filter_s": 0.011556283992831595,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 9019008,
+        "cpu_frequency_mhz": {
+          "cpu0": 1699.804,
+          "cpu1": 1257.41,
+          "cpu10": 657.571,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 576.439,
+          "cpu16": 400.0,
+          "cpu17": 1435.703,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1700.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1699.982,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 69.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 69.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8943036,
+        "cpu_frequency_mhz": {
+          "cpu0": 795.651,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 415.451,
+          "cpu18": 400.0,
+          "cpu19": 1694.735,
+          "cpu2": 1355.861,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1665.058,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1700.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 2,
+      "variant": "optimized",
+      "wall_processing_s": 0.4717362660012441,
+      "process_cpu_s": 0.47183583099999993,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.48361209200083977,
+      "instrumentation_outer_minus_filter_s": 0.01187582599959569,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8943036,
+        "cpu_frequency_mhz": {
+          "cpu0": 1643.313,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 415.451,
+          "cpu18": 1242.542,
+          "cpu19": 1694.735,
+          "cpu2": 725.815,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1643.487,
+          "cpu6": 400.0,
+          "cpu7": 1643.505,
+          "cpu8": 1700.017,
+          "cpu9": 459.088
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8645416,
+        "cpu_frequency_mhz": {
+          "cpu0": 960.907,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 596.688,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1415.516,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1699.982,
+          "cpu8": 1659.539,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 3,
+      "variant": "optimized",
+      "wall_processing_s": 0.5124983720015734,
+      "process_cpu_s": 0.5126451630000002,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.5261034099967219,
+      "instrumentation_outer_minus_filter_s": 0.01360503799514845,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8624944,
+        "cpu_frequency_mhz": {
+          "cpu0": 991.685,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1200.222,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1418.238,
+          "cpu17": 400.0,
+          "cpu18": 1254.498,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1659.539,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8787304,
+        "cpu_frequency_mhz": {
+          "cpu0": 909.786,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1243.004,
+          "cpu14": 1140.953,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 535.858,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1300.0,
+          "cpu6": 400.0,
+          "cpu7": 1300.0,
+          "cpu8": 1061.267,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 3,
+      "variant": "original",
+      "wall_processing_s": 0.8747490079986164,
+      "process_cpu_s": 0.7554801960000006,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.8883551760009141,
+      "instrumentation_outer_minus_filter_s": 0.013606168002297636,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 8783212,
+        "cpu_frequency_mhz": {
+          "cpu0": 838.726,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1243.004,
+          "cpu14": 1113.864,
+          "cpu15": 1176.827,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1180.012,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1300.013,
+          "cpu6": 400.0,
+          "cpu7": 1300.0,
+          "cpu8": 1061.267,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 7575032,
+        "cpu_frequency_mhz": {
+          "cpu0": 762.555,
+          "cpu1": 400.0,
+          "cpu10": 1103.499,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 650.096,
+          "cpu14": 458.635,
+          "cpu15": 1074.598,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 600.183,
+          "cpu2": 614.722,
+          "cpu3": 400.0,
+          "cpu4": 1200.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1200.0,
+          "cpu8": 420.58,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 4,
+      "variant": "original",
+      "wall_processing_s": 0.9281283379968954,
+      "process_cpu_s": 0.8105796920000001,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.9416784610002651,
+      "instrumentation_outer_minus_filter_s": 0.013550123003369663,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.58935546875,
+          2.5986328125,
+          2.24267578125
+        ],
+        "mem_available_kib": 7575032,
+        "cpu_frequency_mhz": {
+          "cpu0": 796.869,
+          "cpu1": 400.0,
+          "cpu10": 973.598,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 1131.479,
+          "cpu15": 1074.598,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 550.066,
+          "cpu3": 400.0,
+          "cpu4": 1200.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1200.0,
+          "cpu8": 420.58,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7544724,
+        "cpu_frequency_mhz": {
+          "cpu0": 741.471,
+          "cpu1": 537.55,
+          "cpu10": 1200.0,
+          "cpu11": 400.0,
+          "cpu12": 1022.551,
+          "cpu13": 400.0,
+          "cpu14": 1141.959,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1200.0,
+          "cpu3": 400.0,
+          "cpu4": 1200.012,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1200.0,
+          "cpu8": 1035.865,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 0,
+      "repetition": 4,
+      "variant": "optimized",
+      "wall_processing_s": 0.6379134239978157,
+      "process_cpu_s": 0.638030381000001,
+      "geometry_evaluations": 1025,
+      "outer_wall_s": 0.6516889620033908,
+      "instrumentation_outer_minus_filter_s": 0.013775538005575072,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7540628,
+        "cpu_frequency_mhz": {
+          "cpu0": 912.502,
+          "cpu1": 429.564,
+          "cpu10": 1161.807,
+          "cpu11": 400.0,
+          "cpu12": 1022.551,
+          "cpu13": 452.491,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1082.363,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1176.916,
+          "cpu3": 400.0,
+          "cpu4": 1200.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1200.0,
+          "cpu8": 438.536,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7584452,
+        "cpu_frequency_mhz": {
+          "cpu0": 886.107,
+          "cpu1": 996.959,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1299.992,
+          "cpu2": 1259.71,
+          "cpu3": 1294.682,
+          "cpu4": 1263.498,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1263.507,
+          "cpu8": 1159.735,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 0,
+      "variant": "original",
+      "wall_processing_s": 2.0401150440011406,
+      "process_cpu_s": 2.040179266999999,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 2.060485335998237,
+      "instrumentation_outer_minus_filter_s": 0.0203702919970965,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7584452,
+        "cpu_frequency_mhz": {
+          "cpu0": 845.834,
+          "cpu1": 905.862,
+          "cpu10": 1108.195,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1201.048,
+          "cpu14": 400.0,
+          "cpu15": 1317.212,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1299.992,
+          "cpu2": 1149.83,
+          "cpu3": 643.331,
+          "cpu4": 1200.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1200.0,
+          "cpu8": 1164.403,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7301176,
+        "cpu_frequency_mhz": {
+          "cpu0": 983.617,
+          "cpu1": 983.641,
+          "cpu10": 978.044,
+          "cpu11": 977.961,
+          "cpu12": 999.98,
+          "cpu13": 999.978,
+          "cpu14": 1000.009,
+          "cpu15": 1000.017,
+          "cpu16": 1000.002,
+          "cpu17": 1000.015,
+          "cpu18": 1000.011,
+          "cpu19": 999.963,
+          "cpu2": 999.979,
+          "cpu3": 999.959,
+          "cpu4": 966.757,
+          "cpu5": 966.787,
+          "cpu6": 984.911,
+          "cpu7": 984.858,
+          "cpu8": 999.979,
+          "cpu9": 999.979
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 0,
+      "variant": "optimized",
+      "wall_processing_s": 1.4269989670065115,
+      "process_cpu_s": 1.42700024,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.444774622003024,
+      "instrumentation_outer_minus_filter_s": 0.017775654996512458,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7280696,
+        "cpu_frequency_mhz": {
+          "cpu0": 1000.0,
+          "cpu1": 1000.01,
+          "cpu10": 999.989,
+          "cpu11": 999.969,
+          "cpu12": 999.992,
+          "cpu13": 999.978,
+          "cpu14": 1000.035,
+          "cpu15": 999.989,
+          "cpu16": 999.97,
+          "cpu17": 999.997,
+          "cpu18": 1000.011,
+          "cpu19": 1000.002,
+          "cpu2": 1000.0,
+          "cpu3": 1000.02,
+          "cpu4": 999.989,
+          "cpu5": 999.989,
+          "cpu6": 1000.0,
+          "cpu7": 1000.0,
+          "cpu8": 999.979,
+          "cpu9": 1000.01
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7537604,
+        "cpu_frequency_mhz": {
+          "cpu0": 732.093,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 983.186,
+          "cpu13": 1192.844,
+          "cpu14": 400.0,
+          "cpu15": 1138.025,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1200.012,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1243.496,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 1,
+      "variant": "optimized",
+      "wall_processing_s": 1.497546002996387,
+      "process_cpu_s": 1.4976181089999994,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.5098075710047851,
+      "instrumentation_outer_minus_filter_s": 0.012261568008398172,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.5419921875,
+          2.58837890625,
+          2.2412109375
+        ],
+        "mem_available_kib": 7513028,
+        "cpu_frequency_mhz": {
+          "cpu0": 884.502,
+          "cpu1": 1233.364,
+          "cpu10": 437.24,
+          "cpu11": 400.0,
+          "cpu12": 542.378,
+          "cpu13": 1233.054,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1400.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1399.985,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 7580436,
+        "cpu_frequency_mhz": {
+          "cpu0": 1300.0,
+          "cpu1": 400.0,
+          "cpu10": 1300.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1045.296,
+          "cpu3": 400.0,
+          "cpu4": 1300.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1300.013,
+          "cpu8": 997.72,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 1,
+      "variant": "original",
+      "wall_processing_s": 2.0370854700013297,
+      "process_cpu_s": 2.028591897,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 2.0492463529953966,
+      "instrumentation_outer_minus_filter_s": 0.012160882994066924,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 7580436,
+        "cpu_frequency_mhz": {
+          "cpu0": 1013.254,
+          "cpu1": 400.0,
+          "cpu10": 1042.289,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1045.296,
+          "cpu3": 400.0,
+          "cpu4": 1300.0,
+          "cpu5": 1363.131,
+          "cpu6": 400.0,
+          "cpu7": 1299.986,
+          "cpu8": 1300.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 7534732,
+        "cpu_frequency_mhz": {
+          "cpu0": 1559.597,
+          "cpu1": 400.0,
+          "cpu10": 1552.2,
+          "cpu11": 400.0,
+          "cpu12": 1494.278,
+          "cpu13": 1599.95,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1030.395,
+          "cpu17": 1162.542,
+          "cpu18": 400.0,
+          "cpu19": 534.089,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1559.788,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1500.06,
+          "cpu8": 1269.858,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 2,
+      "variant": "original",
+      "wall_processing_s": 1.650355951001984,
+      "process_cpu_s": 1.6503809659999984,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.6624833989990293,
+      "instrumentation_outer_minus_filter_s": 0.012127447997045238,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 7501712,
+        "cpu_frequency_mhz": {
+          "cpu0": 1290.148,
+          "cpu1": 1386.965,
+          "cpu10": 1115.837,
+          "cpu11": 400.0,
+          "cpu12": 1500.011,
+          "cpu13": 1529.48,
+          "cpu14": 1336.234,
+          "cpu15": 400.0,
+          "cpu16": 685.246,
+          "cpu17": 1521.818,
+          "cpu18": 400.0,
+          "cpu19": 441.292,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1400.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1400.0,
+          "cpu8": 1172.461,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 6673400,
+        "cpu_frequency_mhz": {
+          "cpu0": 796.536,
+          "cpu1": 400.0,
+          "cpu10": 1669.597,
+          "cpu11": 400.0,
+          "cpu12": 400.019,
+          "cpu13": 1659.709,
+          "cpu14": 564.825,
+          "cpu15": 1459.892,
+          "cpu16": 1368.937,
+          "cpu17": 1244.77,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1687.047,
+          "cpu3": 400.0,
+          "cpu4": 1600.0,
+          "cpu5": 1597.44,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 2,
+      "variant": "optimized",
+      "wall_processing_s": 1.088188709996757,
+      "process_cpu_s": 1.0882165870000016,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1001368380020722,
+      "instrumentation_outer_minus_filter_s": 0.011948128005315084,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.49853515625,
+          2.578125,
+          2.23974609375
+        ],
+        "mem_available_kib": 6673400,
+        "cpu_frequency_mhz": {
+          "cpu0": 506.343,
+          "cpu1": 400.0,
+          "cpu10": 1497.908,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1389.757,
+          "cpu14": 1600.05,
+          "cpu15": 1459.892,
+          "cpu16": 400.0,
+          "cpu17": 1632.259,
+          "cpu18": 482.054,
+          "cpu19": 400.0,
+          "cpu2": 1687.047,
+          "cpu3": 400.0,
+          "cpu4": 1600.0,
+          "cpu5": 400.0,
+          "cpu6": 1600.0,
+          "cpu7": 1600.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6642680,
+        "cpu_frequency_mhz": {
+          "cpu0": 464.872,
+          "cpu1": 482.522,
+          "cpu10": 1600.067,
+          "cpu11": 400.0,
+          "cpu12": 1191.151,
+          "cpu13": 541.888,
+          "cpu14": 400.0,
+          "cpu15": 1148.474,
+          "cpu16": 1396.884,
+          "cpu17": 400.0,
+          "cpu18": 1321.754,
+          "cpu19": 400.0,
+          "cpu2": 1010.471,
+          "cpu3": 400.0,
+          "cpu4": 1600.016,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.0,
+          "cpu8": 752.122,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 3,
+      "variant": "optimized",
+      "wall_processing_s": 1.0889671959957923,
+      "process_cpu_s": 1.0889749339999995,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1006783440025174,
+      "instrumentation_outer_minus_filter_s": 0.011711148006725125,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6642680,
+        "cpu_frequency_mhz": {
+          "cpu0": 503.214,
+          "cpu1": 819.614,
+          "cpu10": 1600.067,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 541.888,
+          "cpu14": 400.0,
+          "cpu15": 1407.455,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1321.754,
+          "cpu19": 400.0,
+          "cpu2": 1599.983,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.0,
+          "cpu8": 1049.412,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6672584,
+        "cpu_frequency_mhz": {
+          "cpu0": 1522.799,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1221.55,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 1516.446,
+          "cpu18": 400.0,
+          "cpu19": 1350.2,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1699.982,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 3,
+      "variant": "original",
+      "wall_processing_s": 1.4729128969993326,
+      "process_cpu_s": 1.472823028999997,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.484142476998386,
+      "instrumentation_outer_minus_filter_s": 0.011229579999053385,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6672584,
+        "cpu_frequency_mhz": {
+          "cpu0": 1373.09,
+          "cpu1": 400.0,
+          "cpu10": 412.106,
+          "cpu11": 400.0,
+          "cpu12": 542.558,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 1504.371,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1553.84,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6688068,
+        "cpu_frequency_mhz": {
+          "cpu0": 992.223,
+          "cpu1": 1527.627,
+          "cpu10": 1504.769,
+          "cpu11": 400.0,
+          "cpu12": 1619.551,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 1263.393,
+          "cpu16": 855.289,
+          "cpu17": 1683.134,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1432.411,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.032,
+          "cpu8": 636.837,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 4,
+      "variant": "original",
+      "wall_processing_s": 1.475629915999889,
+      "process_cpu_s": 1.4756472090000017,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4885101479958394,
+      "instrumentation_outer_minus_filter_s": 0.012880231995950453,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6688068,
+        "cpu_frequency_mhz": {
+          "cpu0": 1050.241,
+          "cpu1": 1527.627,
+          "cpu10": 1504.769,
+          "cpu11": 1010.137,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1360.849,
+          "cpu17": 1332.005,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 896.183,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1569.12,
+          "cpu6": 400.0,
+          "cpu7": 1700.017,
+          "cpu8": 447.862,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 39.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6670220,
+        "cpu_frequency_mhz": {
+          "cpu0": 1219.265,
+          "cpu1": 913.6,
+          "cpu10": 1493.769,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 399.76,
+          "cpu14": 400.0,
+          "cpu15": 920.617,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1596.672,
+          "cpu19": 400.0,
+          "cpu2": 474.723,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.016,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 1600.036,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 1,
+      "repetition": 4,
+      "variant": "optimized",
+      "wall_processing_s": 1.086321782997402,
+      "process_cpu_s": 1.0863903799999974,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.0975308479974046,
+      "instrumentation_outer_minus_filter_s": 0.011209065000002738,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.45849609375,
+          2.568359375,
+          2.23828125
+        ],
+        "mem_available_kib": 6670220,
+        "cpu_frequency_mhz": {
+          "cpu0": 1119.968,
+          "cpu1": 436.236,
+          "cpu10": 1493.769,
+          "cpu11": 1533.177,
+          "cpu12": 1386.934,
+          "cpu13": 712.215,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1473.344,
+          "cpu19": 400.0,
+          "cpu2": 904.066,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1599.983,
+          "cpu6": 400.0,
+          "cpu7": 1600.016,
+          "cpu8": 1582.932,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6685660,
+        "cpu_frequency_mhz": {
+          "cpu0": 768.748,
+          "cpu1": 1569.849,
+          "cpu10": 1554.916,
+          "cpu11": 400.0,
+          "cpu12": 1397.91,
+          "cpu13": 1679.41,
+          "cpu14": 400.0,
+          "cpu15": 1599.744,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1593.718,
+          "cpu19": 400.0,
+          "cpu2": 871.592,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1679.735,
+          "cpu6": 400.0,
+          "cpu7": 1679.698,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 0,
+      "variant": "original",
+      "wall_processing_s": 1.4755346370002371,
+      "process_cpu_s": 1.4755408340000002,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4871648050029762,
+      "instrumentation_outer_minus_filter_s": 0.011630168002739083,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6685660,
+        "cpu_frequency_mhz": {
+          "cpu0": 923.853,
+          "cpu1": 400.0,
+          "cpu10": 1599.983,
+          "cpu11": 400.0,
+          "cpu12": 1143.195,
+          "cpu13": 1679.41,
+          "cpu14": 400.0,
+          "cpu15": 1301.125,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1031.58,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6677504,
+        "cpu_frequency_mhz": {
+          "cpu0": 717.442,
+          "cpu1": 636.454,
+          "cpu10": 1554.645,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.359,
+          "cpu14": 1613.034,
+          "cpu15": 400.0,
+          "cpu16": 1114.655,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1125.904,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1559.685,
+          "cpu6": 400.0,
+          "cpu7": 1600.0,
+          "cpu8": 520.914,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 0,
+      "variant": "optimized",
+      "wall_processing_s": 1.0832506699953228,
+      "process_cpu_s": 1.083341371000003,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.0942733629999566,
+      "instrumentation_outer_minus_filter_s": 0.011022693004633766,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6677504,
+        "cpu_frequency_mhz": {
+          "cpu0": 1205.622,
+          "cpu1": 636.454,
+          "cpu10": 1342.336,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 409.721,
+          "cpu14": 1613.034,
+          "cpu15": 400.0,
+          "cpu16": 439.671,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1167.131,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1699.983,
+          "cpu8": 1680.061,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6684272,
+        "cpu_frequency_mhz": {
+          "cpu0": 958.934,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1454.878,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.017,
+          "cpu8": 1081.675,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 1,
+      "variant": "optimized",
+      "wall_processing_s": 1.1313703599953442,
+      "process_cpu_s": 1.1312309770000013,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.142028117996233,
+      "instrumentation_outer_minus_filter_s": 0.010657758000888862,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6684272,
+        "cpu_frequency_mhz": {
+          "cpu0": 1054.99,
+          "cpu1": 400.0,
+          "cpu10": 1700.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1369.994,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1523.478,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6839088,
+        "cpu_frequency_mhz": {
+          "cpu0": 757.332,
+          "cpu1": 400.0,
+          "cpu10": 1264.488,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1034.061,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1680.611,
+          "cpu6": 400.0,
+          "cpu7": 1699.982,
+          "cpu8": 1700.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 1,
+      "variant": "original",
+      "wall_processing_s": 1.44745502799924,
+      "process_cpu_s": 1.4474573389999996,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.457277460001933,
+      "instrumentation_outer_minus_filter_s": 0.009822432002692949,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.42138671875,
+          2.55859375,
+          2.23681640625
+        ],
+        "mem_available_kib": 6839088,
+        "cpu_frequency_mhz": {
+          "cpu0": 1264.239,
+          "cpu1": 791.3,
+          "cpu10": 1558.304,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1172.533,
+          "cpu14": 962.914,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1154.491,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.017,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6551344,
+        "cpu_frequency_mhz": {
+          "cpu0": 898.354,
+          "cpu1": 989.414,
+          "cpu10": 1700.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.057,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1350.406,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1700.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1514.337,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 2,
+      "variant": "original",
+      "wall_processing_s": 1.4644682030047989,
+      "process_cpu_s": 1.4643739480000022,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4755571560017415,
+      "instrumentation_outer_minus_filter_s": 0.01108895299694268,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6551344,
+        "cpu_frequency_mhz": {
+          "cpu0": 987.63,
+          "cpu1": 989.414,
+          "cpu10": 1700.0,
+          "cpu11": 1044.036,
+          "cpu12": 400.0,
+          "cpu13": 400.057,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1259.582,
+          "cpu17": 1700.023,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 711.456,
+          "cpu3": 400.0,
+          "cpu4": 1700.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 1700.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6693612,
+        "cpu_frequency_mhz": {
+          "cpu0": 871.751,
+          "cpu1": 1407.432,
+          "cpu10": 1399.985,
+          "cpu11": 400.0,
+          "cpu12": 1400.013,
+          "cpu13": 680.512,
+          "cpu14": 1460.854,
+          "cpu15": 400.0,
+          "cpu16": 1499.973,
+          "cpu17": 1465.718,
+          "cpu18": 1334.782,
+          "cpu19": 605.618,
+          "cpu2": 1046.9,
+          "cpu3": 400.0,
+          "cpu4": 1400.014,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1399.985,
+          "cpu8": 1400.014,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 2,
+      "variant": "optimized",
+      "wall_processing_s": 1.1081953659959254,
+      "process_cpu_s": 1.108229478000002,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1185277839977061,
+      "instrumentation_outer_minus_filter_s": 0.010332418001780752,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6693612,
+        "cpu_frequency_mhz": {
+          "cpu0": 935.17,
+          "cpu1": 400.0,
+          "cpu10": 1330.69,
+          "cpu11": 400.0,
+          "cpu12": 1179.28,
+          "cpu13": 680.512,
+          "cpu14": 1084.256,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 1465.718,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 745.676,
+          "cpu3": 400.0,
+          "cpu4": 1599.983,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 1307.984,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6704396,
+        "cpu_frequency_mhz": {
+          "cpu0": 1022.507,
+          "cpu1": 1319.858,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 1665.152,
+          "cpu15": 400.0,
+          "cpu16": 1357.905,
+          "cpu17": 1699.99,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1560.568,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1699.982,
+          "cpu8": 1585.064,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 3,
+      "variant": "optimized",
+      "wall_processing_s": 1.1726204180013156,
+      "process_cpu_s": 1.1724777310000007,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.183632365995436,
+      "instrumentation_outer_minus_filter_s": 0.011011947994120419,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.38720703125,
+          2.54931640625,
+          2.2353515625
+        ],
+        "mem_available_kib": 6704396,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.028,
+          "cpu1": 1606.162,
+          "cpu10": 1483.366,
+          "cpu11": 400.0,
+          "cpu12": 1599.944,
+          "cpu13": 1135.757,
+          "cpu14": 400.0,
+          "cpu15": 1610.412,
+          "cpu16": 400.0,
+          "cpu17": 1699.99,
+          "cpu18": 1243.938,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.0,
+          "cpu8": 1536.554,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6710728,
+        "cpu_frequency_mhz": {
+          "cpu0": 1181.724,
+          "cpu1": 1273.281,
+          "cpu10": 1153.345,
+          "cpu11": 523.582,
+          "cpu12": 1131.596,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 1599.439,
+          "cpu16": 1599.988,
+          "cpu17": 1461.015,
+          "cpu18": 1599.894,
+          "cpu19": 1600.113,
+          "cpu2": 1543.141,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1581.229,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 470.843,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 3,
+      "variant": "original",
+      "wall_processing_s": 1.4663930440001423,
+      "process_cpu_s": 1.4664106569999973,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4766517099997145,
+      "instrumentation_outer_minus_filter_s": 0.010258665999572258,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6710728,
+        "cpu_frequency_mhz": {
+          "cpu0": 1273.894,
+          "cpu1": 1236.988,
+          "cpu10": 734.943,
+          "cpu11": 523.582,
+          "cpu12": 1131.596,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 1599.439,
+          "cpu16": 1599.988,
+          "cpu17": 1549.288,
+          "cpu18": 1599.894,
+          "cpu19": 1600.113,
+          "cpu2": 939.334,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 1413.755,
+          "cpu7": 1699.982,
+          "cpu8": 470.843,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6710136,
+        "cpu_frequency_mhz": {
+          "cpu0": 1183.29,
+          "cpu1": 400.0,
+          "cpu10": 1585.726,
+          "cpu11": 400.0,
+          "cpu12": 1377.139,
+          "cpu13": 759.675,
+          "cpu14": 981.024,
+          "cpu15": 400.0,
+          "cpu16": 1282.222,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1700.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.017,
+          "cpu8": 574.57,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 4,
+      "variant": "original",
+      "wall_processing_s": 1.4696559150033863,
+      "process_cpu_s": 1.4696601270000045,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4802881430005073,
+      "instrumentation_outer_minus_filter_s": 0.010632227997120935,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6697848,
+        "cpu_frequency_mhz": {
+          "cpu0": 990.226,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 828.509,
+          "cpu13": 400.0,
+          "cpu14": 981.024,
+          "cpu15": 400.0,
+          "cpu16": 1282.222,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 400.0,
+          "cpu7": 1700.0,
+          "cpu8": 574.57,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6496840,
+        "cpu_frequency_mhz": {
+          "cpu0": 845.583,
+          "cpu1": 619.829,
+          "cpu10": 1400.672,
+          "cpu11": 400.0,
+          "cpu12": 1166.599,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 418.275,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1024.351,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 400.0,
+          "cpu7": 1600.0,
+          "cpu8": 1272.73,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 2,
+      "repetition": 4,
+      "variant": "optimized",
+      "wall_processing_s": 1.0927298320020782,
+      "process_cpu_s": 1.0925144330000052,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1050095629980206,
+      "instrumentation_outer_minus_filter_s": 0.012279730995942373,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6496840,
+        "cpu_frequency_mhz": {
+          "cpu0": 1120.052,
+          "cpu1": 1599.772,
+          "cpu10": 1600.022,
+          "cpu11": 400.0,
+          "cpu12": 716.747,
+          "cpu13": 1388.684,
+          "cpu14": 400.0,
+          "cpu15": 418.275,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1186.263,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1558.617,
+          "cpu6": 400.0,
+          "cpu7": 1599.983,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6405876,
+        "cpu_frequency_mhz": {
+          "cpu0": 909.961,
+          "cpu1": 400.0,
+          "cpu10": 1452.797,
+          "cpu11": 400.0,
+          "cpu12": 1321.508,
+          "cpu13": 1307.423,
+          "cpu14": 400.0,
+          "cpu15": 652.204,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1500.015,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1500.0,
+          "cpu6": 1500.0,
+          "cpu7": 400.0,
+          "cpu8": 470.064,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 0,
+      "variant": "original",
+      "wall_processing_s": 1.4794987910063355,
+      "process_cpu_s": 1.479558302000001,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4918764260000899,
+      "instrumentation_outer_minus_filter_s": 0.012377634993754327,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.35595703125,
+          2.5400390625,
+          2.23388671875
+        ],
+        "mem_available_kib": 6479604,
+        "cpu_frequency_mhz": {
+          "cpu0": 619.688,
+          "cpu1": 1453.645,
+          "cpu10": 1400.0,
+          "cpu11": 400.0,
+          "cpu12": 510.987,
+          "cpu13": 568.959,
+          "cpu14": 1424.936,
+          "cpu15": 652.204,
+          "cpu16": 1147.004,
+          "cpu17": 746.716,
+          "cpu18": 400.0,
+          "cpu19": 1342.139,
+          "cpu2": 1400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1400.014,
+          "cpu6": 1400.0,
+          "cpu7": 400.0,
+          "cpu8": 1400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6490812,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.0,
+          "cpu1": 1432.892,
+          "cpu10": 1455.751,
+          "cpu11": 400.0,
+          "cpu12": 1229.005,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 516.822,
+          "cpu16": 400.0,
+          "cpu17": 1499.572,
+          "cpu18": 400.0,
+          "cpu19": 1299.65,
+          "cpu2": 1500.0,
+          "cpu3": 400.0,
+          "cpu4": 1600.0,
+          "cpu5": 1600.0,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 1257.543,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 0,
+      "variant": "optimized",
+      "wall_processing_s": 1.1066682020027656,
+      "process_cpu_s": 1.1067267719999947,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1181986080046045,
+      "instrumentation_outer_minus_filter_s": 0.011530406001838855,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6490812,
+        "cpu_frequency_mhz": {
+          "cpu0": 717.038,
+          "cpu1": 1407.066,
+          "cpu10": 1600.045,
+          "cpu11": 400.0,
+          "cpu12": 721.906,
+          "cpu13": 1324.053,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 1534.482,
+          "cpu18": 400.0,
+          "cpu19": 1025.719,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1600.0,
+          "cpu5": 1600.0,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 1435.771,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6467416,
+        "cpu_frequency_mhz": {
+          "cpu0": 847.174,
+          "cpu1": 879.056,
+          "cpu10": 1563.534,
+          "cpu11": 400.0,
+          "cpu12": 1170.013,
+          "cpu13": 456.943,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1434.166,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1599.983,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 1416.765,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 1,
+      "variant": "optimized",
+      "wall_processing_s": 1.1422673709967057,
+      "process_cpu_s": 1.1423032329999998,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1545004780055024,
+      "instrumentation_outer_minus_filter_s": 0.012233107008796651,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6430552,
+        "cpu_frequency_mhz": {
+          "cpu0": 944.027,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1698.022,
+          "cpu13": 918.9,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 1242.012,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1337.084,
+          "cpu2": 1700.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1699.982,
+          "cpu6": 1700.0,
+          "cpu7": 400.0,
+          "cpu8": 1319.074,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6738552,
+        "cpu_frequency_mhz": {
+          "cpu0": 422.605,
+          "cpu1": 400.0,
+          "cpu10": 1086.885,
+          "cpu11": 400.0,
+          "cpu12": 432.257,
+          "cpu13": 944.032,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 486.548,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1495.761,
+          "cpu5": 400.0,
+          "cpu6": 1500.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 1,
+      "variant": "original",
+      "wall_processing_s": 1.831609874003334,
+      "process_cpu_s": 1.8316105689999986,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.8447235330022522,
+      "instrumentation_outer_minus_filter_s": 0.013113658998918254,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6718072,
+        "cpu_frequency_mhz": {
+          "cpu0": 651.388,
+          "cpu1": 400.0,
+          "cpu10": 1400.0,
+          "cpu11": 400.0,
+          "cpu12": 879.763,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 1298.714,
+          "cpu16": 1234.77,
+          "cpu17": 426.664,
+          "cpu18": 400.0,
+          "cpu19": 1255.994,
+          "cpu2": 915.734,
+          "cpu3": 400.0,
+          "cpu4": 1399.985,
+          "cpu5": 400.0,
+          "cpu6": 1400.0,
+          "cpu7": 400.0,
+          "cpu8": 1237.385,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6707892,
+        "cpu_frequency_mhz": {
+          "cpu0": 927.496,
+          "cpu1": 400.0,
+          "cpu10": 1113.199,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1065.12,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1231.032,
+          "cpu2": 442.508,
+          "cpu3": 400.0,
+          "cpu4": 1500.015,
+          "cpu5": 400.0,
+          "cpu6": 1499.984,
+          "cpu7": 400.0,
+          "cpu8": 1440.042,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 53.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 2,
+      "variant": "original",
+      "wall_processing_s": 1.817302668998309,
+      "process_cpu_s": 1.8173840090000013,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.829631453998445,
+      "instrumentation_outer_minus_filter_s": 0.012328785000136122,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.3271484375,
+          2.53076171875,
+          2.232421875
+        ],
+        "mem_available_kib": 6707892,
+        "cpu_frequency_mhz": {
+          "cpu0": 992.252,
+          "cpu1": 400.0,
+          "cpu10": 1063.205,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1160.026,
+          "cpu2": 658.696,
+          "cpu3": 400.0,
+          "cpu4": 1600.016,
+          "cpu5": 400.0,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 1440.042,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 53.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6708484,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.016,
+          "cpu1": 400.0,
+          "cpu10": 1311.372,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1296.747,
+          "cpu19": 1464.453,
+          "cpu2": 435.249,
+          "cpu3": 400.0,
+          "cpu4": 1600.0,
+          "cpu5": 400.0,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 2,
+      "variant": "optimized",
+      "wall_processing_s": 1.4478769900015322,
+      "process_cpu_s": 1.4478320090000025,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.4641014560038457,
+      "instrumentation_outer_minus_filter_s": 0.01622446600231342,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6708484,
+        "cpu_frequency_mhz": {
+          "cpu0": 661.689,
+          "cpu1": 400.0,
+          "cpu10": 1311.372,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 400.0,
+          "cpu14": 399.732,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1296.747,
+          "cpu19": 1441.158,
+          "cpu2": 588.81,
+          "cpu3": 400.0,
+          "cpu4": 1400.014,
+          "cpu5": 400.0,
+          "cpu6": 1400.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6708328,
+        "cpu_frequency_mhz": {
+          "cpu0": 961.138,
+          "cpu1": 1091.012,
+          "cpu10": 1200.205,
+          "cpu11": 1200.0,
+          "cpu12": 400.0,
+          "cpu13": 1126.172,
+          "cpu14": 1299.987,
+          "cpu15": 1299.849,
+          "cpu16": 400.0,
+          "cpu17": 594.902,
+          "cpu18": 1299.814,
+          "cpu19": 400.0,
+          "cpu2": 1200.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1200.0,
+          "cpu6": 1199.987,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 3,
+      "variant": "optimized",
+      "wall_processing_s": 1.369687447004253,
+      "process_cpu_s": 1.3695137779999982,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.384769308999239,
+      "instrumentation_outer_minus_filter_s": 0.015081861994985957,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6708328,
+        "cpu_frequency_mhz": {
+          "cpu0": 1100.02,
+          "cpu1": 1099.988,
+          "cpu10": 797.889,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1099.961,
+          "cpu14": 1100.002,
+          "cpu15": 1133.963,
+          "cpu16": 823.801,
+          "cpu17": 998.304,
+          "cpu18": 1180.205,
+          "cpu19": 1047.29,
+          "cpu2": 1099.832,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1100.011,
+          "cpu6": 1100.0,
+          "cpu7": 400.0,
+          "cpu8": 1100.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6707116,
+        "cpu_frequency_mhz": {
+          "cpu0": 949.87,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1292.254,
+          "cpu13": 582.825,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1300.013,
+          "cpu6": 1300.0,
+          "cpu7": 400.0,
+          "cpu8": 1038.24,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 3,
+      "variant": "original",
+      "wall_processing_s": 1.8381966939996346,
+      "process_cpu_s": 1.8378934720000046,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.8521260940033244,
+      "instrumentation_outer_minus_filter_s": 0.013929400003689807,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.30078125,
+          2.521484375,
+          2.23095703125
+        ],
+        "mem_available_kib": 6707116,
+        "cpu_frequency_mhz": {
+          "cpu0": 798.966,
+          "cpu1": 400.0,
+          "cpu10": 1218.044,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 1299.941,
+          "cpu14": 1022.463,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 1231.335,
+          "cpu18": 400.0,
+          "cpu19": 1337.275,
+          "cpu2": 609.856,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1200.012,
+          "cpu6": 1200.0,
+          "cpu7": 400.0,
+          "cpu8": 1204.833,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6488152,
+        "cpu_frequency_mhz": {
+          "cpu0": 1542.214,
+          "cpu1": 400.0,
+          "cpu10": 1599.983,
+          "cpu11": 400.0,
+          "cpu12": 1498.78,
+          "cpu13": 1500.018,
+          "cpu14": 1499.995,
+          "cpu15": 1384.247,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 849.16,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1500.0,
+          "cpu6": 1500.0,
+          "cpu7": 400.0,
+          "cpu8": 1500.017,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 4,
+      "variant": "original",
+      "wall_processing_s": 1.6146059689999674,
+      "process_cpu_s": 1.6144580750000017,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.6294905980030308,
+      "instrumentation_outer_minus_filter_s": 0.01488462900306331,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6488152,
+        "cpu_frequency_mhz": {
+          "cpu0": 946.344,
+          "cpu1": 1405.465,
+          "cpu10": 1438.792,
+          "cpu11": 400.0,
+          "cpu12": 1600.78,
+          "cpu13": 1600.007,
+          "cpu14": 1499.995,
+          "cpu15": 1357.302,
+          "cpu16": 1087.036,
+          "cpu17": 604.558,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.016,
+          "cpu6": 527.535,
+          "cpu7": 400.0,
+          "cpu8": 1501.34,
+          "cpu9": 1119.404
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6396444,
+        "cpu_frequency_mhz": {
+          "cpu0": 889.012,
+          "cpu1": 400.0,
+          "cpu10": 1119.375,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 936.159,
+          "cpu14": 984.411,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1050.438,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1200.012,
+          "cpu6": 1200.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 3,
+      "repetition": 4,
+      "variant": "optimized",
+      "wall_processing_s": 1.200188563001575,
+      "process_cpu_s": 1.200102999000002,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.2119322700018529,
+      "instrumentation_outer_minus_filter_s": 0.011743707000277936,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6392348,
+        "cpu_frequency_mhz": {
+          "cpu0": 418.206,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 612.266,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1121.394,
+          "cpu2": 482.864,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1199.987,
+          "cpu6": 1199.987,
+          "cpu7": 400.0,
+          "cpu8": 526.675,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 53.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6258276,
+        "cpu_frequency_mhz": {
+          "cpu0": 1002.267,
+          "cpu1": 400.0,
+          "cpu10": 1101.46,
+          "cpu11": 400.0,
+          "cpu12": 1379.741,
+          "cpu13": 1362.158,
+          "cpu14": 1136.053,
+          "cpu15": 431.923,
+          "cpu16": 1379.608,
+          "cpu17": 400.0,
+          "cpu18": 1512.159,
+          "cpu19": 400.0,
+          "cpu2": 999.207,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 1700.017,
+          "cpu7": 400.0,
+          "cpu8": 1532.029,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 0,
+      "variant": "original",
+      "wall_processing_s": 1.5802284409946878,
+      "process_cpu_s": 1.5801461239999952,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.5918843429972185,
+      "instrumentation_outer_minus_filter_s": 0.011655902002530638,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2763671875,
+          2.5126953125,
+          2.2294921875
+        ],
+        "mem_available_kib": 6241892,
+        "cpu_frequency_mhz": {
+          "cpu0": 1600.023,
+          "cpu1": 400.0,
+          "cpu10": 1442.549,
+          "cpu11": 946.33,
+          "cpu12": 1599.987,
+          "cpu13": 1635.493,
+          "cpu14": 1599.991,
+          "cpu15": 1639.537,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1336.535,
+          "cpu2": 850.391,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 1600.016,
+          "cpu7": 400.0,
+          "cpu8": 1600.016,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6415064,
+        "cpu_frequency_mhz": {
+          "cpu0": 994.188,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1700.041,
+          "cpu13": 400.0,
+          "cpu14": 676.576,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1005.722,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.017,
+          "cpu6": 1700.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 0,
+      "variant": "optimized",
+      "wall_processing_s": 1.1369731909944676,
+      "process_cpu_s": 1.1369013740000042,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1485502680006903,
+      "instrumentation_outer_minus_filter_s": 0.01157707700622268,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6411008,
+        "cpu_frequency_mhz": {
+          "cpu0": 867.383,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1700.041,
+          "cpu13": 1434.088,
+          "cpu14": 1049.93,
+          "cpu15": 400.0,
+          "cpu16": 1333.788,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1233.682,
+          "cpu2": 1274.075,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.034,
+          "cpu6": 1700.0,
+          "cpu7": 400.0,
+          "cpu8": 1660.271,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 73.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6045820,
+        "cpu_frequency_mhz": {
+          "cpu0": 921.731,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1476.852,
+          "cpu13": 400.0,
+          "cpu14": 1675.842,
+          "cpu15": 1699.957,
+          "cpu16": 1599.976,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 1599.983,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 1,
+      "variant": "optimized",
+      "wall_processing_s": 1.1656972150012734,
+      "process_cpu_s": 1.1656336399999958,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.1781897850014502,
+      "instrumentation_outer_minus_filter_s": 0.012492570000176784,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6045820,
+        "cpu_frequency_mhz": {
+          "cpu0": 1012.945,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1476.852,
+          "cpu13": 1047.029,
+          "cpu14": 1005.813,
+          "cpu15": 1699.957,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1458.134,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1605.547,
+          "cpu5": 1700.017,
+          "cpu6": 1699.982,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 41.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6404960,
+        "cpu_frequency_mhz": {
+          "cpu0": 819.907,
+          "cpu1": 400.0,
+          "cpu10": 1174.944,
+          "cpu11": 934.541,
+          "cpu12": 1600.001,
+          "cpu13": 495.237,
+          "cpu14": 1542.001,
+          "cpu15": 1109.205,
+          "cpu16": 400.0,
+          "cpu17": 1457.011,
+          "cpu18": 763.962,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1500.0,
+          "cpu6": 1500.015,
+          "cpu7": 400.0,
+          "cpu8": 1600.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 1,
+      "variant": "original",
+      "wall_processing_s": 1.5809590389981167,
+      "process_cpu_s": 1.580655084,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.5930158530027256,
+      "instrumentation_outer_minus_filter_s": 0.012056814004608896,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6404960,
+        "cpu_frequency_mhz": {
+          "cpu0": 834.393,
+          "cpu1": 400.0,
+          "cpu10": 451.622,
+          "cpu11": 400.0,
+          "cpu12": 905.938,
+          "cpu13": 531.388,
+          "cpu14": 1294.608,
+          "cpu15": 400.122,
+          "cpu16": 400.0,
+          "cpu17": 1289.733,
+          "cpu18": 727.349,
+          "cpu19": 1358.077,
+          "cpu2": 1372.609,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1373.19,
+          "cpu6": 1372.992,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6043136,
+        "cpu_frequency_mhz": {
+          "cpu0": 851.77,
+          "cpu1": 1600.63,
+          "cpu10": 1276.12,
+          "cpu11": 400.0,
+          "cpu12": 399.96,
+          "cpu13": 400.441,
+          "cpu14": 436.843,
+          "cpu15": 400.154,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1600.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1599.983,
+          "cpu6": 1599.983,
+          "cpu7": 400.0,
+          "cpu8": 400.164,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 74.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 74.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 2,
+      "variant": "original",
+      "wall_processing_s": 1.5979563369983225,
+      "process_cpu_s": 1.5977918620000011,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.6086875359978876,
+      "instrumentation_outer_minus_filter_s": 0.010731198999565095,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.25390625,
+          2.50390625,
+          2.22802734375
+        ],
+        "mem_available_kib": 6043136,
+        "cpu_frequency_mhz": {
+          "cpu0": 1105.751,
+          "cpu1": 400.0,
+          "cpu10": 1322.758,
+          "cpu11": 400.0,
+          "cpu12": 399.96,
+          "cpu13": 543.31,
+          "cpu14": 436.843,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1322.354,
+          "cpu2": 1469.426,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.017,
+          "cpu6": 1700.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 51.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 65.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 73.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 6135412,
+        "cpu_frequency_mhz": {
+          "cpu0": 1050.849,
+          "cpu1": 400.0,
+          "cpu10": 1223.154,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 466.983,
+          "cpu14": 399.982,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 1700.364,
+          "cpu18": 1329.6,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1699.982,
+          "cpu6": 1699.982,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 72.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 2,
+      "variant": "optimized",
+      "wall_processing_s": 1.1915152610017685,
+      "process_cpu_s": 1.1914748219999964,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.2020300479998696,
+      "instrumentation_outer_minus_filter_s": 0.010514786998101044,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 6086260,
+        "cpu_frequency_mhz": {
+          "cpu0": 483.189,
+          "cpu1": 400.0,
+          "cpu10": 443.656,
+          "cpu11": 400.0,
+          "cpu12": 1414.741,
+          "cpu13": 765.862,
+          "cpu14": 1542.862,
+          "cpu15": 1222.462,
+          "cpu16": 1174.84,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1294.369,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1700.0,
+          "cpu6": 1699.982,
+          "cpu7": 400.0,
+          "cpu8": 1064.159,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 10828992,
+        "cpu_frequency_mhz": {
+          "cpu0": 1126.143,
+          "cpu1": 400.0,
+          "cpu10": 1069.202,
+          "cpu11": 400.0,
+          "cpu12": 1556.46,
+          "cpu13": 1568.8,
+          "cpu14": 1437.811,
+          "cpu15": 400.0,
+          "cpu16": 400.254,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1699.982,
+          "cpu6": 1700.0,
+          "cpu7": 400.0,
+          "cpu8": 1368.694,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 3,
+      "variant": "optimized",
+      "wall_processing_s": 1.3847192409957643,
+      "process_cpu_s": 1.374839866000002,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.3969505080021918,
+      "instrumentation_outer_minus_filter_s": 0.012231267006427515,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 10828992,
+        "cpu_frequency_mhz": {
+          "cpu0": 431.699,
+          "cpu1": 400.0,
+          "cpu10": 1166.282,
+          "cpu11": 400.0,
+          "cpu12": 1599.97,
+          "cpu13": 1599.943,
+          "cpu14": 1428.197,
+          "cpu15": 400.0,
+          "cpu16": 1436.542,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 1126.877,
+          "cpu2": 1439.674,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1617.372,
+          "cpu6": 1638.214,
+          "cpu7": 400.0,
+          "cpu8": 436.793,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 67.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 42.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 10728088,
+        "cpu_frequency_mhz": {
+          "cpu0": 968.487,
+          "cpu1": 1608.473,
+          "cpu10": 1431.742,
+          "cpu11": 400.0,
+          "cpu12": 400.0,
+          "cpu13": 429.967,
+          "cpu14": 400.0,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1600.0,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 68.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 3,
+      "variant": "original",
+      "wall_processing_s": 1.5808050059931702,
+      "process_cpu_s": 1.542941447000004,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.5927052260012715,
+      "instrumentation_outer_minus_filter_s": 0.011900220008101314,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.2333984375,
+          2.4951171875,
+          2.2265625
+        ],
+        "mem_available_kib": 10728088,
+        "cpu_frequency_mhz": {
+          "cpu0": 1198.004,
+          "cpu1": 1602.338,
+          "cpu10": 983.046,
+          "cpu11": 400.0,
+          "cpu12": 1045.887,
+          "cpu13": 1185.419,
+          "cpu14": 400.0,
+          "cpu15": 1599.996,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 1003.971,
+          "cpu19": 989.857,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 1599.983,
+          "cpu6": 1600.0,
+          "cpu7": 400.0,
+          "cpu8": 1600.026,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 69.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 40.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.455078125,
+          2.537109375,
+          2.24169921875
+        ],
+        "mem_available_kib": 11017392,
+        "cpu_frequency_mhz": {
+          "cpu0": 400.0,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 590.771,
+          "cpu13": 400.0,
+          "cpu14": 1945.315,
+          "cpu15": 1376.288,
+          "cpu16": 400.0,
+          "cpu17": 2098.333,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 502.623,
+          "cpu3": 400.0,
+          "cpu4": 2100.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 2100.0,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 4,
+      "variant": "original",
+      "wall_processing_s": 1.264024726995558,
+      "process_cpu_s": 1.2635744919999965,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 1.2753063760028454,
+      "instrumentation_outer_minus_filter_s": 0.011281649007287342,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.455078125,
+          2.537109375,
+          2.24169921875
+        ],
+        "mem_available_kib": 11017392,
+        "cpu_frequency_mhz": {
+          "cpu0": 400.0,
+          "cpu1": 400.0,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 590.771,
+          "cpu13": 1847.922,
+          "cpu14": 1945.315,
+          "cpu15": 835.852,
+          "cpu16": 400.0,
+          "cpu17": 488.761,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 737.784,
+          "cpu3": 400.0,
+          "cpu4": 400.0,
+          "cpu5": 400.0,
+          "cpu6": 400.0,
+          "cpu7": 1835.318,
+          "cpu8": 400.0,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 64.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 45.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 72.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.455078125,
+          2.537109375,
+          2.24169921875
+        ],
+        "mem_available_kib": 11020780,
+        "cpu_frequency_mhz": {
+          "cpu0": 1035.085,
+          "cpu1": 450.676,
+          "cpu10": 1580.628,
+          "cpu11": 1724.685,
+          "cpu12": 1673.739,
+          "cpu13": 400.0,
+          "cpu14": 400.0,
+          "cpu15": 411.117,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 400.0,
+          "cpu3": 400.0,
+          "cpu4": 1900.0,
+          "cpu5": 400.0,
+          "cpu6": 1747.876,
+          "cpu7": 400.0,
+          "cpu8": 1399.654,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    },
+    {
+      "candidate_case": "I1",
+      "candidate_index": 4,
+      "repetition": 4,
+      "variant": "optimized",
+      "wall_processing_s": 0.9227978609997081,
+      "process_cpu_s": 0.9227042449999985,
+      "geometry_evaluations": 2325,
+      "outer_wall_s": 0.9326158920011949,
+      "instrumentation_outer_minus_filter_s": 0.009818031001486816,
+      "accepted": true,
+      "reasons": [],
+      "host_before": {
+        "loadavg_1_5_15": [
+          2.455078125,
+          2.537109375,
+          2.24169921875
+        ],
+        "mem_available_kib": 11020880,
+        "cpu_frequency_mhz": {
+          "cpu0": 1009.029,
+          "cpu1": 1133.031,
+          "cpu10": 400.0,
+          "cpu11": 400.0,
+          "cpu12": 1673.739,
+          "cpu13": 1265.52,
+          "cpu14": 1458.82,
+          "cpu15": 411.117,
+          "cpu16": 1325.975,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 574.133,
+          "cpu3": 400.0,
+          "cpu4": 1999.98,
+          "cpu5": 400.0,
+          "cpu6": 1938.032,
+          "cpu7": 400.0,
+          "cpu8": 1219.856,
+          "cpu9": 1007.863
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 44.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      },
+      "host_after": {
+        "loadavg_1_5_15": [
+          2.455078125,
+          2.537109375,
+          2.24169921875
+        ],
+        "mem_available_kib": 11022284,
+        "cpu_frequency_mhz": {
+          "cpu0": 981.031,
+          "cpu1": 400.0,
+          "cpu10": 1800.018,
+          "cpu11": 400.0,
+          "cpu12": 400.049,
+          "cpu13": 959.452,
+          "cpu14": 550.649,
+          "cpu15": 400.0,
+          "cpu16": 400.0,
+          "cpu17": 400.0,
+          "cpu18": 400.0,
+          "cpu19": 400.0,
+          "cpu2": 1352.784,
+          "cpu3": 400.0,
+          "cpu4": 1800.0,
+          "cpu5": 400.0,
+          "cpu6": 1800.018,
+          "cpu7": 400.0,
+          "cpu8": 871.765,
+          "cpu9": 400.0
+        },
+        "thermal_zones": {
+          "thermal_zone0": {
+            "type": "acpitz",
+            "temp_c": 27.8
+          },
+          "thermal_zone1": {
+            "type": "INT3400 Thermal",
+            "temp_c": 20.0
+          },
+          "thermal_zone2": {
+            "type": "SEN1",
+            "temp_c": 52.05
+          },
+          "thermal_zone3": {
+            "type": "SEN2",
+            "temp_c": 54.05
+          },
+          "thermal_zone4": {
+            "type": "SEN3",
+            "temp_c": 54.05
+          },
+          "thermal_zone5": {
+            "type": "TCPU",
+            "temp_c": 66.0
+          },
+          "thermal_zone6": {
+            "type": "iwlwifi_1",
+            "temp_c": 43.0
+          },
+          "thermal_zone7": {
+            "type": "TCPU_PCI",
+            "temp_c": 71.0
+          },
+          "thermal_zone8": {
+            "type": "x86_pkg_temp",
+            "temp_c": 71.0
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "original": {
+      "wall_s": {
+        "min": 0.6195429019935546,
+        "median": 1.475629915999889,
+        "p95": 2.0370854700013297,
+        "max": 2.0401150440011406
+      },
+      "cpu_s": {
+        "min": 0.619678028,
+        "median": 1.4756472090000017,
+        "p95": 2.028591897,
+        "max": 2.040179266999999
+      },
+      "geometry_evaluations": {
+        "min": 1025,
+        "median": 2325,
+        "p95": 2325,
+        "max": 2325
+      },
+      "instrumentation_overhead_s": {
+        "min": 0.009822432002692949,
+        "median": 0.012056814004608896,
+        "p95": 0.01488462900306331,
+        "max": 0.0203702919970965
+      }
+    },
+    "optimized": {
+      "wall_s": {
+        "min": 0.46259708200523164,
+        "median": 1.1081953659959254,
+        "p95": 1.4478769900015322,
+        "max": 1.497546002996387
+      },
+      "cpu_s": {
+        "min": 0.4627067629999999,
+        "median": 1.108229478000002,
+        "p95": 1.4478320090000025,
+        "max": 1.4976181089999994
+      },
+      "geometry_evaluations": {
+        "min": 1025,
+        "median": 2325,
+        "p95": 2325,
+        "max": 2325
+      },
+      "instrumentation_overhead_s": {
+        "min": 0.009818031001486816,
+        "median": 0.011798140993050765,
+        "p95": 0.01622446600231342,
+        "max": 0.017775654996512458
+      }
+    },
+    "paired_speedup": {
+      "min": 1.1416068753810331,
+      "median": 1.3525778392731527,
+      "p95": 1.603486119370748,
+      "max": 1.706832754574937
+    }
+  },
+  "paired_speedups": [
+    1.3410995581619598,
+    1.3392710980968703,
+    1.3565308205498245,
+    1.706832754574937,
+    1.454944045824114,
+    1.4296541841798203,
+    1.3602823992888347,
+    1.5166082278200648,
+    1.3525778392731527,
+    1.3583727575896525,
+    1.362135909878189,
+    1.2793821361956101,
+    1.3214891958050143,
+    1.2505266167030848,
+    1.3449398670764863,
+    1.3368946431539723,
+    1.603486119370748,
+    1.2551499067585747,
+    1.3420555894120907,
+    1.3452935803370496,
+    1.3898554983627376,
+    1.356234722578787,
+    1.3411127740444029,
+    1.1416068753810331,
+    1.3697742272898028
+  ]
+}

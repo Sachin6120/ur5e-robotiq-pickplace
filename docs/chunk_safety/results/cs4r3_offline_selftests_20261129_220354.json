@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "suite": "cs3_selftest.py",
+      "returncode": 0,
+      "wall_s": 106.10480181399907,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_220354_cs3_selftest.log"
+    },
+    {
+      "suite": "cs3r_selftest.py",
+      "returncode": 0,
+      "wall_s": 174.0355826369996,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_220354_cs3r_selftest.log"
+    },
+    {
+      "suite": "cs4_selftest.py",
+      "returncode": 1,
+      "wall_s": 26.905535965001036,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_220354_cs4_selftest.log"
+    },
+    {
+      "suite": "cs12r_selftest.py",
+      "returncode": 0,
+      "wall_s": 1.9797877419987344,
+      "log": "docs/chunk_safety/results/cs4r3_20261129_220354_cs12r_selftest.log"
+    }
+  ]
+}

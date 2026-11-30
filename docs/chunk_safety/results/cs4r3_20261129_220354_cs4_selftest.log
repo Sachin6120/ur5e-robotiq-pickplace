@@ -1,0 +1,15 @@
+CS4 preparation diagnostics: /tmp/tmp7b4pc9pk/forced_preparation_failure.json
+CS4 preparation diagnostics: /tmp/cs4r_preparation_failure_6niu40mn.json
+Traceback (most recent call last):
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 154, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_selftest.py", line 61, in main
+    prepared = I.prepare()
+               ^^^^^^^^^^^
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_integration.py", line 227, in prepare
+    return _prepare(model, p0, records)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/scripts/chunk_safety/cs4_integration.py", line 199, in _prepare
+    raise RuntimeError("I2: geometric preparation time exceeded")
+RuntimeError: I2: geometric preparation time exceeded

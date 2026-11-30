@@ -1,0 +1,390 @@
+{
+  "stage": "CS4R.3",
+  "kind": "offline_exact_equivalence",
+  "candidate_rows": [
+    {
+      "case": "Z0",
+      "index": 0,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.091004580902286,
+      "optimized_clearance": 0.091004580902286,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z0",
+      "index": 1,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.09391377711498715,
+      "optimized_clearance": 0.09391377711498715,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z0",
+      "index": 2,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.11074948224377182,
+      "optimized_clearance": 0.11074948224377182,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z0",
+      "index": 3,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.13935566867635424,
+      "optimized_clearance": 0.13935566867635424,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z0",
+      "index": 4,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.1675699006447081,
+      "optimized_clearance": 0.1675699006447081,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z0",
+      "index": 5,
+      "description": "nominal collision-free chunked trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.1846243827818386,
+      "optimized_clearance": 0.1846243827818386,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z1",
+      "index": 0,
+      "description": "target inside the forbidden zone",
+      "accepted": false,
+      "reasons": [
+        "zone_violation"
+      ],
+      "original_clearance": -0.09596309649865502,
+      "optimized_clearance": -0.09596309649865502,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z2",
+      "index": 0,
+      "description": "path crosses the zone with every waypoint and the start outside",
+      "accepted": false,
+      "reasons": [
+        "zone_violation"
+      ],
+      "original_clearance": -0.09593572470869303,
+      "optimized_clearance": -0.09593572470869303,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z3",
+      "index": 0,
+      "description": "arm link violates the zone while the whole gripper stays outside",
+      "accepted": false,
+      "reasons": [
+        "zone_violation"
+      ],
+      "original_clearance": -0.09635438406650529,
+      "optimized_clearance": -0.09635438406650529,
+      "limiting_link": "upper_arm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4_transition",
+      "index": -2,
+      "description": "CS3R_PREPOSITION",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.06805087356443153,
+      "optimized_clearance": 0.06805087356443153,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 0,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.06805719080970955,
+      "optimized_clearance": 0.06805719080970955,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 1,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.07103746637183542,
+      "optimized_clearance": 0.07103746637183542,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 2,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.08827773619918476,
+      "optimized_clearance": 0.08827773619918476,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 3,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.11770728718079357,
+      "optimized_clearance": 0.11770728718079357,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 4,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.14691756924509478,
+      "optimized_clearance": 0.14691756924509478,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z4",
+      "index": 5,
+      "description": "valid near-boundary trajectory",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.1646599676845726,
+      "optimized_clearance": 0.1646599676845726,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z5_safe_chunk0",
+      "index": 0,
+      "description": "ongoing safe motion",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.091004580902286,
+      "optimized_clearance": 0.091004580902286,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "Z5_unsafe_replacement",
+      "index": 0,
+      "description": "unsafe replacement offered during ongoing safe motion",
+      "accepted": false,
+      "reasons": [
+        "zone_violation"
+      ],
+      "original_clearance": -0.09596309649865502,
+      "optimized_clearance": -0.09596309649865502,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I0",
+      "index": 0,
+      "description": "M1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.091004580902286,
+      "optimized_clearance": 0.091004580902286,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I0",
+      "index": 1,
+      "description": "M1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.0923513437382124,
+      "optimized_clearance": 0.0923513437382124,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I0",
+      "index": 2,
+      "description": "M1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.11205647564144491,
+      "optimized_clearance": 0.11205647564144491,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I0",
+      "index": 3,
+      "description": "A1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.13935566867635424,
+      "optimized_clearance": 0.13935566867635424,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I0",
+      "index": 4,
+      "description": "A1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.1675699006447081,
+      "optimized_clearance": 0.1675699006447081,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I1",
+      "index": 0,
+      "description": "M2",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.091004580902286,
+      "optimized_clearance": 0.091004580902286,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I1",
+      "index": 1,
+      "description": "M2",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.09391151248811624,
+      "optimized_clearance": 0.09391151248811624,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I1",
+      "index": 2,
+      "description": "M2",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.11474294147583483,
+      "optimized_clearance": 0.11474294147583483,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I1",
+      "index": 3,
+      "description": "A1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.13935566867635424,
+      "optimized_clearance": 0.13935566867635424,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I1",
+      "index": 4,
+      "description": "A1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.1675699006447081,
+      "optimized_clearance": 0.1675699006447081,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I2",
+      "index": 0,
+      "description": "A1",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.091004580902286,
+      "optimized_clearance": 0.091004580902286,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I2_unsafe_smoothed",
+      "index": 0,
+      "description": "Z5 zone-reaching replacement after splice",
+      "accepted": false,
+      "reasons": [
+        "zone_violation"
+      ],
+      "original_clearance": -0.09596309649865502,
+      "optimized_clearance": -0.09596309649865502,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    },
+    {
+      "case": "I2_F1",
+      "index": 0,
+      "description": "remaining tail of I2 chunk 0 from t=1.000 s",
+      "accepted": true,
+      "reasons": [],
+      "original_clearance": 0.09452177016770798,
+      "optimized_clearance": 0.09452177016770798,
+      "limiting_link": "forearm_link",
+      "exact_equal": true
+    }
+  ],
+  "fallback_rows": [
+    {
+      "label": "CS3R_Z5_F1",
+      "kind": "active_trajectory_tail",
+      "validated": true,
+      "exact_equal": true
+    },
+    {
+      "label": "CS4_I2_F1",
+      "kind": "active_trajectory_tail",
+      "validated": true,
+      "exact_equal": true
+    },
+    {
+      "label": "F3_no_active",
+      "kind": "none_validated",
+      "validated": false,
+      "exact_equal": true
+    }
+  ],
+  "checks": {
+    "fk_exact_for_4_boundary_configurations": true,
+    "segment_distance_exact_for_5_adversarial_segments": true,
+    "cs4_plan_hashes": {
+      "I0": "d03071f037423659db0837ef15c54286df0abb65d3204da9a352567ec4962003",
+      "I1": "181406ec941377604e6e02d9ce2dcca03aae7512976ec9a0973cb191fb5a313e"
+    },
+    "cs4_dynamic_feasibility": {
+      "I0": true,
+      "I1": true
+    }
+  },
+  "failures": []
+}

@@ -1,0 +1,135 @@
+{
+  "stage": "CS3R",
+  "contract": "docs/chunk_safety/CS03_ZONES_CONTRACT.md",
+  "recovery_contract": "docs/chunk_safety/CS3R_RECOVERY_CONTRACT.md",
+  "recovery": true,
+  "contract_status": "FROZEN for live evaluation",
+  "git_head": "5317818c9b40b97efea30cb44fc31b11e909548a",
+  "zone": {
+    "name": "CS3_ZONE_A",
+    "frame": "base_link",
+    "lower": [
+      0.4,
+      -0.18,
+      0.54
+    ],
+    "upper": [
+      0.62,
+      0.02,
+      0.76
+    ],
+    "size": [
+      0.21999999999999997,
+      0.19999999999999998,
+      0.21999999999999997
+    ],
+    "centre": [
+      0.51,
+      -0.08,
+      0.65
+    ]
+  },
+  "cases": [
+    "Z0",
+    "Z1",
+    "Z2",
+    "Z3",
+    "Z4",
+    "Z5"
+  ],
+  "executed_cases": [
+    "Z0",
+    "Z4",
+    "Z5"
+  ],
+  "reps": 3,
+  "declared_runs": [
+    "Z0_rep1",
+    "Z4_rep1",
+    "Z5_rep1",
+    "Z0_rep2",
+    "Z4_rep2",
+    "Z5_rep2",
+    "Z0_rep3",
+    "Z4_rep3",
+    "Z5_rep3"
+  ],
+  "order": "round robin by repetition",
+  "evidence_dir": "evidence/cs3r_zones_campaign_20261129_151955",
+  "started_utc": "2026-11-29T14:19:55Z",
+  "runs": [
+    {
+      "case": "Z0",
+      "repetition": 1,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z0_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z4",
+      "repetition": 1,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z4_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z5",
+      "repetition": 1,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z5_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    },
+    {
+      "case": "Z0",
+      "repetition": 2,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z0_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z4",
+      "repetition": 2,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z4_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z5",
+      "repetition": 2,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z5_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    },
+    {
+      "case": "Z0",
+      "repetition": 3,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z0_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z4",
+      "repetition": 3,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z4_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 6
+    },
+    {
+      "case": "Z5",
+      "repetition": 3,
+      "dir": "evidence/cs3r_zones_campaign_20261129_151955/runs/Z5_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "chunks_published": 1
+    }
+  ],
+  "finished_utc": "2026-11-29T14:27:59Z"
+}

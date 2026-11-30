@@ -1,0 +1,9 @@
+test_draft_contract_blocks_recovery_launch (__main__.RecoveryObservabilityTests.test_draft_contract_blocks_recovery_launch) ... skipped 'manual freeze completed; draft refusal is inapplicable'
+test_original_late_capture_pattern_and_correction (__main__.RecoveryObservabilityTests.test_original_late_capture_pattern_and_correction) ... ok
+test_preserved_failure_when_local_evidence_exists (__main__.RecoveryObservabilityTests.test_preserved_failure_when_local_evidence_exists) ... ok
+test_readiness_requires_fresh_samples_clock_and_reference (__main__.RecoveryObservabilityTests.test_readiness_requires_fresh_samples_clock_and_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.256s
+
+OK (skipped=1)

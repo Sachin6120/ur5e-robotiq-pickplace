@@ -1,0 +1,263 @@
+{
+  "package": "CS5.2 chunk-safety compact evidence",
+  "source_campaigns": {
+    "CS12R": {
+      "source_campaign": "evidence/cs12r_smoothing_campaign_20261129_120756/",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094"
+    },
+    "CS3R": {
+      "source_campaign": "evidence/cs3r_zones_campaign_20261129_151955/",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a"
+    },
+    "CS4R": {
+      "source_campaign": "evidence/cs4r_integrated_campaign_20261129_230043/",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10"
+    }
+  },
+  "archive_policy": "Original ignored evidence archives remain local and unchanged. Source paths in this manifest are identifiers, not public download links.",
+  "publication_policy": "Publication copies replace absolute repository prefixes with repository-relative paths and omit git_status_porcelain. CS3R analyzer summary additionally removes embedded trace arrays described in its artifact entry. The three preflight copies also redact the machine-specific ROS endpoint GID.",
+  "artifacts": [
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/campaign_manifest.json",
+      "source_sha256": "00e2534941f95fc61b0aee9cee91d58cc58e623694a7fcc39e44a2e11cdde741",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/campaign_manifest.json",
+      "published_sha256": "13c34d4954a7f2d86d7b50dce6cc2238cc4374e78aa6f59e075072e9c1939723",
+      "bytes": 3439,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/production_regression.json",
+      "source_sha256": "045c8a1b0ac0504f731525b71ff5a70849b10bf235e574d1fa023d1b0ae1bf63",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/production_regression.json",
+      "published_sha256": "045c8a1b0ac0504f731525b71ff5a70849b10bf235e574d1fa023d1b0ae1bf63",
+      "bytes": 128,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/preflight/preflight_report.json",
+      "source_sha256": "c55f5352aa93eb1e713ae72906ed36c427bf9dafb93fb4204863b3b57e991e88",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/preflight_report.json",
+      "published_sha256": "7af79af8f05adbbf129d9d62f25d8b3a672dbb174245dbc18db36ce337483c4f",
+      "bytes": 15291,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged. ROS topic endpoint GID replaced with a redaction marker in this preflight copy.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12_results.json",
+      "source_sha256": "98f30d9f8eaa18301b29db34d0a5bc5df329c61b64e5d9716b16f484f6922d13",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/cs12_results.json",
+      "published_sha256": "887afac88c71875a183fbb4d5c3dc1901c251cce815b092615b094b83ea81cbc",
+      "bytes": 63330,
+      "evidence_provenance": "Publication copy of frozen analyzer: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspecting results; local original campaign archive and tracked analyzer for reanalysis from telemetry."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12_results.json",
+      "source_sha256": "98f30d9f8eaa18301b29db34d0a5bc5df329c61b64e5d9716b16f484f6922d13",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/run_summary.csv",
+      "published_sha256": "4f4998862a360a27cb4b2d10b87a33d84b00f3306f95275954479f5eca806a88",
+      "bytes": 1344,
+      "evidence_provenance": "Derived CSV: listed per-run scalar fields copied from analyzer_results.json; no new measurement. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone, CSV reader; original analyzer source hash is recorded here."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12_results.json",
+      "source_sha256": "98f30d9f8eaa18301b29db34d0a5bc5df329c61b64e5d9716b16f484f6922d13",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/paired_reductions.csv",
+      "published_sha256": "be71b265012daa792fe4de337e6cc2eaeea895d52eec4da1f3841b66578c2f5b",
+      "bytes": 509,
+      "evidence_provenance": "Derived CSV of analyzer paired scores; no recomputation. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone; paired scores and original analyzer values are inspectable in analyzer_results.json."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/plot_cs12r_pairs.py",
+      "source_sha256": "e32d5424b5c8ea17d15645a692fbd4248d1e746c343db97869f6fa9215259cfc",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/plot_cs12r_pairs.py",
+      "published_sha256": "e32d5424b5c8ea17d15645a692fbd4248d1e746c343db97869f6fa9215259cfc",
+      "bytes": 2166,
+      "evidence_provenance": "Byte-identical copy from preserved campaign; no image or source edits.",
+      "reproduction_requirements": "Paired plots: public analyzer_results.json plus Python matplotlib and numpy; raw-vs-smoothed plot: local run telemetry and tracked cs12_analyze.py."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12r_six_pair_reference_acceleration.png",
+      "source_sha256": "40dd98bb94212d69965afefdb375aad97a64683e51ba06ba49a6538f2ead55ed",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/cs12r_six_pair_reference_acceleration.png",
+      "published_sha256": "40dd98bb94212d69965afefdb375aad97a64683e51ba06ba49a6538f2ead55ed",
+      "bytes": 55917,
+      "evidence_provenance": "Byte-identical copy from preserved campaign; no image or source edits.",
+      "reproduction_requirements": "Paired plots: public analyzer_results.json plus Python matplotlib and numpy; raw-vs-smoothed plot: local run telemetry and tracked cs12_analyze.py."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12r_all_seams_reference_acceleration.png",
+      "source_sha256": "0ba8cf3d75b43bec985cb06cf265f4e04df1e0ee93ab0405e160deac9016792f",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/cs12r_all_seams_reference_acceleration.png",
+      "published_sha256": "0ba8cf3d75b43bec985cb06cf265f4e04df1e0ee93ab0405e160deac9016792f",
+      "bytes": 158484,
+      "evidence_provenance": "Byte-identical copy from preserved campaign; no image or source edits.",
+      "reproduction_requirements": "Paired plots: public analyzer_results.json plus Python matplotlib and numpy; raw-vs-smoothed plot: local run telemetry and tracked cs12_analyze.py."
+    },
+    {
+      "campaign": "CS12R",
+      "frozen_engineering_commit": "0f99ad726c9b681fdb7c1660b1a95446328b6094",
+      "original_source_path": "evidence/cs12r_smoothing_campaign_20261129_120756/analysis/cs12_raw_vs_smoothed_acceleration.png",
+      "source_sha256": "231e2511fe73acc13ea13194016509ceb7d46c38616c59ab5e4ccc0b671a427d",
+      "published_artifact": "docs/chunk_safety/evidence/cs12r/cs12_raw_vs_smoothed_acceleration.png",
+      "published_sha256": "231e2511fe73acc13ea13194016509ceb7d46c38616c59ab5e4ccc0b671a427d",
+      "bytes": 114885,
+      "evidence_provenance": "Byte-identical copy from preserved campaign; no image or source edits.",
+      "reproduction_requirements": "Paired plots: public analyzer_results.json plus Python matplotlib and numpy; raw-vs-smoothed plot: local run telemetry and tracked cs12_analyze.py."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/campaign_manifest.json",
+      "source_sha256": "841ca6598c77e1fcd6bcb0b2ff41ba25de298d3e02ccf796a08b9812c1d7dbd2",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/campaign_manifest.json",
+      "published_sha256": "f9360b55c4652bb2ba355d1ad5abba5f0681ceb467b639007c5b30f604700e52",
+      "bytes": 3031,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/production_regression.json",
+      "source_sha256": "8b03afa7e3f8896e445f896dca2fc1940479d6beac12164efd66b6179bfcf0c4",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/production_regression.json",
+      "published_sha256": "8b03afa7e3f8896e445f896dca2fc1940479d6beac12164efd66b6179bfcf0c4",
+      "bytes": 174,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/preflight/preflight_report.json",
+      "source_sha256": "7808d497f72c0692134307d6a954f8303af3b5ea6e1ad836aa0a8256e094b267",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/preflight_report.json",
+      "published_sha256": "72c1dc1ceaf1f1323dc1bb5346103ec310b7b93d05aec267ae914abe5a591dbe",
+      "bytes": 16055,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged. ROS topic endpoint GID replaced with a redaction marker in this preflight copy.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/analysis/cs3_results.json",
+      "source_sha256": "a37a5f241d2c0eb30ec60c3ae419c2422264ddedf709e57dcd543bdb4429c769",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/analyzer_results.json",
+      "published_sha256": "6f167fd24cfddba7c66d98e71bdc05bf9575fea57eefba408f48d4f545983a80",
+      "bytes": 129366,
+      "evidence_provenance": "Derived analyzer summary: omit runs[*].trace, offline.cases[*].decisions, dynamics.cases[*].trajectories; scrub paths and git_status_porcelain. All retained values are copied from the frozen analyzer.",
+      "reproduction_requirements": "Public clone for verdict/gates and per-run summaries; local original campaign archive and tracked cs3_analyze.py for full traces or reanalysis."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/analysis/cs3_results.json",
+      "source_sha256": "a37a5f241d2c0eb30ec60c3ae419c2422264ddedf709e57dcd543bdb4429c769",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/run_summary.csv",
+      "published_sha256": "1b536949c998a1c1fbc9ae2397abc74768b7dbb8a682a51ed8330f51c61aab84",
+      "bytes": 1299,
+      "evidence_provenance": "Derived CSV: listed per-run scalar fields copied from analyzer_results.json; no new measurement. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone, CSV reader; original analyzer source hash is recorded here."
+    },
+    {
+      "campaign": "CS3R",
+      "frozen_engineering_commit": "5317818c9b40b97efea30cb44fc31b11e909548a",
+      "original_source_path": "evidence/cs3r_zones_campaign_20261129_151955/analysis/cs3_results.json",
+      "source_sha256": "a37a5f241d2c0eb30ec60c3ae419c2422264ddedf709e57dcd543bdb4429c769",
+      "published_artifact": "docs/chunk_safety/evidence/cs3r/acceptance_gates.csv",
+      "published_sha256": "f631b1c0b4de2766741f043a0c22c13fdac9e239988167d8f8160219bbe90f9d",
+      "bytes": 972,
+      "evidence_provenance": "Derived gate index from the frozen analyzer; CS4R provenance column identifies analyzer origin only, as the JSON does not provide per-gate provenance. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone; inspect analyzer_results.json and frozen contract for gate semantics."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/campaign_manifest.json",
+      "source_sha256": "e526a1ecfb8323f23b61e77346cb48fc4c3ecfc0adf6d5c2755711ad9f933b22",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/campaign_manifest.json",
+      "published_sha256": "d0b1f845fc9fc2941cbaebc63a2c3782eac568d58b8bc74deba8dae3210b3caa",
+      "bytes": 2573,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/production_regression.json",
+      "source_sha256": "a3da3d93881360517054069a2a03bdb1e0fbae4c97bb071722c1155406b309dc",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/production_regression.json",
+      "published_sha256": "a3da3d93881360517054069a2a03bdb1e0fbae4c97bb071722c1155406b309dc",
+      "bytes": 148,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/preflight/preflight_report.json",
+      "source_sha256": "7ab0ae8c36bac0c34b2be5aa2c9e6170179eea2fe93288cd4983e12d02534e6b",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/preflight_report.json",
+      "published_sha256": "3e8619de002c12721d73c4a11a12db601ac23517063d821a0a9a9602203719b7",
+      "bytes": 19686,
+      "evidence_provenance": "Publication copy: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged. ROS topic endpoint GID replaced with a redaction marker in this preflight copy.",
+      "reproduction_requirements": "Public clone for inspection; local original campaign archive for byte-for-byte source verification."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/analysis/cs4_results.json",
+      "source_sha256": "7fc3a60330669f14ae10650e3976607925ab7bea109d260ea714bb178730ac11",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/analyzer_results.json",
+      "published_sha256": "6d0c873d85be6ec1f0b23d84b7eb2e23306d87b472d4d928c8231ad2c9b56b19",
+      "bytes": 26263,
+      "evidence_provenance": "Publication copy of frozen analyzer: absolute repository paths made relative; git_status_porcelain removed wherever present; numeric and gate values unchanged.",
+      "reproduction_requirements": "Public clone for inspecting results; local original campaign archive and tracked analyzer for reanalysis from telemetry."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/analysis/cs4_results.json",
+      "source_sha256": "7fc3a60330669f14ae10650e3976607925ab7bea109d260ea714bb178730ac11",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/run_summary.csv",
+      "published_sha256": "1d14c34eb3c4d72dc4950390e06d80d9d7a3911fe37cb9ce01ca2b28de399f26",
+      "bytes": 817,
+      "evidence_provenance": "Derived CSV: listed per-run scalar fields copied from analyzer_results.json; no new measurement. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone, CSV reader; original analyzer source hash is recorded here."
+    },
+    {
+      "campaign": "CS4R",
+      "frozen_engineering_commit": "3ddb7e85e1307e5ecd23b8c037b44fedd9a96f10",
+      "original_source_path": "evidence/cs4r_integrated_campaign_20261129_230043/analysis/cs4_results.json",
+      "source_sha256": "7fc3a60330669f14ae10650e3976607925ab7bea109d260ea714bb178730ac11",
+      "published_artifact": "docs/chunk_safety/evidence/cs4r/acceptance_gates.csv",
+      "published_sha256": "144f4a4b181801f7a207aefadc693070d23083e023e8f4f089672aea2780fe8e",
+      "bytes": 533,
+      "evidence_provenance": "Derived gate index from the frozen analyzer; CS4R provenance column identifies analyzer origin only, as the JSON does not provide per-gate provenance. Publication CSV line endings normalized from CRLF to LF; parsed rows and field values are unchanged.",
+      "reproduction_requirements": "Public clone; inspect analyzer_results.json and frozen contract for gate semantics."
+    }
+  ]
+}

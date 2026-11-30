@@ -1,0 +1,140 @@
+{
+  "stage": "CS0.3",
+  "started_utc": "2026-11-27T21:49:29Z",
+  "git_head": "516d10e7dcdfa5f8fd10b46b293865f81e284bbf",
+  "git_status_porcelain": " M docs/chunk_safety/CS03_EXPERIMENT_CONTRACT.md\n M scripts/chunk_safety/cs03_preflight.py\n?? scripts/audit_c3b_geometry.py\n?? scripts/audit_replacement_orientation.py\n?? scripts/chunk_safety/cs03_analyze.py\n?? scripts/chunk_safety/cs03_campaign.py\n?? scripts/chunk_safety/cs03_run_condition.py\n?? scripts/chunk_safety/cs03_selftest.py\n?? scripts/probe_c3c_despawn_respawn.py\n?? scripts/probe_c3c_hold_and_contact.py\n?? scripts/probe_c3c_hold_integration.py\n?? scripts/probe_c3c_phase2_offline.py\n?? scripts/probe_r1_pose_census.py\n?? scripts/validate_perception_readiness.py\n",
+  "conditions": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "reps_requested": 3,
+  "repetition_order": "round robin by repetition",
+  "contract": "docs/chunk_safety/CS03_EXPERIMENT_CONTRACT.md",
+  "evidence_dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929",
+  "preflight_returncode": 0,
+  "attempts": {
+    "A0": 3,
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "A4": 3
+  },
+  "valid_runs": {
+    "A0": 3,
+    "A1": 3,
+    "A2": 3,
+    "A3": 3,
+    "A4": 3
+  },
+  "runs": [
+    {
+      "condition": "A0",
+      "repetition": 1,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A0_rep1",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A1",
+      "repetition": 1,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A1_rep1",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A2",
+      "repetition": 1,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A2_rep1",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A3",
+      "repetition": 1,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A3_rep1",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A4",
+      "repetition": 1,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A4_rep1",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A0",
+      "repetition": 2,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A0_rep2",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A1",
+      "repetition": 2,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A1_rep2",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A2",
+      "repetition": 2,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A2_rep2",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A3",
+      "repetition": 2,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A3_rep2",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A4",
+      "repetition": 2,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A4_rep2",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A0",
+      "repetition": 3,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A0_rep3",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A1",
+      "repetition": 3,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A1_rep3",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A2",
+      "repetition": 3,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A2_rep3",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A3",
+      "repetition": 3,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A3_rep3",
+      "invalid_reasons": [],
+      "aborted": false
+    },
+    {
+      "condition": "A4",
+      "repetition": 3,
+      "dir": "/home/sachin/ur5e_ws/src/ur5e-robotiq-pickplace/evidence/cs03_campaign_20261127_224929/runs/A4_rep3",
+      "invalid_reasons": [],
+      "aborted": false
+    }
+  ],
+  "finished_utc": "2026-11-27T21:53:37Z"
+}

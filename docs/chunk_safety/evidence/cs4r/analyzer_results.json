@@ -1,0 +1,756 @@
+{
+  "verdict": "PASS",
+  "complete": true,
+  "gates": {
+    "nine_valid_runs": true,
+    "three_paired_acceleration_reductions": true,
+    "no_measured_zone_penetration": true,
+    "measured_clearance_above_050_m": true,
+    "accepted_bound_vs_measured_only": true,
+    "reference_velocity_below_05_rad_s": true,
+    "tracking_at_most_0010_rad": true,
+    "three_unsafe_replacements_withheld": true,
+    "three_validated_continuations_to_measured_rest": true,
+    "production_regression_244": true
+  },
+  "pairs": [
+    {
+      "repetition": 1,
+      "reduction": 0.9399515369782407,
+      "pass_gate": true
+    },
+    {
+      "repetition": 2,
+      "reduction": 0.9428895301838703,
+      "pass_gate": true
+    },
+    {
+      "repetition": 3,
+      "reduction": 0.9356281889578519,
+      "pass_gate": true
+    }
+  ],
+  "runs": [
+    {
+      "case": "I0",
+      "repetition": 1,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 1.0004000533404451,
+      "max_sim_gap_s": 0.0030000000000001137,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3752,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.005001072804925899,
+        "max_abs_error_joint": "shoulder_lift_joint",
+        "max_abs_error_sim_time_s": 49.3,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.004262841820586782,
+          "shoulder_lift_joint": 0.005001072804925899,
+          "elbow_joint": 0.004190599248643956,
+          "wrist_1_joint": 0.004990285520901416,
+          "wrist_2_joint": 0.004046114108707144,
+          "wrist_3_joint": 0.0043350843913401195
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.001999999999995339,
+        "tracking_margin_consumed_m": 0.020911237522793773,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.3541839475373544,
+        "measured_samples": 3752,
+        "max_abs_measured_vel_rad_s": 0.2778373780213037,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049272706,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 48.272,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 20.921268486083523
+        },
+        {
+          "reset_sim_s": 49.263,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 22.96573458850068
+        },
+        {
+          "reset_sim_s": 50.264,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.6720864879820744
+        },
+        {
+          "reset_sim_s": 51.264,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.3911512464706413
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 22.96573458850068
+    },
+    {
+      "case": "I1",
+      "repetition": 1,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 0.999999999999999,
+      "max_sim_gap_s": 0.0040000000000048885,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.002280683857046828,
+        "max_abs_error_joint": "wrist_1_joint",
+        "max_abs_error_sim_time_s": 63.074,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0019207459247803094,
+          "shoulder_lift_joint": 0.0022806838550131214,
+          "elbow_joint": 0.001816046205617372,
+          "wrist_1_joint": 0.002280683857046828,
+          "wrist_2_joint": 0.0016069467216939248,
+          "wrist_3_joint": 0.002190571887702414
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0020000000000024443,
+        "tracking_margin_consumed_m": 0.009536338243692957,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3750,
+        "max_abs_reference_vel_rad_s": 0.1273074659526009,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.12635826816201454,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 61.93,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.3790570642051212
+        },
+        {
+          "reset_sim_s": 62.928,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 1.0673220449783858
+        },
+        {
+          "reset_sim_s": 63.928,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.44806119346628825
+        },
+        {
+          "reset_sim_s": 64.928,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.3911512464706413
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 1.3790570642051212
+    },
+    {
+      "case": "I2",
+      "repetition": 1,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep1",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 1,
+      "wire": 1,
+      "expected": 1,
+      "observed_resets": 1,
+      "causal_adoptions": true,
+      "coverage": 1.0002666666666666,
+      "max_sim_gap_s": 0.0030000000000001137,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.0018388821999126836,
+        "max_abs_error_joint": "wrist_3_joint",
+        "max_abs_error_sim_time_s": 75.744,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0015761847427941955,
+          "shoulder_lift_joint": 0.0010507898290665896,
+          "elbow_joint": 0.0013134872838249656,
+          "wrist_1_joint": 0.0010507898310490038,
+          "wrist_2_joint": 0.0007880923715322119,
+          "wrist_3_joint": 0.0018388821999126836
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0010000000000047748,
+        "tracking_margin_consumed_m": 0.007689010730045037,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.11369262079745363,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.10216012221737338,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": -0.09596309649865502,
+      "measured_rest": {
+        "checked": true,
+        "window_s": 1.5,
+        "tolerance_rad_s": 0.001,
+        "samples_in_window": 751,
+        "window_begin_sim_s": 79.762,
+        "window_end_sim_s": 81.262,
+        "max_abs_measured_vel_rad_s": 1.0949921525060802e-13,
+        "final_max_abs_measured_vel_rad_s": 1.0948880690975216e-13,
+        "at_rest": true,
+        "note": "measured velocity stayed inside the settle tolerance for the whole trailing window",
+        "velocity_at_rest": true,
+        "position_checked": true,
+        "runner_target_matches_f1": true,
+        "max_abs_measured_position_error_rad": 2.5444091278359338e-12,
+        "position_tolerance_rad": 0.01,
+        "position_at_target": true
+      },
+      "seams": [],
+      "seam_window_s": null,
+      "peak_seam_abs_ref_acc_rad_s2": null
+    },
+    {
+      "case": "I0",
+      "repetition": 2,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 1.000266595574514,
+      "max_sim_gap_s": 0.006000000000000227,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.004483226835093671,
+        "max_abs_error_joint": "wrist_3_joint",
+        "max_abs_error_sim_time_s": 88.456,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0043954869226982,
+          "shoulder_lift_joint": 0.004432224007183017,
+          "elbow_joint": 0.004307747009129281,
+          "wrist_1_joint": 0.00443222401013621,
+          "wrist_2_joint": 0.004132267185914085,
+          "wrist_3_joint": 0.004483226835093671
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.001999999999995339,
+        "tracking_margin_consumed_m": 0.018745942095637184,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3752,
+        "max_abs_reference_vel_rad_s": 0.3215486253468515,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.24906815750501154,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 88.418,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 20.59474390725827
+        },
+        {
+          "reset_sim_s": 89.43,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 22.203662506435233
+        },
+        {
+          "reset_sim_s": 90.417,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 2.66901540210803
+        },
+        {
+          "reset_sim_s": 91.418,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 0.5649823083710678
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 22.203662506435233
+    },
+    {
+      "case": "I1",
+      "repetition": 2,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 1.0000000000000007,
+      "max_sim_gap_s": 0.0040000000000048885,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.0022419741091543877,
+        "max_abs_error_joint": "wrist_1_joint",
+        "max_abs_error_sim_time_s": 102.988,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0019441043697500104,
+          "shoulder_lift_joint": 0.0022419741070967003,
+          "elbow_joint": 0.0018377890901057903,
+          "wrist_1_joint": 0.0022419741091543877,
+          "wrist_2_joint": 0.00162515853638312,
+          "wrist_3_joint": 0.0021890336639612817
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0020000000000095497,
+        "tracking_margin_consumed_m": 0.00937447922579804,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.1273074659526009,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.12455411703477334,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 101.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 1.2368700866587083
+        },
+        {
+          "reset_sim_s": 102.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 1.268061597381298
+        },
+        {
+          "reset_sim_s": 103.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 0.44806119346628825
+        },
+        {
+          "reset_sim_s": 104.844,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 0.3649725022421995
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 1.268061597381298
+    },
+    {
+      "case": "I2",
+      "repetition": 2,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep2",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 1,
+      "wire": 1,
+      "expected": 1,
+      "observed_resets": 1,
+      "causal_adoptions": true,
+      "coverage": 1.000400053340446,
+      "max_sim_gap_s": 0.0030000000000001137,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.0018377500494895088,
+        "max_abs_error_joint": "wrist_3_joint",
+        "max_abs_error_sim_time_s": 115.726,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0015752143281458908,
+          "shoulder_lift_joint": 0.0010501428859679418,
+          "elbow_joint": 0.0013126786049511008,
+          "wrist_1_joint": 0.001050142887949912,
+          "wrist_2_joint": 0.000787607164208115,
+          "wrist_3_joint": 0.0018377500494895088
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0010000000000047748,
+        "tracking_margin_consumed_m": 0.007684276812476946,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.11369262079745363,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.10209722497164014,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": -0.09596309649865502,
+      "measured_rest": {
+        "checked": true,
+        "window_s": 1.5,
+        "tolerance_rad_s": 0.001,
+        "samples_in_window": 751,
+        "window_begin_sim_s": 119.742,
+        "window_end_sim_s": 121.241,
+        "max_abs_measured_vel_rad_s": 1.0949921525060802e-13,
+        "final_max_abs_measured_vel_rad_s": 1.0949227635670411e-13,
+        "at_rest": true,
+        "note": "measured velocity stayed inside the settle tolerance for the whole trailing window",
+        "velocity_at_rest": true,
+        "position_checked": true,
+        "runner_target_matches_f1": true,
+        "max_abs_measured_position_error_rad": 2.5444091278359338e-12,
+        "position_tolerance_rad": 0.01,
+        "position_at_target": true
+      },
+      "seams": [],
+      "seam_window_s": null,
+      "peak_seam_abs_ref_acc_rad_s2": null
+    },
+    {
+      "case": "I0",
+      "repetition": 3,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I0_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 1.0002666666666686,
+      "max_sim_gap_s": 0.0040000000000048885,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.004702056069547211,
+        "max_abs_error_joint": "wrist_1_joint",
+        "max_abs_error_sim_time_s": 129.42,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.004426915523724095,
+          "shoulder_lift_joint": 0.004702056066667515,
+          "elbow_joint": 0.004335075800198984,
+          "wrist_1_joint": 0.004702056069547211,
+          "wrist_2_joint": 0.004151396357284121,
+          "wrist_3_joint": 0.004518755245986772
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0010000000000047748,
+        "tracking_margin_consumed_m": 0.019660943791689662,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.3355715387212202,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.26122533705805556,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 128.382,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.536501394596044
+        },
+        {
+          "reset_sim_s": 129.382,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 20.88088274119922
+        },
+        {
+          "reset_sim_s": 130.384,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.8961081599730407
+        },
+        {
+          "reset_sim_s": 131.382,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.051336844135933805
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 20.88088274119922
+    },
+    {
+      "case": "I1",
+      "repetition": 3,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I1_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 5,
+      "wire": 5,
+      "expected": 5,
+      "observed_resets": 5,
+      "causal_adoptions": true,
+      "coverage": 1.0002666666666666,
+      "max_sim_gap_s": 0.0030000000000143245,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.0022352199538013817,
+        "max_abs_error_joint": "wrist_1_joint",
+        "max_abs_error_sim_time_s": 143.128,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0019209348205504462,
+          "shoulder_lift_joint": 0.002235219951746803,
+          "elbow_joint": 0.0018162020424150604,
+          "wrist_1_joint": 0.0022352199538013817,
+          "wrist_2_joint": 0.0016070464093074222,
+          "wrist_3_joint": 0.0021934292546632317
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0010000000000047748,
+        "tracking_margin_consumed_m": 0.009346237735949413,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.1273074659526009,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.12417888618181522,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": null,
+      "measured_rest": null,
+      "seams": [
+        {
+          "reset_sim_s": 141.984,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.0995271537039149
+        },
+        {
+          "reset_sim_s": 142.984,
+          "sample_count": 160,
+          "peak_abs_ref_acc_rad_s2": 1.268061597381298
+        },
+        {
+          "reset_sim_s": 143.988,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 1.3441402382097267
+        },
+        {
+          "reset_sim_s": 144.984,
+          "sample_count": 161,
+          "peak_abs_ref_acc_rad_s2": 0.41096066369398276
+        }
+      ],
+      "seam_window_s": {
+        "pre": 0.02,
+        "post": 0.3
+      },
+      "peak_seam_abs_ref_acc_rad_s2": 1.3441402382097267
+    },
+    {
+      "case": "I2",
+      "repetition": 3,
+      "folder": "evidence/cs4r_integrated_campaign_20261129_230043/runs/I2_rep3",
+      "aborted": false,
+      "invalid_reasons": [],
+      "valid": true,
+      "published": 1,
+      "wire": 1,
+      "expected": 1,
+      "observed_resets": 1,
+      "causal_adoptions": true,
+      "coverage": 1.0002666666666666,
+      "max_sim_gap_s": 0.0030000000000143245,
+      "jitter_s": 0.0,
+      "tracking": {
+        "samples_checked": 3751,
+        "assumption_checked": true,
+        "allowance_rad": 0.01,
+        "reach_sum_m_per_rad": 4.181350349908296,
+        "max_abs_error_rad": 0.0018377592258590342,
+        "max_abs_error_joint": "wrist_3_joint",
+        "max_abs_error_sim_time_s": 155.618,
+        "per_joint_max_abs_error_rad": {
+          "shoulder_pan_joint": 0.0015752221936055077,
+          "shoulder_lift_joint": 0.0010501481296072424,
+          "elbow_joint": 0.0013126851595004485,
+          "wrist_1_joint": 0.0010501481315896566,
+          "wrist_2_joint": 0.0007876110969375905,
+          "wrist_3_joint": 0.0018377592258590342
+        },
+        "samples_exceeding_allowance": 0,
+        "max_pairing_gap_s": 0.0010000000000047748,
+        "tracking_margin_consumed_m": 0.007684315182092872,
+        "tracking_margin_budget_m": 0.041813503499082964,
+        "assumption_valid": true,
+        "note": "tracking assumption holds for every applicable sample"
+      },
+      "live_velocity": {
+        "limit_rad_s": 0.5,
+        "note": "inherited abort threshold, unchanged",
+        "reference_samples": 3751,
+        "max_abs_reference_vel_rad_s": 0.11369262079745363,
+        "measured_samples": 3751,
+        "max_abs_measured_vel_rad_s": 0.10209773476994786,
+        "checked": true,
+        "within_abort_threshold": true
+      },
+      "measured_min_clearance_m": 0.09100491049270502,
+      "accepted_min_certified_clearance_m": 0.091004580902286,
+      "measured_penetration_samples": 0,
+      "rejected_certified_clearance_m": -0.09596309649865502,
+      "measured_rest": {
+        "checked": true,
+        "window_s": 1.5,
+        "tolerance_rad_s": 0.001,
+        "samples_in_window": 751,
+        "window_begin_sim_s": 159.636,
+        "window_end_sim_s": 161.136,
+        "max_abs_measured_vel_rad_s": 1.0949921525060802e-13,
+        "final_max_abs_measured_vel_rad_s": 1.094783985688963e-13,
+        "at_rest": true,
+        "note": "measured velocity stayed inside the settle tolerance for the whole trailing window",
+        "velocity_at_rest": true,
+        "position_checked": true,
+        "runner_target_matches_f1": true,
+        "max_abs_measured_position_error_rad": 2.5444091278359338e-12,
+        "position_tolerance_rad": 0.01,
+        "position_at_target": true
+      },
+      "seams": [],
+      "seam_window_s": null,
+      "peak_seam_abs_ref_acc_rad_s2": null
+    }
+  ],
+  "regression": {
+    "executed": true,
+    "passed": true,
+    "test_returncode": 0,
+    "result_returncode": 0,
+    "summary": [
+      "244",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "clearance_comparison": "accepted published chunks and validated F1 only; rejected I2 excluded"
+}

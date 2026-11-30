@@ -1,0 +1,61 @@
+test_Z0_nominal_is_accepted_on_every_chunk (__main__.CaseDecisionTests.test_Z0_nominal_is_accepted_on_every_chunk) ... ok
+test_Z1_target_inside_the_zone_is_rejected (__main__.CaseDecisionTests.test_Z1_target_inside_the_zone_is_rejected) ... ok
+test_Z2_between_waypoint_crossing_is_detected (__main__.CaseDecisionTests.test_Z2_between_waypoint_crossing_is_detected)
+Every waypoint AND the start state clear the zone by more than the ... ok
+test_Z3_link_violation_is_detected_independently_of_the_tcp (__main__.CaseDecisionTests.test_Z3_link_violation_is_detected_independently_of_the_tcp) ... ok
+test_Z4_near_boundary_is_accepted_and_is_actually_near (__main__.CaseDecisionTests.test_Z4_near_boundary_is_accepted_and_is_actually_near) ... ok
+test_Z4_stays_inside_the_unchanged_cs03_publication_envelope (__main__.CaseDecisionTests.test_Z4_stays_inside_the_unchanged_cs03_publication_envelope)
+The CS0.3 guard is not touched, so an executed Z4 must satisfy it. ... ok
+test_a_link_exactly_on_a_zone_face_has_zero_clearance (__main__.CaseDecisionTests.test_a_link_exactly_on_a_zone_face_has_zero_clearance)
+Touching is clearance zero, which does not EXCEED the margin. ... ok
+test_a_tcp_only_check_would_have_accepted_Z3 (__main__.CaseDecisionTests.test_a_tcp_only_check_would_have_accepted_Z3)
+Direct evidence that TCP-only checking is insufficient. ... ok
+test_just_inside_the_margin_is_rejected_and_just_outside_accepted (__main__.CaseDecisionTests.test_just_inside_the_margin_is_rejected_and_just_outside_accepted)
+The accept/reject boundary sits exactly at the declared margin. ... ok
+test_capsule_fit_is_deterministic (__main__.ConservativeGeometryTests.test_capsule_fit_is_deterministic) ... ok
+test_capsule_fit_rejects_nonfinite_and_empty_geometry (__main__.ConservativeGeometryTests.test_capsule_fit_rejects_nonfinite_and_empty_geometry) ... ok
+test_certified_clearance_uses_the_velocity_aware_bound (__main__.ConservativeGeometryTests.test_certified_clearance_uses_the_velocity_aware_bound)
+The recorded worst interval bound must exceed what the pure ... ok
+test_every_capsule_encloses_its_own_link_geometry (__main__.ConservativeGeometryTests.test_every_capsule_encloses_its_own_link_geometry) ... ok
+test_exact_segment_box_distance_matches_dense_sampling (__main__.ConservativeGeometryTests.test_exact_segment_box_distance_matches_dense_sampling) ... ok
+test_interval_bound_dominates_randomised_cubic_interpolants (__main__.ConservativeGeometryTests.test_interval_bound_dominates_randomised_cubic_interpolants)
+Property check over random Hermite segments, including coarse ... ok
+test_interval_bound_rejects_malformed_arguments (__main__.ConservativeGeometryTests.test_interval_bound_rejects_malformed_arguments) ... ok
+test_motion_bound_dominates_measured_displacement (__main__.ConservativeGeometryTests.test_motion_bound_dominates_measured_displacement)
+The Lipschitz bound must never under-estimate real motion. ... ok
+test_net_endpoint_displacement_alone_is_not_a_valid_interval_bound (__main__.ConservativeGeometryTests.test_net_endpoint_displacement_alone_is_not_a_valid_interval_bound)
+A joint can reverse INSIDE a sampling interval. ... ok
+test_zone_rejects_malformed_geometry_and_foreign_frames (__main__.ConservativeGeometryTests.test_zone_rejects_malformed_geometry_and_foreign_frames) ... ok
+test_draft_contract_blocks_the_campaign (__main__.ContractGuardTests.test_draft_contract_blocks_the_campaign) ... skipped 'manual freeze completed; draft refusal is inapplicable'
+test_forward_kinematics_matches_an_independent_engine (__main__.CoordinateFrameTests.test_forward_kinematics_matches_an_independent_engine)
+Cross-check every modelled link against PyKDL, not against itself. ... ok
+test_transforms_are_proper_rigid_motions (__main__.CoordinateFrameTests.test_transforms_are_proper_rigid_motions) ... ok
+test_zone_is_read_in_the_base_frame_not_the_world_frame (__main__.CoordinateFrameTests.test_zone_is_read_in_the_base_frame_not_the_world_frame)
+Translating the zone equals translating the robot the other way. ... ok
+test_Z5_rejects_the_replacement_and_validates_the_held_tail (__main__.FallbackTests.test_Z5_rejects_the_replacement_and_validates_the_held_tail) ... ok
+test_active_tail_refuses_a_rejection_instant_past_its_end (__main__.FallbackTests.test_active_tail_refuses_a_rejection_instant_past_its_end) ... ok
+test_bounded_brake_reaches_rest_and_is_validated (__main__.FallbackTests.test_bounded_brake_reaches_rest_and_is_validated) ... ok
+test_brake_rejects_a_nonfinite_or_nonpositive_duration (__main__.FallbackTests.test_brake_rejects_a_nonfinite_or_nonpositive_duration) ... ok
+test_fallback_without_an_active_trajectory_is_not_invented (__main__.FallbackTests.test_fallback_without_an_active_trajectory_is_not_invented) ... ok
+test_no_validated_fallback_is_reported_rather_than_invented (__main__.FallbackTests.test_no_validated_fallback_is_reported_rather_than_invented)
+With the zone grown to swallow the held trajectory and the brake, ... ok
+test_adoption_grid_is_discrete_and_the_claim_is_restricted_to_it (__main__.InterpolationAndDeterminismTests.test_adoption_grid_is_discrete_and_the_claim_is_restricted_to_it)
+The adoption grid is NOT a continuous-time guarantee. ... ok
+test_adoption_jitter_window_is_evaluated_not_assumed (__main__.InterpolationAndDeterminismTests.test_adoption_jitter_window_is_evaluated_not_assumed) ... ok
+test_decisions_are_deterministic (__main__.InterpolationAndDeterminismTests.test_decisions_are_deterministic) ... ok
+test_executed_cases_are_exactly_the_safe_ones (__main__.InterpolationAndDeterminismTests.test_executed_cases_are_exactly_the_safe_ones) ... ok
+test_interpolation_covers_the_blend_and_every_segment_without_gaps (__main__.InterpolationAndDeterminismTests.test_interpolation_covers_the_blend_and_every_segment_without_gaps) ... ok
+test_measured_clearance_applies_no_margin (__main__.InterpolationAndDeterminismTests.test_measured_clearance_applies_no_margin) ... ok
+test_processing_latency_is_inside_the_declared_bound (__main__.InterpolationAndDeterminismTests.test_processing_latency_is_inside_the_declared_bound) ... ok
+test_sampling_resolution_is_the_declared_controller_period (__main__.InterpolationAndDeterminismTests.test_sampling_resolution_is_the_declared_controller_period) ... ok
+test_unknown_case_is_refused (__main__.InterpolationAndDeterminismTests.test_unknown_case_is_refused) ... ok
+test_nonfinite_positions_velocities_and_times_are_rejected (__main__.MalformedInputTests.test_nonfinite_positions_velocities_and_times_are_rejected) ... ok
+test_nonfinite_start_state_is_rejected (__main__.MalformedInputTests.test_nonfinite_start_state_is_rejected) ... ok
+test_out_of_domain_candidate_is_rejected_with_its_own_reason (__main__.MalformedInputTests.test_out_of_domain_candidate_is_rejected_with_its_own_reason) ... ok
+test_structurally_malformed_candidates_are_rejected (__main__.MalformedInputTests.test_structurally_malformed_candidates_are_rejected) ... ok
+test_unsafe_cases_are_rejected_on_the_zone_not_on_the_envelope (__main__.MalformedInputTests.test_unsafe_cases_are_rejected_on_the_zone_not_on_the_envelope) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 103.989s
+
+OK (skipped=1)
