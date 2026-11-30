@@ -1,12 +1,15 @@
 # Safe Physical AI Manipulation — UR5e Research Testbed
 
 A simulation research testbed for perception-guided manipulation and bounded
-action-chunk execution with a UR5e and Robotiq 2F-85 parallel-jaw gripper.
+action-chunk execution using a UR5e with a simulated parallel-jaw gripper.
 The original system detects a target with RGB-D sensing, plans its grasp and
 placement with MoveIt 2, and manages the target's PlanningScene collision
 lifecycle. A separate experimental pipeline generates **synthetic** joint
 action chunks, smooths their replacement seams, screens virtual-zone clearance
 and dynamic feasibility, and executes accepted commands in Gazebo.
+The reported Scene-A, D1–D3, CS12R, CS3R and CS4R campaigns select
+`gripper_model:=parallel_jaw`. The repository also retains a modified
+Robotiq 2F-85 linkage model from earlier work.
 
 **Scope:** ROS 2 Jazzy, Gazebo Harmonic, MoveIt 2 and `ros2_control` on native
 Ubuntu. Results are limited to specified simulation scenarios and sampled
